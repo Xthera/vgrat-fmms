@@ -1,10 +1,107 @@
 {
-  "generatedAtSgt": "2026-11-28T17:14:03.875046+08:00",
+  "generatedAtSgt": "2026-11-29T02:33:38.958010+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 201,
+  "articleCount": 204,
   "analyses": [
+    {
+      "articleId": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Iran war and risks surrounding the Strait of Hormuz threaten to disrupt rising expectations of a surplus in crude oil supply, despite recent November sell-offs driven by a recovery in Middle East exports.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Investors in energy commodities and oil-related equities face heightened volatility as ongoing geopolitical conflict in the Middle East challenges forecasts of an impending oil market surplus.",
+      "reasoning": "Classified as Geopolitical due to the direct mention of the Iran war and Strait of Hormuz impacts on crude oil markets, which has critical implications for energy portfolios and broader economic surplus expectations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "publishedAtSgt": "2026-11-28T22:34:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
+    },
+    {
+      "articleId": "e327b875403935418e808213315af03d44c6028dcbed740b96a65c8ea6d33153",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The U.S. has denied Iranian claims regarding a strike on the USS Abraham Lincoln and Strait of Hormuz tolls. Meanwhile, energy supplies through the strait have been severely reduced following the outbreak of war, causing global oil prices to soar and Brent to snap a three-week losing streak amid ongoing attacks on tankers and Saudi energy infrastructure.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Iran",
+        "Middle East",
+        "Saudi Arabia"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Defense"
+      ],
+      "investorImpact": "Ongoing Middle East conflict and attacks on energy infrastructure in the Strait of Hormuz directly threaten global oil supply chains, driving up oil prices and increasing volatility across energy and equity markets.",
+      "reasoning": "Classified as GEOPOLITICAL due to military and territorial claims between the U.S. and Iran, with direct macroeconomic and market consequences on global oil prices and energy security.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "publishedAtSgt": "2026-11-28T22:06:43+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
+    },
+    {
+      "articleId": "5f0aa59be5941227731139117ea340f86ad1b2033af26cff57116097b6245a07",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The ongoing boom in artificial intelligence data center construction is straining construction labor supplies across the United States, creating a severe worker shortage that threatens demand and development.",
+      "assetClasses": [
+        "Equities",
+        "Real Estate",
+        "Infrastructure"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Construction",
+        "Real Estate"
+      ],
+      "investorImpact": "Labor shortages in data center construction could create supply bottlenecks, potentially delaying project timelines, increasing capital expenditures, and impacting the revenue growth of companies tied to artificial intelligence infrastructure expansion.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on AI data center infrastructure constraints. The sentiment is negative because the worker shortage presents a tangible bottleneck to deployment. Importance is medium as it highlights a structural bottleneck affecting the AI supply chain.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "publishedAtSgt": "2026-11-28T22:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
+    },
     {
       "articleId": "74e55768efb721453e5781b8a1e74b49f6e6e3e4468b6ffb566983c2c7877111",
       "relevant": true,
