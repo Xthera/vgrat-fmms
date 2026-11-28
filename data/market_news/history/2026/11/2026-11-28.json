@@ -5,6 +5,53 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
+      "source": "CNBC",
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "publishedAtSgt": "2026-11-28T22:34:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Crude oil prices have sold off sharply in November as investors see a recovery in Middle East exports tipping the market into a surplus for the first time since the Iran war began. \"The rebound in Gulf exports should not be mistaken for a normalization of the oil market,\" the analyst said. Fragile surplus The International Energy Agency has forecast an oil surplus beginning in the fourth quarter.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
+    },
+    {
+      "id": "e327b875403935418e808213315af03d44c6028dcbed740b96a65c8ea6d33153",
+      "source": "CNBC",
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "publishedAtSgt": "2026-11-28T22:06:43+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Energy supplies through the strait were severely reduced after the war began, sending global oil prices soaring. Brent oil prices snapped a three-week losing streak on Friday, posting their first weekly gain in November, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
+    },
+    {
+      "id": "5f0aa59be5941227731139117ea340f86ad1b2033af26cff57116097b6245a07",
+      "source": "CNBC",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "publishedAtSgt": "2026-11-28T22:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "They have energy, and they have everything,\" Trump said at the end of that week's major tech stock selloff. Amid the nationwide public backlash against data centers and the ongoing market turmoil affecting the artificial intelligence industry itself, there's a more pressing problem with Trump's demand — a worker shortage.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
+    },
+    {
       "id": "74e55768efb721453e5781b8a1e74b49f6e6e3e4468b6ffb566983c2c7877111",
       "source": "CNBC",
       "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
@@ -36,6 +83,6 @@
       "collectedAtSgt": "2026-11-28T08:07:24+08:00"
     }
   ],
-  "articleCount": 2,
-  "updatedAtSgt": "2026-11-28T16:58:21+08:00"
+  "articleCount": 5,
+  "updatedAtSgt": "2026-11-29T02:18:00+08:00"
 }
