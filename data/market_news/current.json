@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-11-29T16:53:13+08:00",
+  "generatedAtSgt": "2026-11-30T02:45:55+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,36 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "3befef5584b47ba2bb191ee77ebd6a7aafb8daa4172a6eda52ef989ead9b608c",
+      "source": "CNBC",
+      "title": "4 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-11-29T23:49:19+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "That will depend partly on how investors interpret key economic data and react to company-specific updates. 4, as investors look for evidence that Amazon is monetizing the enormous amounts it has spent, and plans to spend, on AI infrastructure. Monday, November 30 Before the bell: Chagee Holdings (CHA) After the bell: Rubik (RBRK) Tuesday, December 1 10:00 am ET: ISM Manufacturing 10:00 am ET: JOLTS Before the bell: Nio (NIO) After the bell: Marvell Technology (MRVL), Trip.com (TRIP), NetApp...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
+    },
+    {
+      "id": "c3adf412f04830a369ad6f0d89aabb17942608f0952311ad704d581132708a77",
+      "source": "CNBC",
+      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "publishedAtSgt": "2026-11-29T21:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Ran Barzilay's years of research have a simple takeaway: If you limit kids' smartphone use at home, you stand a better chance of raising successful children. The amount of time a kid spends on their phone each day is associated with a range of physical and mental health outcomes, says Barzilay, a child psychiatrist at Children's Hospital of Philadelphia and associate professor of psychiatry at the Perelman School of Medicine at the University of Pennsylvania.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
+    },
     {
       "id": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
       "source": "CNBC",
@@ -1574,37 +1604,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-21T02:39:55+08:00"
-    },
-    {
-      "id": "7a4b937a32992128187eab0d7db60c1693902f7aaab050747b512f2fce80bdba",
-      "source": "CNBC",
-      "title": "As Anthropic shares tank, investors scramble to hedge. It could be very expensive",
-      "publishedAtSgt": "2026-11-20T23:12:40+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/as-anthropic-shares-tank-investors-scramble-to-hedge-it-could-be-very-expensive.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "As Anthropic shares tumble toward their IPO price of $83, investors are looking for ways to hedge. Unfortunately, they may have to wait until Monday, when options on the AI giant are expected to list. \"Round one of the Anthropic IPO easily goes to the individual investor,\" Sosnoff added.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T02:40:01+08:00"
-    },
-    {
-      "id": "7bba747b8e17e57c96b34275bd3b2ab2fecd07bc5e203c20ac1bb3981b5ee4d1",
-      "source": "CNBC",
-      "title": "Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment",
-      "publishedAtSgt": "2026-11-20T22:59:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
-      "category": "MARKET",
-      "relevanceScore": 95,
-      "relevanceReason": "business_market_event",
-      "summary": "The artificial intelligence company raised $81.3 billion on Wednesday and netted an additional $12.2 billion through the overallotment, surpassing SpaceX, which held a record IPO in June. Anthropic said it sold an aggregate of 1,127,000,000 shares of its Class A common stock at $83 per share in the offering.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-21T02:40:00+08:00"
     }
   ]
 }
