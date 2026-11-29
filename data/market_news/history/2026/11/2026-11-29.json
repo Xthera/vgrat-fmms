@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
+      "source": "CNBC",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "market and continues to gain global popularity on social media, investors are questioning whether the industry will see long-term gains as tariff swings and fast-moving consumer trends pose potential headwinds. However, viral consumer trends don't always translate into long-term growth for investors, Debach said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-29T16:53:09+08:00"
+    }
+  ],
+  "articleCount": 1,
+  "updatedAtSgt": "2026-11-29T16:53:09+08:00"
+}

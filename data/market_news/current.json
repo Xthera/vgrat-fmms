@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-11-29T08:43:02+08:00",
+  "generatedAtSgt": "2026-11-29T16:53:13+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,22 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
+      "source": "CNBC",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "market and continues to gain global popularity on social media, investors are questioning whether the industry will see long-term gains as tariff swings and fast-moving consumer trends pose potential headwinds. However, viral consumer trends don't always translate into long-term growth for investors, Debach said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-29T16:53:09+08:00"
+    },
     {
       "id": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
       "source": "CNBC",
@@ -1587,23 +1603,6 @@
       "feeds": [
         "latest",
         "technology"
-      ],
-      "collectedAtSgt": "2026-11-21T02:40:00+08:00"
-    },
-    {
-      "id": "e73a333d7d053ca8545959fd176d9e9168fa0c0eeea2a882b4861d867bf59e06",
-      "source": "CNBC",
-      "title": "Bitcoin suffered identical sell-off pattern ahead of Anthropic, SpaceX IPOs — what happens next?",
-      "publishedAtSgt": "2026-11-20T22:34:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/bitcoin-pre-ipo-selloff-pattern-anthropic-spacex.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Bitcoin has suffered nearly identical sell-offs ahead of two of the biggest public offerings this year, leaving investors wondering if competing demand for investor capital could be weighing on the cryptocurrency and perhaps delaying its recovery. Tech stocks, value stocks, oil, gold, crypto all sold off as traders sold assets to buy shares in the secondary market.\" \"Stores of value function as such over long horizons, but in the short term are still liquidity driven,\" Sheffield said.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
       ],
       "collectedAtSgt": "2026-11-21T02:40:00+08:00"
     }
