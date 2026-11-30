@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-16",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 6,
+  "analyses": [
+    {
+      "articleId": "e05ccc00576b5e2d0ee92c6ecd2c6c3b97f401e452f77cb82f43f608e5484edd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "A major NFT marketplace is shutting down five years after the initial boom, serving as a cautionary tale for investors regarding speculative assets and the importance of understanding underlying value.",
+      "assetClasses": [
+        "Digital Assets",
+        "Cryptocurrency"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financial Services"
+      ],
+      "investorImpact": "Serves as a reminder to everyday investors about the risks of speculative asset bubbles, popularity-driven investing, and the need to evaluate underlying fundamentals before committing capital.",
+      "reasoning": "Classified as MARKET and NEGATIVE because it highlights the failure and shutdown of an NFT marketplace, demonstrating the fallout from speculative craze cycles. It has LOW importance to broad macroeconomic fund monitoring but provides a valuable lesson on risk management in alternative asset classes.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "A major NFT marketplace is shutting down—5 years after the boom, there's a lesson for investors",
+      "publishedAtSgt": "2026-11-16T22:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/11/16/5-years-after-the-nft-boom-theres-a-lesson-for-investors-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-17T04:34:45+08:00"
+    },
+    {
+      "articleId": "b39a1f98f3466d9c0f7a74107ffe871886f148b65c49410f3c7b9852f5d48281",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Nvidia faces its first earnings report since Jensen Huang's resignation, with CFO Colette Kress expected to address explosive growth, China chip sales, neocloud deal risks, and the transition under new leadership.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors must weigh Nvidia's continued explosive AI infrastructure growth against key uncertainties including leadership transition following Jensen Huang's exit, China export exposure, and counterparty risks from neocloud deals.",
+      "reasoning": "Classified as MARKET and HIGH importance because Nvidia is a bellwether for the AI boom and broader equity markets, with leadership changes and regulatory/credit risks impacting semiconductor and technology sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia's Colette Kress confronts key questions in first earnings report since Jensen Huang’s exit",
+      "publishedAtSgt": "2026-11-16T21:42:43+08:00",
+      "url": "https://www.cnbc.com/2026/11/16/nvidia-earnings-jensen-huang-resignation.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-17T04:34:45+08:00"
+    },
+    {
+      "articleId": "f5352bb2614928e84f18096b21c5e58575f0dc6b469d45ad57463e0a9d1c2342",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia shares are under downward pressure premarket as bears return amid debate over the Jensen premium and speculation regarding Huang potentially returning to the AI firm. Additionally, IMF Managing Director Kristalina Georgieva warns that overdependence on the AI leg poses risks to global financial stability.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors in Nvidia and broader artificial intelligence sectors face increased volatility due to leadership speculation and growing macroeconomic warnings regarding systemic financial risks tied to AI overdependence.",
+      "reasoning": "Classified as MARKET due to direct stock price pressure on Nvidia and broader macroeconomic warnings from the IMF regarding AI sector stability, making it highly significant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia shares under pressure as calls grow for Huang to be reinstated as CEO",
+      "publishedAtSgt": "2026-11-16T21:14:21+08:00",
+      "url": "https://www.cnbc.com/2026/11/16/morning-squawk-nvidia-share-calls-reinstate-huang-ceo.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-17T04:34:45+08:00"
+    },
+    {
+      "articleId": "4d2e6bd87950fb8450dbefb11db4b66f2bc61215c461aa16f26785663726f75a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Banks' third-quarter results highlight the adoption of artificial intelligence to automate routine work, alter hiring practices, and evaluate productivity gains versus revenue growth, with Barclays announcing layoffs linked to AI deployment and UniCredit and Santander reporting improved processes and redeployment of staff.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking",
+        "Technology"
+      ],
+      "investorImpact": "Investors must monitor how major banks balance workforce reductions against the uncertain timeline of AI-driven revenue growth, as this impacts operational efficiencies and bottom-line profitability across the banking sector.",
+      "reasoning": "The article is categorized as MARKET due to its focus on banking sector earnings, workforce shifts, and profit impacts related to AI, offering moderate importance for sector allocation and operational efficiency tracking.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI is reshaping banking jobs – but its ability to drive profits remains unclear",
+      "publishedAtSgt": "2026-11-16T14:20:55+08:00",
+      "url": "https://www.cnbc.com/2026/11/16/how-ai-is-changing-banking-jobs-hiring-and-revenue.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-16T16:04:21+08:00"
+    },
+    {
+      "articleId": "ff1eff269bea74f8fa37e3f3c64798c498f080156fb7e5abd11f4c70b25d9faa",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China's economic slowdown deepened in October as retail sales, investment, and industrial output all missed economists' estimates, highlighting continued economic weakness and vulnerability to external demand shocks in the world's second-largest economy.",
+      "assetClasses": [
+        "Equities",
+        "Commodities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Retail",
+        "Industrial"
+      ],
+      "investorImpact": "The widespread economic data misses in China signal weaker domestic demand and growth momentum, potentially pressuring Chinese equities, industrial commodities, and global trade-sensitive assets.",
+      "reasoning": "The article reports critical macroeconomic data misses for the world's second-largest economy, directly impacting global growth outlooks, market sentiment, and sector-specific asset valuations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China’s slowdown deepens in October as industrial output, retail sales, investment miss estimates",
+      "publishedAtSgt": "2026-11-16T11:53:59+08:00",
+      "url": "https://www.cnbc.com/2026/11/16/china-retail-sales-october-industrial-output-investment.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 102,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-11-16T16:04:21+08:00"
+    },
+    {
+      "articleId": "c12ad96efe47aa6325c56cdf5c9362d2ea9cbea2d3f909734ed81c7274114ac6",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Japan's economy unexpectedly contracted in the third quarter, shrinking at an annualized 0.1% due to elevated energy costs weighing on consumption and net exports, missing expectations of 0.3% growth.",
+      "assetClasses": [
+        "Equities",
+        "Currencies",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "Japan"
+      ],
+      "sectors": [
+        "Energy",
+        "Consumer Discretionary",
+        "Exports"
+      ],
+      "investorImpact": "The unexpected contraction in Japan's economy highlights headwinds from high energy costs, which may pressure Japanese equities, weigh on the yen, and influence future Bank of Japan monetary policy decisions.",
+      "reasoning": "Classified as ECONOMIC because it reports on national GDP contraction and macroeconomic performance driven by energy costs, making it relevant for regional fund monitoring and asset allocation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Japan's economy unexpectedly contracts in third-quarter as elevated energy costs bite",
+      "publishedAtSgt": "2026-11-16T10:56:24+08:00",
+      "url": "https://www.cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-16T16:04:21+08:00"
+    }
+  ]
+}
