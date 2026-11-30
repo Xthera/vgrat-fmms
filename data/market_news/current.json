@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-11-30T09:29:01+08:00",
+  "generatedAtSgt": "2026-11-30T23:46:04+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,118 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "a4af091e3b8e2d675de1bf64c8fbd690b0a1bc3ec6d298933ff78250524269be",
+      "source": "CNBC",
+      "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "publishedAtSgt": "2026-11-30T23:32:44+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Anthropic CEO Dario Amodei published an essay on Monday outlining five principles that could serve as a basis for potential artificial intelligence legislation, as the company prepares for Democrats to take control of Congress in January. Amodei said leading AI companies should be required to implement risk assessment standards, have rigorous testing and auditing, embed independent evaluators within their organizations, and take steps to pace advanced model capabilities and prevent full...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "id": "53df87a44b46bff26fc6e772ff0b37906fcdf1f4e8ce5ee3fb5c3d23a95f3c89",
+      "source": "CNBC",
+      "title": "Treasury yields rise on final November trading day as markets await jobs data",
+      "publishedAtSgt": "2026-11-30T23:07:49+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were higher on the final trading day of November as investors returned from Friday's holiday-shortened session, with a busy week of economic data up ahead. Investors are gearing up for a flurry of domestic economic data releases this week, including November's nonfarm payrolls data and unemployment rate, both due Friday. Tuesday will also see the latest monthly ISM Manufacturing PMI print, which tracks the economic activity in the U.S.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-30T23:46:00+08:00"
+    },
+    {
+      "id": "9d5a177f8a9f4405cba291aaf9246b57eb6e41b62cc6a301992cb62904cc8662",
+      "source": "CNBC",
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "publishedAtSgt": "2026-11-30T22:40:45+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oil prices traded higher on Monday but remained firmly on track for their first monthly decline since June, after OPEC and non-OPEC allies failed to agree on key issues over the weekend. Oil prices have fallen sharply this month amid a recovery in Middle East exports, although attacks on tankers in the strategically vital Strait of Hormuz and hits on Saudi Arabia's energy facilities and ports have capped losses.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "id": "846e4642a5bfa881e102133c9fba307c6dfcc674bd3c7d3fb667edc3566c23f2",
+      "source": "CNBC",
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "publishedAtSgt": "2026-11-30T19:54:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The AI trade could be shaped, once again, by one man this week, as Nvidia's CEO Jensen Huang prepares to face multiple congressional hearings. Technology stocks are driving gains across global equity markets on Monday, with Nasdaq futures building momentum through early trading.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-30T23:46:00+08:00"
+    },
+    {
+      "id": "caa21330134c20c15a085ce48b6fb38811b915ceed3f51041d79548eadedd473",
+      "source": "CNBC",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "publishedAtSgt": "2026-11-30T19:06:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months. Exports reported \"higher growth\" in the July-September quarter, while government final consumption expenditure was \"subdued.\" The high growth print gives the RBI the \"comfort\" to deal with inflationary pressures, Gaura Sengupta, chief economist at India's IDFC First Bank, told CNBC.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "id": "87c786216f91f215836ea80ae2f07c3a2db644d176cf30c400e2d8d3fad275cd",
+      "source": "CNBC",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "publishedAtSgt": "2026-11-30T18:58:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "A third tanker has exploded after striking a naval mine in the Strait of Hormuz, Iran's Revolutionary Guard Corps said early Monday. The incident happened off the coast of Ghanam Island and came after the IRGC said last week that two \"violating supertankers\" had hit mines in the Strait. The attacks came after Houthi strikes last week injured 11 people and damaged the headquarters of the Public Investment Fund, Saudi Arabia's sovereign wealth fund.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "id": "1c200dc5cdc2785529d655e1035e411512b27e3d104807cf82f9c783ba5441d5",
+      "source": "CNBC",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "publishedAtSgt": "2026-11-30T14:43:14+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Monthly core inflation in Japan could exceed 3% toward the end of the financial year ending March 2027, according to Bank of Japan governor Kazuo Ueda. Speaking in Nagoya, Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation. The central bank in October declared its 2% underlying inflation target had been met for the first time in 13 years since it set that goal.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
     {
       "id": "3befef5584b47ba2bb191ee77ebd6a7aafb8daa4172a6eda52ef989ead9b608c",
       "source": "CNBC",
@@ -1494,116 +1606,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "id": "f659026394f75cb7197d3c27282cc57963415ea55b4f61f90ba5a169595fcd0e",
-      "source": "CNBC",
-      "title": "A massive bearish trade just happened in the chip stocks",
-      "publishedAtSgt": "2026-11-21T03:33:31+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "As the S&P 500 entered correction territory and the Nasdaq-100 flirted with bear-market territory, down 19% from highs as of midday Friday, the single biggest options trade of the day was a near $100-million bet that the VanEck Semiconductor ETF (SMH) has a long way more to fall. 17, 2027, according to trading data reviewed by SpotGamma and Volland, options-analytics platforms that both show the trade as a likely opening position, with volume exceeding existing open interest in the contract.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "id": "1729535624ab7a3a3b2c577dd825b00103b08d2418343e1e9547ecdee4bb0e19",
-      "source": "CNBC",
-      "title": "Anthropic defied the odds in its record IPO. Now it has to reckon with AI market turbulence",
-      "publishedAtSgt": "2026-11-21T02:38:37+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-defies-odds-holding-ipo-despite-massively-disruptive-market.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Between Jensen Huang's shocking exit from chip giant Nvidia, voters' rebuke of artificial intelligence in this month's midterm elections, and rising interest rates that threatened to stymie plans for a multitrillion-dollar infrastructure buildout, there seemed to be no way Anthropic could carry out an initial public offering.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T02:39:56+08:00"
-    },
-    {
-      "id": "757302a61645a564d2a8046405195f4fde6cffd1924259ff24e77fbae89dc385",
-      "source": "CNBC",
-      "title": "Trump vows to stop U.S. companies from building data centers abroad, threatens 'tremendous tax'",
-      "publishedAtSgt": "2026-11-21T02:35:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "CNBC's All-America Economic Survey found that 64% of registered voters opposed an AI data center within 10 miles of their home, while just 13% of respondents said they would support one. International expansion represents a growth opportunity for the top cloud infrastructure providers, which want to serve clients from data centers that are close in proximity, sometimes to meet regulatory requirements.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T02:39:54+08:00"
-    },
-    {
-      "id": "ef705abb724485465bfdc22128e52004a2212ee6623ddea83a74b8d216cd388a",
-      "source": "CNBC",
-      "title": "Home Depot vs. Lowe's: Which stock has the edge after earnings and our support?",
-      "publishedAtSgt": "2026-11-21T02:26:09+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/home-depot-vs-lowes-which-stock-has-the-edge-after-earnings-and-our-support.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "See here for a full list of the stocks.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio. If Jim has talked about a stock on CNBC TV, he waits 72 hours after issuing the trade alert before executing the trade.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-21T02:39:56+08:00"
-    },
-    {
-      "id": "ba8ed8c6cf76627c10ea0f6414f569db89d560fc53ce15f8738f6453202ef409",
-      "source": "CNBC",
-      "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-      "publishedAtSgt": "2026-11-21T02:05:29+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "As stocks continue their tech-driven sell-off, prediction markets traders are seeing a bleaker outlook for the remainder of the year. On Friday, the Nasdaq Composite turned negative for the year as investors continued to dump tech stocks, primarily those with exposure to the artificial intelligence buildout.",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-11-21T02:39:55+08:00"
-    },
-    {
-      "id": "3debe15309a30f48dd00017e66b7b4e233b76f39f99b6ff3e6bb7c07f2bdb8b7",
-      "source": "CNBC",
-      "title": "Bitcoin sell-off: Crypto is failing the 'digital gold' test again as it sinks with stocks",
-      "publishedAtSgt": "2026-11-21T01:25:19+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/bitcoin-price-gold-market-hedge.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Coming into 2026, experts said that showing bitcoin could serve as a market hedge rather than a risk-on asset that moves up and down with growth stocks was an important test for the cryptocurrency. Investors are currently in sell everything mode, including tech stocks and gold — the Dow Jones Industrial Average and S&P 500 tumbled into correction territory on Friday, according to CNBC data.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T02:39:56+08:00"
-    },
-    {
-      "id": "8e3a0a349a2e81afec0398c7be20e4d14ad67f8523c66d896d63cea7f1ba3b6f",
-      "source": "CNBC",
-      "title": "Data center construction costs soar 13% in 2026",
-      "publishedAtSgt": "2026-11-21T00:52:08+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. While there was some stabilization in cost inflation this year, it was not enough to offset the huge growth in not just demand but speed of construction and delivery.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T02:39:55+08:00"
     }
   ]
 }
