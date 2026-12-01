@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-11-30T23:46:04+08:00",
+  "generatedAtSgt": "2026-12-01T15:03:50+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,137 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
+      "source": "CNBC",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "publishedAtSgt": "2026-12-01T13:07:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "China began enforcing tougher rules on outbound investment on Tuesday, giving Beijing broader oversight of the capital, technology and talent leaving the country as geopolitical tensions have already made Chinese entrepreneurs more cautious about expanding abroad. Those include artificial intelligence and semiconductors, electric vehicles and solar manufacturing. tariff policy and growing concerns over China's excess capacity — has already slowed investment flows by Chinese companies.",
+      "feeds": [
+        "latest",
+        "economy",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
+    },
+    {
+      "id": "1a79465540d9d57db8330b9346b5b9fc98ae72bb914497985b97bb58941ad9f0",
+      "source": "CNBC",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "publishedAtSgt": "2026-12-01T10:56:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday. Its stock fell more than 8% in early Tuesday morning trading, amid broad China market declines. UBTech Robotics shares also fell by more than 3%.",
+      "feeds": [
+        "latest",
+        "finance",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
+    },
+    {
+      "id": "f3db98edb757f03e13ea51753cd618f87297312f63866e78e47bbcd724ecc293",
+      "source": "CNBC",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "publishedAtSgt": "2026-12-01T06:02:52+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Trade Representative, came as President Donald Trump has touted his strong ties with Chinese President Xi Jinping. artificial intelligence chips being diverted to China. law, interfere with efforts to diversify supply chains, and restrict transfers of technology and capital.\" \"These measures make China a riskier place to do business and expose American companies and their employees to serious legal and financial consequences,\" the departments warned.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "id": "4f7b3943a73f903ca7112b229aea1c0e5ede8d3cb9cde1b432bba5917fa64676",
+      "source": "CNBC",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "publishedAtSgt": "2026-12-01T06:00:35+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "\"We're looking seriously at a challenge\" of the new tariff plans, Sara Albrecht, chairman and CEO of the Liberty Justice Center, told CNBC by email. Those new duties would be imposed using Section 301 of the Trade Act of 1974, which lets the U.S. That ruling prompted Trump to enact a global 10% tariff using Section 122 of the Trade Act of 1974, and his administration launched multiple Section 301 investigations weeks later.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "id": "54b3b8e022137d2fc8d118f0b24d01a3ad3f6d4cef176fab2fde9834ab01dbf1",
+      "source": "CNBC",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "publishedAtSgt": "2026-12-01T04:53:28+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "They could also continue to benefit from the market's rotation away from the AI trade toward more defensive sectors, though that rotation has been on pause the past two sessions. (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "id": "3520c6e5589442df32bf7e43671ee6e76bbd28a8d1d8dd1adeca7f520fcccbc4",
+      "source": "CNBC",
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "publishedAtSgt": "2026-12-01T03:55:38+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Saudi Arabia's Energy minister pushed back Monday on speculation that OPEC is on the verge of breaking up after a report that Iraq is considering suspending its membership or outright leaving the group. The Saudi Energy minister said he has not been told that Iraq is considering leaving. Baghdad asked for an extension to review capacity levels with independent consultants, the Saudi energy minister said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "id": "a8093fa7100044c53960f72d60384a2d0fc061dc42e3b6e49255b324ce1df5bf",
+      "source": "CNBC",
+      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "publishedAtSgt": "2026-12-01T01:37:30+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Rather than committing nearly $110,000 to buy 100 shares ahead of a binary earnings event, bullish traders can use a simple, risk-defined stock replacement strategy: buying the January $1,100 call for $40.35 ($4,035 per contract). Paying $40.35 risks less than 3.7% of the current stock price, tying up a fraction of the capital required to own a \"round lot\" (100 shares, which each options contract represents).",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
+    },
+    {
+      "id": "b60ea5a29183c157ece3dbd5b58bed4b64e5c2b89163a121ac4c1f3e359ca9a3",
+      "source": "CNBC",
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "publishedAtSgt": "2026-12-01T00:01:13+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
+    },
     {
       "id": "a4af091e3b8e2d675de1bf64c8fbd690b0a1bc3ec6d298933ff78250524269be",
       "source": "CNBC",
@@ -1478,134 +1609,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-23T17:14:21+08:00"
-    },
-    {
-      "id": "ec5f3e18984d5d84956adbb2ffcc72ca1dc62d95bbaf4690b5697dee847f51a7",
-      "source": "CNBC",
-      "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
-      "publishedAtSgt": "2026-11-22T20:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Investors often favor dividend stocks for their regular income and the promise of potential share price appreciation. Devon Energy Devon Energy (DVN), an independent oil and natural gas exploration and production company, reported better-than-expected third-quarter results. Margolin expects COP to sustain an 8% dividend compound annual growth rate through 2029 while repurchasing $6.4 billion of stock annually, and reducing net debt-to-capital to less than 9% by the end of 2028 based on the...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-23T01:54:55+08:00"
-    },
-    {
-      "id": "eca73525028771fe86f39a33ae04703419f14c072ba11fbee3b40cd607d61f0a",
-      "source": "CNBC",
-      "title": "Quantum computing’s first real-world payoff may come in energy, not drug discovery",
-      "publishedAtSgt": "2026-11-22T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "But quantum software, which uses algorithms designed to solve complex problems faster than conventional computers, is already being tested on a more immediate challenge: the energy transition, from keeping power grids stable to finding better materials for solar cells and hydrogen production. Phasecraft, a quantum software company founded in Bristol, England, in 2019, is one of the firms putting the technology to work in energy.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-22T16:11:20+08:00"
-    },
-    {
-      "id": "ed23bc2a1ab6a37da3d5475e1d4f41c8ca3cd04b57beeee1cd7e85a4634b804b",
-      "source": "CNBC",
-      "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-      "publishedAtSgt": "2026-11-22T00:40:05+08:00",
-      "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Startup investor Ben Narasin is so jazzed about Anthropic's blockbuster IPO that he's planning a party later this month at his Silicon Valley home. Investors and analysts spent the week debating whether Anthropic will trade alongside AI hardware, as it's reliant on advanced chips, memory and data centers, or whether it will stand alone as the first public pure-play AI developer and a company that's achieved unrivaled growth in less than six years of existence.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-22T01:39:21+08:00"
-    },
-    {
-      "id": "c6080175c0c2d9170d3808cf2d4787fc913cd16b8e07ccb2e000b29e564939b0",
-      "source": "CNBC",
-      "title": "Why Anthropic's blockbuster IPO couldn't escape the stock market correction",
-      "publishedAtSgt": "2026-11-21T22:07:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "But what came within a day is something that investors better get used to: anxiety in the stock market about valuations being assigned to artificial intelligence revenue and business models that should keep Anthropic shares volatile in the period ahead. \"The volatility in the AI trade we've been seeing for the past few months stems from valuations and whether we are in a bubble, and that's been heightened and highlighted by the Anthropic IPO,\" Marquez said on \"ETF Edge\" on Friday.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-22T01:39:24+08:00"
-    },
-    {
-      "id": "a69f2c37b29c331c39dd67b195a7177c3fadc346435f89d6d56ba78503b02cea",
-      "source": "CNBC",
-      "title": "An early breakdown in the polar vortex is threatening already depleted gas stocks",
-      "publishedAtSgt": "2026-11-21T14:00:02+08:00",
-      "url": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "An unprecedented early breakdown of the stratospheric polar vortex and a record-breaking El Niño event has put energy traders on alert this winter, with analysts warning the weather and climate phenomena could have an outsized impact on Europe. The International Energy Agency warned earlier this month that low European storage levels and limited storage options in several LNG-importing countries in Asia and South America could intensify the competition for cargoes and put upward pressure on...",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T16:22:18+08:00"
-    },
-    {
-      "id": "52f1c6badf26d639ca25d6616619c82d87c59b4fbcdd42309829d1fa5c7c44f6",
-      "source": "CNBC",
-      "title": "Trump says he discussed Jensen Huang with Xi; Bessent tells CNBC Nvidia chip export policy is unchanged",
-      "publishedAtSgt": "2026-11-21T06:08:41+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "policy allowing the sale of Nvidia's powerful H200 AI chips to China remains unchanged following the talks in Shenzhen this week. But the trilateral summit appeared to yield few deliverables on any number of the most pressing global issues related to the countries, including the Ukraine and Iran wars or the ongoing AI race. Bessent told CNBC on Friday that there was a \"robust discussion\" between Trump and Xi on trade policy and AI.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "id": "c3132180e56e178313d3c446af061d482b7db474dd92283ddf824c7bb09029e4",
-      "source": "CNBC",
-      "title": "Anthropic falls nearly 9% in first full day of trading as tech stocks get shellacked",
-      "publishedAtSgt": "2026-11-21T05:27:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-stock-ai-amd-nvidia.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Anthropic shares fell 8.5% on Friday to close their first full day of trading, as concerns about the artificial intelligence trade continued to drag tech stocks lower. The stock opened at $111.50 on the Nasdaq Thursday after Anthropic raised $81.3 billion in the largest IPO of all time, but shares slid throughout the day and closed at $97.17.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "id": "5c3b229b0c22c006d565144f5ba738b078a5ddcecccc32dfc3b758e32f865890",
-      "source": "CNBC",
-      "title": "Jensen Huang to testify publicly before Senate banking panel, Chairman Scott says",
-      "publishedAtSgt": "2026-11-21T03:42:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Former Nvidia CEO Jensen Huang will testify publicly when he appears before the Senate banking panel, a spokesperson for Committee Chair Tim Scott said Friday. The South Carolina Republican confirmed earlier this week that Huang had agreed to appear, but the details of that appearance remained unclear.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
     }
   ]
 }
