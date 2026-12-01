@@ -1,10 +1,250 @@
 {
-  "generatedAtSgt": "2026-12-01T00:02:39.823472+08:00",
+  "generatedAtSgt": "2026-12-01T15:19:52.230809+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 202,
+  "articleCount": 179,
   "analyses": [
+    {
+      "articleId": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China has enforced tougher rules on outbound investment, granting Beijing broader oversight over capital, technology, and talent leaving the country, particularly affecting strategic sectors like artificial intelligence, semiconductors, electric vehicles, and solar manufacturing.",
+      "assetClasses": [
+        "Equities",
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Automotive",
+        "Clean Energy"
+      ],
+      "investorImpact": "Investors with exposure to Chinese firms expanding internationally or operating in strategic sectors such as AI and EVs should expect slower outbound investment flows and heightened regulatory hurdles, impacting global expansion strategies.",
+      "reasoning": "The article details significant regulatory tightening by Beijing on outbound investments in high-tech and manufacturing sectors, creating geostrategic and market impacts that are crucial for fund monitoring and cross-border investment analysis.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "publishedAtSgt": "2026-12-01T13:07:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
+    },
+    {
+      "articleId": "1a79465540d9d57db8330b9346b5b9fc98ae72bb914497985b97bb58941ad9f0",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China has announced restrictions on the export of very large and powerful humanoid robots and underlying specialized technology, leading to declines in related stock prices and broader Chinese market indexes.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Robotics"
+      ],
+      "investorImpact": "Investors in Chinese robotics and technology firms face regulatory headwinds and export limitations, which negatively impact stock valuations and supply chain dynamics.",
+      "reasoning": "Classified as GEOPOLITICAL due to state-enacted export restrictions, and NEGATIVE sentiment given the immediate drop in stock prices for companies like UBTech Robotics and broader market declines.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "publishedAtSgt": "2026-12-01T10:56:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
+    },
+    {
+      "articleId": "f3db98edb757f03e13ea51753cd618f87297312f63866e78e47bbcd724ecc293",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "U.S. departments have warned that new Chinese rules pose heightened risks for businesses, creating potential legal and financial consequences, interfering with supply chain diversification, and restricting technology and capital transfers.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should account for heightened regulatory and legal risks when evaluating multinational corporations operating in China or with complex supply chains linked to the region.",
+      "reasoning": "Classified as GEOPOLITICAL due to the regulatory warnings issued by the U.S. government regarding doing business in China, impacting cross-border technology and capital flows.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "publishedAtSgt": "2026-12-01T06:02:52+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "articleId": "4f7b3943a73f903ca7112b229aea1c0e5ede8d3cb9cde1b432bba5917fa64676",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The Liberty Justice Center is considering a legal challenge against new proposed tariffs that the Trump administration plans to impose using Section 301 of the Trade Act of 1974, following previous tariff actions and legal disputes.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Industrials",
+        "Consumer Goods"
+      ],
+      "investorImpact": "Potential legal challenges to trade tariffs introduce regulatory and policy uncertainty for importers, manufacturers, and broader equity markets, though the ultimate market impact depends on the litigation's progress.",
+      "reasoning": "Classified as GEOPOLITICAL because it covers prospective legal battles over international trade tariffs and government trade powers. It is relevant for fund monitoring as trade policies directly influence corporate costs and sector performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "publishedAtSgt": "2026-12-01T06:00:35+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "articleId": "54b3b8e022137d2fc8d118f0b24d01a3ad3f6d4cef176fab2fde9834ab01dbf1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Black Friday sales indicate a strong holiday season ahead, potentially benefiting favorite retail stocks and aligning with a broader market rotation toward defensive sectors.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Retail"
+      ],
+      "investorImpact": "Investors may see positive momentum in retail stocks due to strong Black Friday sales and potential sectoral rotation toward defensive equities.",
+      "reasoning": "The article discusses strong Black Friday retail sales indicating a positive holiday outlook and sector rotation trends, which are relevant for market monitoring in retail and consumer sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "publishedAtSgt": "2026-12-01T04:53:28+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "articleId": "3520c6e5589442df32bf7e43671ee6e76bbd28a8d1d8dd1adeca7f520fcccbc4",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Saudi Arabia's Energy Minister denied reports that OPEC is facing a breakup after speculation that Iraq might leave the group, clarifying that Iraq merely requested an extension to review capacity levels.",
+      "assetClasses": [
+        "Commodities"
+      ],
+      "geographies": [
+        "Saudi Arabia",
+        "Iraq",
+        "Middle East"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil & Gas"
+      ],
+      "investorImpact": "Reassures energy markets that OPEC cohesion remains intact, helping to prevent short-term volatility in oil prices driven by breakup rumors.",
+      "reasoning": "The article addresses geopolitical stability within OPEC and potential impacts on global oil supply cohesion. It is classified as GEOPOLITICAL and NEUTRAL because the rumors of a breakup were officially denied, maintaining the status quo.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "publishedAtSgt": "2026-12-01T03:55:38+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
+    },
+    {
+      "articleId": "a8093fa7100044c53960f72d60384a2d0fc061dc42e3b6e49255b324ce1df5bf",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Analyst Mike Khouw highlights Costco's strong 10-year historical performance and suggests a risk-defined options strategy using January call options ahead of the upcoming earnings report.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Staples",
+        "Retail"
+      ],
+      "investorImpact": "Investors looking at Costco ahead of earnings can evaluate capital-efficient, risk-defined options strategies like buying out-of-the-money call options instead of full share lots.",
+      "reasoning": "The article discusses trading strategies and sentiment for a specific major retail stock ahead of earnings, which makes it relevant for market monitoring but of low broad macro importance.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "publishedAtSgt": "2026-12-01T01:37:30+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
+    },
+    {
+      "articleId": "b60ea5a29183c157ece3dbd5b58bed4b64e5c2b89163a121ac4c1f3e359ca9a3",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Nvidia has expanded its export control and national security measures, introducing chip-tracking tools to prevent smuggling and diversion as CEO Jensen Huang prepares to meet with lawmakers in Washington. The technology, which helps track and verify GPU identity, is already deployed across at least 100,000 data center units.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should monitor regulatory developments involving semiconductor export controls, as compliance measures and engagement with lawmakers can impact Nvidia's operational reach and market access, though proactive tracking tools may help mitigate regulatory risks.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on Nvidia's hardware tracking systems and export controls, with MEDIUM importance given the regulatory angle and involvement of the CEO meeting lawmakers.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "publishedAtSgt": "2026-12-01T00:01:13+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
+    },
     {
       "articleId": "a4af091e3b8e2d675de1bf64c8fbd690b0a1bc3ec6d298933ff78250524269be",
       "relevant": true,
@@ -5170,936 +5410,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-18T00:57:47+08:00"
-    },
-    {
-      "articleId": "2b55c9306b7bf632121a98bd4de935d4b7f53b7cdfe9187849fb4c03091a2ed2",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Treasury yields moderated following the release of retail sales data and commentary from Federal Reserve officials, with the benchmark 10-year yield settling near 5.129%.",
-      "assetClasses": [
-        "Fixed Income",
-        "Bonds"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Government"
-      ],
-      "investorImpact": "Investors are monitoring Treasury yields and retail sales data to gauge the direction of interest rates and economic health, which impacts fixed income valuations and borrowing costs.",
-      "reasoning": "The article discusses macroeconomic indicators and Treasury market movements which are essential for portfolio and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Treasury yields moderate as investors parse retail sales data",
-      "publishedAtSgt": "2026-11-17T23:35:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/treasury-yields-bonds-inflation.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-18T00:58:01+08:00"
-    },
-    {
-      "articleId": "7467aca34374839beb78ac371fc8f9461a7506b75c7f38cf9e3e4606b96f7f77",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Home Depot named Richard McPhail as its new CEO and beat earnings expectations while reporting strong online comparable sales growth, though its shares sank over 3% following the announcement and third-quarter results.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "Investors must weigh strong earnings and online sales growth against the negative near-term price reaction in shares and leadership transition.",
-      "reasoning": "The article details a major corporate leadership change and quarterly financial results for a prominent retailer, making it relevant for market and sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Home Depot names Richard McPhail as new CEO, beats earnings expectations",
-      "publishedAtSgt": "2026-11-17T23:27:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/home-depot-hd-q3-earnings-2026.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:57:58+08:00"
-    },
-    {
-      "articleId": "22024f66d851078b8dde01418494dbd1d03e333b6804b53910881d271fa08f03",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Prominent investor Steve Eisman warns that AI neocloud stocks face severe distress as part of the unfolding Nvidia fallout, noting that the unwind of Nvidia's virtual vertical holding structure puts heavily leveraged neocloud data center operators at risk of ejection.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cloud Computing",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors exposed to AI infrastructure, particularly heavily leveraged neocloud providers relying on borrowed funds for data centers, face heightened downside risks and potential volatility amid shifting dynamics in the Nvidia ecosystem.",
-      "reasoning": "The article provides timely expert commentary from a well-known market participant on significant risks within the AI infrastructure sector, directly impacting technology equities and fund holdings related to cloud computing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Investor Steve Eisman says the AI neocloud stocks are in 'big trouble' from Nvidia fallout",
-      "publishedAtSgt": "2026-11-17T23:22:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/big-short-investor-steve-eisman-to-discuss-nvidia-anthropic-and-ai-bull-on-cnbc.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:57:59+08:00"
-    },
-    {
-      "articleId": "01aca6fb67f67bdfe189c0b6fd1557dd844322244cb896c8aaf37ee3351db93b",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "A hedge fund CEO shares insights and a golden rule on determining when to sell stocks.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Offers general educational insights on portfolio management and exit strategies, but contains no specific market-moving data.",
-      "reasoning": "Classified as MARKET as it discusses stock selling strategies, but given a low importance and non-fund-monitoring relevance as it is an educational opinion piece rather than a macro or asset-specific market event.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "7 smart reasons to sell a stock—and my ‘golden rule’ for offloading shares, says hedge fund CEO",
-      "publishedAtSgt": "2026-11-17T23:05:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/when-to-sell-a-stock.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:57:59+08:00"
-    },
-    {
-      "articleId": "47f9454c9fb40d3dbac946e2a98033c4029aeb2f09c75719c5e2ef87c01d2c56",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Sources report that Anthropic is likely to price its IPO above its current range of $70 to $78, despite operating in a public market growing increasingly skeptical of the AI trade and facing widespread antipathy toward the technology in the U.S.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "An IPO pricing above range indicates strong institutional demand, but mixed market sentiment regarding AI valuations could introduce volatility for broader tech and AI equities.",
-      "reasoning": "Classified as MARKET due to the IPO pricing event. Importance is HIGH because Anthropic is a major AI player whose public offering sets valuation benchmarks for the broader technology sector, though mixed sentiment adds complexity.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic likely to price IPO above the current range of $70 to $78, sources tell CNBC",
-      "publishedAtSgt": "2026-11-17T22:34:48+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/anthropic-ipo-price.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:57:58+08:00"
-    },
-    {
-      "articleId": "8444fa80ea478edc7097b15db5ec4c5855de279ac87c093f11762e60291f6b7a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Nike reaffirmed its 2027 financial guidance ahead of its first investor day in nine years and outlined a long-term framework targeting about $5 billion in incremental revenue growth from fiscal year 2027 to fiscal year 2031, alongside operating margins of 12% to 14% and adjusted EPS of $3.00 to $3.50.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "Provides long-term visibility into Nike's financial trajectory, growth targets, and margin expectations, directly impacting equity valuation and retail sector sentiment.",
-      "reasoning": "Classified as MARKET due to corporate financial targets and strategic announcements from a major global retailer. Importance is HIGH given it is the company's first investor day in nine years with explicit long-term guidance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nike lays out financial goals ahead of first investor day in 9 years",
-      "publishedAtSgt": "2026-11-17T22:26:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/nike-investor-day-elliott-hill.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:57:59+08:00"
-    },
-    {
-      "articleId": "42d8ef5614785f009809ee84e8958015ef383aa912beede4c2110c3fd82be467",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Deutsche Bank shares fell sharply by 4.7% following whistleblower leaks of 15 million files revealing historic failures in risk management, financial crime controls, and massive suspicious payments linked to Jeffrey Epstein.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Germany",
-        "Europe"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Investors holding Deutsche Bank shares face heightened downside risk, reputational damage concerns, and potential regulatory scrutiny or fines following major compliance and risk management revelations.",
-      "reasoning": "The article details a significant market event involving a major global bank experiencing a sharp share price drop due to severe compliance and whistleblower leaks, making it highly relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Deutsche Bank shares sink as whistleblowers reveal Epstein payments, Trump tax leak, Russia bets",
-      "publishedAtSgt": "2026-11-17T22:24:10+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/deutsche-bank-leak-epstein-trump.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 95,
-      "collectorRelevanceReason": "business_market_event",
-      "collectedAtSgt": "2026-11-18T00:58:00+08:00"
-    },
-    {
-      "articleId": "b0fce0cecc19d809e892e0b1e46aee1da68243ab7770d0ec97c01c56629b7c0d",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Isomorphic Labs, an artificial intelligence drug discovery startup founded by Demis Hassabis, has successfully raised a $5 billion Series C funding round following his departure from Google DeepMind.",
-      "assetClasses": [
-        "Private Equity",
-        "Venture Capital"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Technology",
-        "Biotechnology"
-      ],
-      "investorImpact": "Highlights strong private market investor confidence and massive capital allocation into artificial intelligence applications within the healthcare and drug discovery sectors.",
-      "reasoning": "Classified under MARKET due to the significant $5 billion venture capital funding round. It is important and fund monitoring relevant because it signals continuing large-scale capital deployment into AI-driven biotech innovations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Demis Hassabis’ AI company raises $5 billion, months after he left as Google DeepMind CEO",
-      "publishedAtSgt": "2026-11-17T21:58:07+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/isomorphic-labs-series-c-ai-drug-discovery-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 95,
-      "collectorRelevanceReason": "business_market_event",
-      "collectedAtSgt": "2026-11-18T00:58:00+08:00"
-    },
-    {
-      "articleId": "4b18f6868af981c82db52f6ab1a07b0f3b731697bb3f38d15218ef611914f5d6",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "St. Louis Federal Reserve President Alberto Musalem stated that the central bank may need four more interest rate hikes in the coming months to tame inflation, offering a hawkish outlook.",
-      "assetClasses": [
-        "Fixed Income",
-        "Equities",
-        "Currencies"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Expect upward pressure on yields and increased volatility across equity and fixed income markets as investors reprice expectations for future monetary tightening.",
-      "reasoning": "The article discusses potential interest rate hikes from a key Federal Reserve official, which directly impacts macroeconomic conditions, borrowing costs, and asset valuations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "St. Louis Fed's Musalem says four more rate hikes may be needed in coming months",
-      "publishedAtSgt": "2026-11-17T21:40:54+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:57:59+08:00"
-    },
-    {
-      "articleId": "37e9024d486170af52148363f4ca510bf369da162cd1d23db9db527e4e36198f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Anthropic is set to make its public market debut with a reported valuation of $1.4 trillion, a major test for the AI venture capital and startup boom. The IPO's reception comes amid headwinds including public opposition to data centers, valuation concerns, and a CEO scandal at Nvidia.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity",
-        "Venture Capital"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The Anthropic IPO serves as a critical bellwether for the artificial intelligence sector and venture capital liquidity. A successful debut could validate high private valuations, while a weak reception could trigger a broader repricing of AI assets and slow future startup funding.",
-      "reasoning": "The article discusses a landmark $1.4 trillion tech IPO and its systemic implications for the AI investment landscape, balancing massive market growth expectations against regulatory, political, and sector-specific risks. Thus, it is highly relevant for market intelligence and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic IPO: For hundreds of billions of dollars flowing into AI startups, a big debut is a must",
-      "publishedAtSgt": "2026-11-17T21:35:18+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/anthropic-ipo-ai-venture-capital.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:58:00+08:00"
-    },
-    {
-      "articleId": "61d3edaf29fa0f3f4e824d4255e1474091b1679b676756a54a71ef6f3e70b854",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Data center policy has become a major battleground in Europe, similar to midterm dynamics in Virginia, threatening billions of dollars in potential investments from major tech and private equity players like Amazon, Microsoft, and Blackstone-backed QTS due to regulatory changes.",
-      "assetClasses": [
-        "Equities",
-        "Real Estate",
-        "Infrastructure"
-      ],
-      "geographies": [
-        "Europe",
-        "Spain",
-        "Virginia"
-      ],
-      "sectors": [
-        "Technology",
-        "Data Centers",
-        "Renewable Energy"
-      ],
-      "investorImpact": "Regulatory shifts and policy battles over data center development in key European regions create uncertainty and execution risk for major cloud providers and infrastructure investors, potentially impacting billions in planned capital expenditures.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on data center infrastructure and policy. Sentiment is negative as upcoming regulations threaten investments from major firms. It is highly important and fund monitoring relevant because it directly impacts large-scale technology and infrastructure investments in Europe.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Data center policy dominated the midterms. The 'Virginia of Europe' is the latest battleground",
-      "publishedAtSgt": "2026-11-17T21:28:32+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/spain-data-center-decree-election.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-18T00:58:01+08:00"
-    },
-    {
-      "articleId": "36a0eaef6aec11580ce6bc908544d3363f79e187508ca7a572e6379971897aeb",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia lost $2 trillion in market value following Jensen Huang's forced exit, sparking volatility and driving options traders to price a 7% implied move following its upcoming earnings report.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The massive drop in market value and high options volatility indicate significant risk and potential short-term price swings for Nvidia and broader AI-related equities.",
-      "reasoning": "Classified as MARKET and HIGH importance due to the massive $2 trillion loss in value and high options volatility surrounding a bellwether AI stock.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia has lost $2 trillion in value. Here's what options traders expect from earnings",
-      "publishedAtSgt": "2026-11-17T21:16:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-has-lost-2-trillion-in-value-heres-what-options-traders-expect-from-earnings.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:58:00+08:00"
-    },
-    {
-      "articleId": "91d2278c7ab008b342dacba526357d44a98fcb44e927a68efc3f50e7f1d3c676",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Investors are looking to Nvidia's upcoming earnings report and Anthropic's IPO allocations to help revitalize the tech sector rally following a messy sell-down in AI-reliant growth stocks and a prolonged trading range for the S&P 500.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The upcoming events could determine whether recent sell-downs in AI-related growth stocks are merely a correction or a deeper trend, directly influencing tech sector allocation strategies and broader market sentiment.",
-      "reasoning": "Classified as MARKET due to its direct focus on stock market rallies, major upcoming corporate earnings, and IPO catalysts affecting major indices and growth sectors.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Investors look to Nvidia's earnings and Anthropic's IPO to refresh the tech rally",
-      "publishedAtSgt": "2026-11-17T21:11:40+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-earnings-anthropic-ipo-tech-rally.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:58:00+08:00"
-    },
-    {
-      "articleId": "4ca892f91652e2a3c73a133d70799e592150e19b3e55851a7b8660b4bf5f95b7",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Oil prices dropped slightly in Asian trading while a tanker was struck by an unidentified projectile and caught fire in the Strait of Hormuz, following Iranian navy reports of multiple oil tankers striking mines in the same region.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Middle East",
-        "Iran",
-        "United States"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Transportation"
-      ],
-      "investorImpact": "Escalating tensions and attacks in the Strait of Hormuz directly threaten global oil supply routes, increasing volatility in energy markets and potentially driving up oil prices and shipping insurance costs.",
-      "reasoning": "The article is classified as GEOPOLITICAL due to military escalation and threats in the Middle East, with direct economic implications for energy markets and maritime trade. It is highly relevant for fund monitoring given the potential disruption to global oil supplies.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Iran escalates threats as third U.S. carrier arrives in Middle East, tanker struck in Hormuz",
-      "publishedAtSgt": "2026-11-17T19:22:54+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/iran-war-trump-hormuz-oil-.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-18T00:58:01+08:00"
-    },
-    {
-      "articleId": "d51d6d145396832abe216582b74157cfc10c3ad997ab689c714bedc2272b1e2e",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia's CFO faces an earnings test following stock performance that dragged Wall Street down. Additionally, Leopold Aschenbrenner's AI hedge fund reloaded on AI stocks despite near collapse, Deutsche Bank shares dropped sharply by up to 6% due to leaked tax statement documents, and market sentiment faces concerns that the AI trade is nearing a tipping point.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "Germany",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors should monitor potential volatility in the technology sector surrounding Nvidia's upcoming earnings and valuation concerns in the AI trade, alongside specific banking sector risks highlighted by Deutsche Bank's sharp decline.",
-      "reasoning": "Classified as MARKET due to direct impacts on Wall Street equity performance, major technology stocks, and specific banking sector weakness. Sentiment is negative due to falling stock prices and concerns over the AI trade tipping point.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia's Kress faces earnings test after stock drags Wall Street into the red",
-      "publishedAtSgt": "2026-11-17T19:04:17+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/nvidias-kress-faces-earnings-test-after-stock-drags-wall-street-into-the-red.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-18T00:58:01+08:00"
-    },
-    {
-      "articleId": "bc82b7e4fbb3c90d72c2ba6cf0d5f00cc2199db990ef60f63c84c573407f8430",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia is cautioning chip buyers about potential legal risks under the proposed Remote Access Security Act, which would increase U.S. scrutiny over Chinese access to AI chips via third-party data centers in regions like Europe.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China",
-        "Europe"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Heightened regulatory risks regarding chip access and potential export controls could disrupt revenue streams for semiconductor companies and affect cloud service providers catering to Chinese entities.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on semiconductor supply chains and AI chip access regulations. It is important and fund-monitoring relevant as it highlights regulatory compliance risks affecting major tech holdings.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia warns chip buyers of legal risks tied to China AI access, sources tell CNBC",
-      "publishedAtSgt": "2026-11-17T15:07:35+08:00",
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-china-cloud-ai-chip-access.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-18T00:57:59+08:00"
-    },
-    {
-      "articleId": "ca92748e4dce72f904946337bfabbecaea0a8c55f4bcc16ad9b1eb7b2664f635",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "LOW",
-      "summary": "Jim Cramer highlights Costco's hefty special dividend as a signal of potential future gains, noting historical outperformance when reinvesting dividends.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Staples",
-        "Retail"
-      ],
-      "investorImpact": "Investors holding or considering Costco may view the special dividend and historical dividend reinvestment performance as positive indicators for long-term total return, though it is specific to one company.",
-      "reasoning": "Classified as MARKET because it discusses stock performance, dividends, and investment returns for a specific company, Costco. Significance is low for broad portfolio monitoring as it is single-stock commentary, but relevant for retail sector equity holdings.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Jim Cramer says Costco's hefty special dividend signals ‘more gains ahead’",
-      "publishedAtSgt": "2026-11-17T07:45:03+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/costco-special-dividend-jim-cramer.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T12:37:44+08:00"
-    },
-    {
-      "articleId": "b48574c3f4de076a6419b024b16a68bbf26569abd5f30c57dcb89da9b4bf854a",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Jim Cramer addresses investor concerns following Jensen Huang's recent resignation as CEO of Nvidia, arguing that the leadership change will not derail the broader AI trade, with an upcoming Anthropic IPO potentially helping to restore market confidence.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors monitoring AI-related equities and semiconductor holdings should note potential volatility following executive changes at Nvidia, though broader sector support may remain stable.",
-      "reasoning": "The article discusses leadership changes at a major technology firm and their potential impact on the wider artificial intelligence sector, making it relevant for technology and market sentiment tracking.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer says Nvidia’s leadership shake-up won’t derail the AI trade",
-      "publishedAtSgt": "2026-11-17T07:23:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/nvidia-cramer-ai-trade-leadership-change.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-17T12:37:44+08:00"
-    },
-    {
-      "articleId": "e81a77c181d1743bfbb4e8d1078aa7cdd0fbcbecca3d28547a198576cebdc633",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Leopold Aschenbrenner's AI-themed hedge fund Situational Awareness re-entered the market by heavily investing in AI stocks at the end of the third quarter, just before the sector experienced a rout due to investor concerns over slowing technology development.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors monitoring AI-related equities should note the high volatility and risks associated with concentrated bets in the sector, as sudden shifts in market sentiment can lead to sharp drawdowns.",
-      "reasoning": "The article is classified under MARKET sentiment as negative due to the recent rout in AI-themed stocks and the precarious positioning of a notable AI hedge fund. It is relevant for fund monitoring as it highlights sector-specific volatility.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Aschenbrenner’s Situational Awareness made AI bets again before October rout",
-      "publishedAtSgt": "2026-11-17T07:05:12+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/situational-awareness-aschenbrenner-new-ai-bets.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-11-17T12:37:43+08:00"
-    },
-    {
-      "articleId": "6ee802f770598e29651b745cc640a0412dd1466f88ae50d329804146742f3925",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Berkshire Hathaway adjusted its portfolio in the third quarter by increasing its stake in Delta Air Lines while reducing its holding in Bank of America by nearly 6% with sales exceeding $1.6 billion. The article also notes broader market context, including the 30-year Treasury bond yield surging to its highest level since 2002.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Airlines"
-      ],
-      "investorImpact": "Institutional portfolio shifts by major entities like Berkshire Hathaway can signal sector sentiment and influence market trends, while rising Treasury yields impact broader asset valuation and borrowing costs.",
-      "reasoning": "The article details significant Q3 portfolio adjustments by Berkshire Hathaway in major equities along with macroeconomic debt market movements, making it relevant for market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
-      "publishedAtSgt": "2026-11-17T07:01:19+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T12:37:44+08:00"
-    },
-    {
-      "articleId": "8deee6ab811f69cdf136268ce80428377515b6f9d98221c40bdb578d3242c7a2",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "LOW",
-      "summary": "JPMorgan Chase reported that a temporary software bug in on-premise hardware systems is causing transaction delays for consumer banking and Zelle payments, though account access remains unaffected.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "The technical issue causes short-term operational friction for consumers and Zelle transfers, but does not present a systemic risk or impact the core financial soundness of JPMorgan Chase, resulting in negligible long-term investor impact.",
-      "reasoning": "Classified as MARKET due to its direct relevance to a major financial institution's operations. Sentiment is negative because of customer transaction delays, but importance is low as it is a temporary software bug with no fundamental threat to the company's financials.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "JPMorgan Chase says temporary software bug is affecting consumer banking",
-      "publishedAtSgt": "2026-11-17T06:14:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/jpmorgan-chase-technical-issue.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T12:37:43+08:00"
-    },
-    {
-      "articleId": "a4b1a8b4e487a241f6717a2cc5a2baf08d4f5ab42b0912c5e4ff4f52f9dc9569",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "U.S. crude oil prices dropped to $85 a barrel as shipments through the Strait of Hormuz recover and the International Energy Agency projects global supply to exceed demand by over 1.7 million barrels a day in the fourth quarter of 2026.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "USA",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "Declining oil prices can pressure energy sector equities and upstream producers while providing relief to consumers and transportation sectors by lowering fuel costs.",
-      "reasoning": "The article is classified under ECONOMIC due to its focus on commodity supply-demand balances and macroeconomic energy pricing. It is relevant for monitoring energy markets and inflation trends.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. crude oil declines to $85 a barrel on recovering Middle East exports",
-      "publishedAtSgt": "2026-11-17T03:13:25+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/us-crude-oil-declines-to-87-a-barrel-on-recovering-middle-east-exports.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-17T04:34:40+08:00"
-    },
-    {
-      "articleId": "5fd30ebcc4adb6b3db0bdf84104bc4445c919227a54bc319a63156dfa2ca097c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Altimeter's Brad Gerstner plans to invest $5 billion in Anthropic's upcoming IPO on Nasdaq, calling it a milestone event for the artificial intelligence industry and a major cornerstone compounder.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Signals strong institutional conviction and massive capital allocation toward leading private artificial intelligence firms preparing for public listings, highlighting high potential growth and market appetite in the tech sector.",
-      "reasoning": "Classified under MARKET because it discusses a major upcoming IPO and multi-billion-dollar investment commitment by a prominent investor into a leading artificial intelligence company. Highly relevant for growth and tech sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Altimeter's Brad Gerstner aims to invest $5 billion in Anthropic IPO",
-      "publishedAtSgt": "2026-11-17T03:11:41+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/altimeters-brad-gerstner-investing-5-billion-in-anthropic-ipo.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T04:34:38+08:00"
-    },
-    {
-      "articleId": "e06a180097d1c403f5c6b247689fc6e871e7431883c4d496c1ae579243e1a0c6",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Prediction market odds for a merger between Tesla and SpaceX by April 2027 have risen above 60%, with analysts citing the Terafab semiconductor project involving Tesla, SpaceX, and xAI as a key catalyst.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Automotive",
-        "Technology",
-        "Aerospace"
-      ],
-      "investorImpact": "Investors tracking Tesla, SpaceX-related ventures, and advanced technology sectors should monitor sentiment and market expectations regarding corporate consolidation and joint projects like Terafab.",
-      "reasoning": "The article discusses significant market speculation and prediction market probabilities concerning a potential mega-merger involving major tech and automotive entities, making it relevant for market and sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%",
-      "publishedAtSgt": "2026-11-17T03:06:41+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/prediction-market-odds-for-tesla-spacex-merger-by-april-2027-top-60percent.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T04:34:40+08:00"
-    },
-    {
-      "articleId": "2226ca370a6aaab7906ef9b9800c55e4193ce033000f1119c2cb8c14f9114fdb",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "LOW",
-      "summary": "An analysis suggests potential upside of about 26% for a specific equity name trading back to a market multiple, backed by above-market EPS growth and sum-of-the-parts intrinsic valuation pointing to $140 to $160 per share compared to its recent close.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Communication Services"
-      ],
-      "investorImpact": "Highlights an individual equity valuation and potential options trading opportunity, offering upside perspective outside of the broader market's focus on major tech names like Nvidia.",
-      "reasoning": "Classified under MARKET because it discusses specific stock valuation, options trading, and potential upside based on earnings growth. The importance is LOW as it pertains to a single-stock narrative rather than a systemic market or economic shift. Fund monitoring relevance is false because it is a niche stock-specific trade idea.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Market's Nvidia obsession obscuring an opportunity in this name",
-      "publishedAtSgt": "2026-11-17T02:56:49+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/disney-options-trade-before-earnings.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-11-17T04:34:38+08:00"
-    },
-    {
-      "articleId": "d8ede03065549458634d686c256d2fab1fa9c315c1fcdf1efe302670b8822567",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Anthropic prepares for its Nasdaq IPO with a price range of $70 to $78 and a target trading date of November 19, despite investor skepticism regarding its $1.5 trillion valuation target, increased AI regulatory scrutiny, and a bumpy path to market. The company also reports strong Q3 financials including $17 billion in revenue and massive purchase commitments.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States",
-        "Australia"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The impending IPO of a major artificial intelligence player like Anthropic serves as a critical bellwether for tech sector valuations, market risk appetite, and investor sentiment toward high-growth AI assets.",
-      "reasoning": "Classified as MARKET due to the primary focus on an upcoming initial public offering, valuation debates, and exchange listing details. The sentiment is mixed as strong revenue metrics are counterbalanced by valuation skepticism and regulatory hurdles. It is highly important and fund-monitoring relevant because large tech IPOs directly influence broader equity allocations and tech sector performance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic IPO guide: Everything you need to know",
-      "publishedAtSgt": "2026-11-17T02:27:56+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T04:34:41+08:00"
-    },
-    {
-      "articleId": "ccaa04c3d21b089e3620a1d8b667ef7ba1f9240bad7e32f6f036935b808bbd18",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia's stock fell approximately 4% following the resignation of long-time CEO Jensen Huang, extending market losses after the company previously lost hundreds of billions in market value.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The sudden departure of a key visionary CEO like Jensen Huang creates significant uncertainty and downward pressure on Nvidia's stock and broader technology sector valuations.",
-      "reasoning": "Classified as MARKET due to direct impact on stock price and market capitalization. Sentiment is NEGATIVE reflecting the sell-off and leadership uncertainty. Importance is HIGH given Nvidia's status as a dominant AI chip manufacturer.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia stock falls as investors price in fallout from Jensen Huang's resignation",
-      "publishedAtSgt": "2026-11-17T02:21:41+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/nvidia-stock-price-jensen-huang.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T04:34:41+08:00"
-    },
-    {
-      "articleId": "2159deb4e92e9cc686c9fc91df3e9f0e7a0afbb1f2e3cbb09454442d68c86fe1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Bitcoin experienced a sharp slide to $62,000 following a liquidation cascade and a broader weakening in market liquidity and risk appetite, driven partly by a strengthening U.S. dollar index and rising Fed tightening expectations.",
-      "assetClasses": [
-        "Cryptocurrency",
-        "Currencies"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Digital Assets",
-        "Financial Services"
-      ],
-      "investorImpact": "Investors in digital assets face heightened volatility and liquidation risk amid tightening macroeconomic conditions and a strengthening U.S. dollar.",
-      "reasoning": "The article details a significant market event involving a major cryptocurrency asset dropping to multi-month lows due to liquidations and macro factors, directly impacting market sentiment and risk management.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Bitcoin slides to $62,000 following liquidation cascade, then rebounds slightly",
-      "publishedAtSgt": "2026-11-17T01:52:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/bitcoin-slides-to-62000-following-liquidation-cascade-then-rebounds-slightly.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 100,
-      "collectorRelevanceReason": "financial_market_legal_story",
-      "collectedAtSgt": "2026-11-17T04:34:40+08:00"
-    },
-    {
-      "articleId": "968f9d2d48c9c00e46d5994d34ee853b737844f9ac05db99734865ec10633a9d",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "LOW",
-      "summary": "Robert Pattinson has been cast as the next James Bond in the upcoming film directed by Denis Villeneuve, marking the 26th James Bond film and the first under Amazon MGM's ownership of the franchise.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Communication Services",
-        "Consumer Discretionary"
-      ],
-      "investorImpact": "The casting news highlights the ongoing development of Amazon MGM's media pipeline, which may slightly impact investor sentiment for parent companies like Amazon, though the direct financial impact of a single casting announcement is minimal.",
-      "reasoning": "Classified as MARKET due to its relation to major media franchise developments under Amazon MGM, but maintains LOW importance and false fund-monitoring relevance because it represents standard entertainment news rather than a material macroeconomic or market-moving corporate event.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Robert Pattinson cast as next James Bond",
-      "publishedAtSgt": "2026-11-17T01:25:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/robert-pattinson-james-bond.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T04:34:39+08:00"
-    },
-    {
-      "articleId": "1dcf9b8b269dec6ef83a79ee54b1217b3b872bdd3fc7f1c31612780d844dd59e",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The Commerce Department moved to close a loophole allowing Chinese companies to lease Nvidia's advanced computing power from data centers in third countries. The interim rule caused share prices for Nvidia, Micron Technology, Intel, and Advanced Micro Devices to fall.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The tightening of export controls and loophole closures directly impacts major semiconductor firms and artificial intelligence infrastructure providers, creating near-term downward pressure on chipmaker equities.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on semiconductor export controls and AI infrastructure. It is categorized as NEGATIVE and HIGH importance because regulatory actions directly affect major tech stock valuations and cross-border data center operations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia fallout: Commerce targets loophole for China's data center use",
-      "publishedAtSgt": "2026-11-17T01:22:11+08:00",
-      "url": "https://www.cnbc.com/2026/11/16/nvidia-commerce-china-lutnick.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 82,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-17T04:34:39+08:00"
-    },
-    {
-      "articleId": "7eb0414a476ac45cae632e2d5124a922a1bb40d10445bc67b5a357bffe120566",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Stocks fell ahead of major market catalysts including Nvidia earnings and Anthropic's IPO. Jim Cramer advised investors to trim oversized positions in Nvidia and Apple and rotate some profits into more defensive stocks.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors should consider portfolio rebalancing and risk management, trimming high-flying tech and AI exposure in favor of defensive positioning ahead of high-stakes market events.",
-      "reasoning": "The article addresses broad market movements driven by key AI sector catalysts and provides actionable portfolio management advice regarding profit-taking and sector rotation, making it important for market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Cramer: Take some profits in these 2 stocks if you have big gains and do this with the cash",
-      "publishedAtSgt": "2026-11-17T00:59:01+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/16/cramer-take-some-profits-in-these-2-stocks-and-do-this-with-the-cash.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-17T04:34:41+08:00"
     }
   ]
 }
