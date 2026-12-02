@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-01T15:03:50+08:00",
+  "generatedAtSgt": "2026-12-02T12:42:38+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,280 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "95d4bed9401cf4e3d1ddba3544c29d5cea8176f7f897a8cdc202ef8352c21d77",
+      "source": "CNBC",
+      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "publishedAtSgt": "2026-12-02T12:21:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Warren Buffett began quietly accumulating stakes in Japanese trading houses in 2019 when sentiment around the country's equities was low, laying the foundations for what would become a nearly $20 billion investment gain. That bet came as traditional value stocks were falling out of favor and Wall Street piled into technology shares. Berkshire began offloading shares in 2022, after BYD's stock price had risen more than twentyfold, before fully exiting the investment by the end of March 2025.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "9192a627bbd05959004346671dfbe119df7ba3de3c87caa1568b685463f3b4a2",
+      "source": "CNBC",
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "publishedAtSgt": "2026-12-02T12:20:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Senate Banking Committee Chairman Tim Scott, R-S.C., on Tuesday said he is \"prepared to compel\" Commerce Secretary Howard Lutnick to testify about Nvidia after the Cabinet official reneged on his prior agreement to do so. \"His refusal to appear next week is troubling and potentially telling,\" Scott said of Lutnick in a statement Tuesday evening.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "6f04cc8923c4b2672ed192be438cb74a063edb9f502f62184ae059f64376fc45",
+      "source": "CNBC",
+      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "publishedAtSgt": "2026-12-02T11:32:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia CEO Jensen Huang exhibited \"willful blindness\" about U.S. \"But he spoke very clearly about his passion for, you know, the innovation and making sure America leads in this area of technology, and he was very regretful about his affairs.\" Moolenaar said that in his view, Huang was \"very naive about the Chinese Communist Party and the role of Chinese national security laws and the effect on the Chinese people and the leverage that that would have in the situation that he put himself.\"...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "06ab833ceaccc06225bb16aa8a5c0074a5f138de8ccd1406ea7fd496d379823e",
+      "source": "CNBC",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "publishedAtSgt": "2026-12-02T09:15:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated. The country's GDP expanded 1.9% in the July to September period from a year ago, according to the Australian Bureau of Statistics, missing economists' expectations for 2.1% growth in a Reuters poll.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "ebc81f2539487256a180c2c3d701bef38d46f0bddf1910f78891f914e009ec12",
+      "source": "CNBC",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "publishedAtSgt": "2026-12-02T08:42:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The incident should pull down year-over-year revenue growth for Microsoft 365 Commercial Cloud by 1 to 2 percentage points, Judson Althoff, CEO of Microsoft's commercial business, told UBS analyst Karl Keirstead on Tuesday at the UBS Global Tech Conference in Scottsdale, Arizona. At the low end of the range, the impact would exceed $200 million, not including currency effects. Microsoft stock ended Tuesday down 2%, making it the worst performer on the Dow Jones Industrial Average.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "2b816e14ab65817207e4f79c1eae9d87f61c6409e9523d036a10052678348bf7",
+      "source": "CNBC",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "publishedAtSgt": "2026-12-02T07:04:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The House of Representatives on Tuesday passed a long-sought bill to overhaul the nation's environmental permitting laws as Congress attempts to speed the buildout of energy and other critical infrastructure. The measure is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "7620aad948d7610a99279413f8ab317651d1675254b6679473e10d0dcf4dec00",
+      "source": "CNBC",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "publishedAtSgt": "2026-12-02T05:33:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Okta topped Wall Street fiscal third-quarter earnings expectations but issued underwhelming guidance that failed to satisfy the high bar for cybersecurity companies in the artificial intelligence era. He said the company has \"got to turn that pipeline into closed deals, and we're confident in the guidance and working hard to do that.\" Highly capable AI agents that can disrupt businesses and critical infrastructure are driving a rush to identity security.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "e8d527960bd324c7a8a8d4253f0f8ed75b43e3c9c27ed7f77e9ee044427d457e",
+      "source": "CNBC",
+      "title": "Disney shares are nearing a once-improbable milestone",
+      "publishedAtSgt": "2026-12-02T03:27:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "For years, the world's happiest place was anything but for investors. Shares have been flat to lower over the past decade as investors have worried about how streaming has disrupted the media giant's traditional film and television units. Ironically, Netflix shares have lost more than half their value as investors grapple with the streaming giant's lackluster viewership.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "f723b2240dfbe839089703e6cea42a78abbce427583e123c9f5d93e64cfcfa6d",
+      "source": "CNBC",
+      "title": "Salesforce options are doing something unusual ahead of earnings",
+      "publishedAtSgt": "2026-12-02T03:15:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The stock closed Monday at $193.56, about 27% below its 52-week closing high and down 15.5% over the last 20 sessions. Software stocks have been caught in the AI debate this year, and strong results haven't always translated into lasting gains. For investors who like Salesforce's long-term story, that's a way to own the stock at a discount.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "77d2356ae81e8d05f011dabec2e00b4dc012c26aa9f646128576535e8c5e847a",
+      "source": "CNBC",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "publishedAtSgt": "2026-12-02T02:37:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "As AI financing ramps up, companies are getting resourceful and looking outside the corporate bond market to access capital. Barclays expects a greater share of 2027 investment-grade AI financing to come through chip, data center and neocloud financing. But both investment-grade and lower-rated firms may now have scant choice but to finance AI capex outside the bond market.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "995d82b3ded4d898283dc6c9a57f4ffeac1f00b8e3c85c691b6e005afe308cea",
+      "source": "CNBC",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "publishedAtSgt": "2026-12-02T02:16:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Holiday sales through the December holidays are expected to top $1 trillion for the first time, though some of that growth is driven by inflation. That spending comes against a backdrop of high inflation, fluctuating gas prices and macroeconomic uncertainty. Artificial intelligence also drove significant spending and product discovery during the holiday weekend, according to Salesforce.",
+      "feeds": [
+        "latest",
+        "business",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:33+08:00"
+    },
+    {
+      "id": "e2944037a170712ef9cd4ba5fe858be7ec67577b6e4602d3aef76c1c906707b8",
+      "source": "CNBC",
+      "title": "Prada rebrands as 1913 Group after Versace acquisition",
+      "publishedAtSgt": "2026-12-01T22:14:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Italian luxury fashion group Prada is renaming itself 1913 Group, as the parent company expands beyond its namesake brand. 2, 2025, has also raised the group's growth ambitions. Prada's Frankfurt-listed shares were 1.72% higher in early afternoon trade.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
+      "id": "39edbcc4f0857b9e8e73149982c3f525b21c57a412f59ac9c5a4690b6d158e3d",
+      "source": "CNBC",
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "publishedAtSgt": "2026-12-01T21:19:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Strength in the AI food-chain stocks and Magnificent 7 has frequently come when the majority of stocks were weak, and vice versa. Here is a plot of the six-month trailing relative performance of Goldman Sachs' Hedge Fund VIP stock basket, which tracks the stocks that appear most frequently in the top ten holdings of fundamental equity hedge funds.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
+    },
+    {
+      "id": "709f6a4e363353a998325e02e2a5351143229042c79d96d5ad8d12e094078ff1",
+      "source": "CNBC",
+      "title": "Investors await Huang's hearing with stock futures cautiously higher",
+      "publishedAtSgt": "2026-12-01T20:22:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stock futures are cautiously higher in early trading, as investors prepare for the main event of the day — Huang on the Hill. - Cramer says: CNBC's Jim Cramer says Anthropic's rebound \"changes everything,\" adding that it has become a more important stock to watch in the AI trade than Nvidia. Separately, the Financial Times is reporting that OpenAI is struggling to close a $20 billion funding round as investor doubts grow over its valuation and capital needs.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
+      "id": "58b1dcc6d9c0a21f033121f5011e9b6ca5cc24d360bca6333c9b725cc0e67c76",
+      "source": "CNBC",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "publishedAtSgt": "2026-12-01T19:23:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Soaring energy costs have led the European Central Bank to raise interest rates twice so far this year, in June and September, taking its key rate from 2% to 2.5%. The ECB said at its October meeting that it did not currently see price pressures translating into underlying inflation in areas such as wages, though it flagged a higher risk of stronger inflation and lower economic growth.",
+      "feeds": [
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
+      "id": "4e48179bffb40af630569425b869eed8d590dffc1346dc3d6587a1d9b25d6684",
+      "source": "CNBC",
+      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "publishedAtSgt": "2026-12-01T16:33:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "The Tata Sons' board has approved \"submission of the listing implementation plan\" to the Reserve Bank of India, and the listing process is \"all set to commence,\" a person aware of the proceedings told CNBC. Chandrasekaran, executive chairman of Tata Sons, cast the decisive vote in the board meeting, paving the way for the IPO, the person added.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
+    },
+    {
+      "id": "4832c6d5c3348ca01cf113a558404f4c2b53baa5152fbb1b9e2aba1467307a02",
+      "source": "CNBC",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "publishedAtSgt": "2026-12-01T16:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "South Korea's exports more than doubled in November from a year earlier, hitting a monthly record as semiconductor shipments surged. The country also became the fourth in the world to surpass $1 trillion in annual exports, with cumulative shipments reaching $1.05 trillion in the first 11 months of the year, according to data released Tuesday by the Ministry of Trade, Industry and Resource.",
+      "feeds": [
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
     {
       "id": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
       "source": "CNBC",
@@ -1337,278 +1611,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "id": "c376f193835362992ff37646bdad0064a57c7d8d1c1fddb73f771e2b8d1f8ec2",
-      "source": "CNBC",
-      "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
-      "publishedAtSgt": "2026-11-24T10:37:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "has added Singapore-based Megaspeed and six other Southeast Asian companies to its trade blacklist, citing national security and foreign policy concerns. The Commerce Department initiated an investigation into Megaspeed in 2024 for potential export control violations after identifying suspicious activity through its monitoring of potential semiconductor diversion, according to a join statement issued with the Justice Department.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "id": "4ebdd18f1a9088a02c91518f4320b4ab50a603dbb576fe7a6dbb3bcede57d646",
-      "source": "CNBC",
-      "title": "Asian Nvidia-related stocks jump after Huang's return, with Taiwan's near price limits",
-      "publishedAtSgt": "2026-11-24T10:20:36+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-asia-chip-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Key Nvidia partners and suppliers in Asia saw their shares skyrocket on Tuesday as investors piled back into the tech market, following the reinstatement of Nvidia CEO Jensen Huang by its board. Taipei's stock exchange has a daily price limit of 10% for stocks. \"Jensen's return is particularly welcome for Asian technology stocks, many of which suffered collateral damage from Nvidia's leadership crisis,\" Charu Chanana, Chief Investment Strategist at Saxo said in a note Tuesday morning.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T14:10:27+08:00"
-    },
-    {
-      "id": "3879312a290848eb5f216d304a539dc48ca325cd4293cb4ff5c0a8c8bcc8d7f8",
-      "source": "CNBC",
-      "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
-      "publishedAtSgt": "2026-11-24T07:53:20+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "CrowdStrike CEO George Kurtz on Monday defended the cybersecurity company's planned acquisition of Zscaler, arguing the deal will strengthen its security capabilities and create significant growth opportunities despite a sharp sell-off in its shares. The technology, the team, and we think it's a winning combination putting it together with the CrowdStrike platform.\" Shares of CrowdStrike fell roughly 9% Monday after the company announced it would acquire Zscaler in an all-stock deal valued at...",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-24T14:10:27+08:00"
-    },
-    {
-      "id": "64daa43cb542a8fd268acd47e3c9780878e3b2b9da1166c4ece4b15638a8c75b",
-      "source": "CNBC",
-      "title": "Nvidia surge: What investors should do with the stock and the AI trade now",
-      "publishedAtSgt": "2026-11-24T06:43:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Investors and traders said that while this reflex rally may have more to run, cautiousness is warranted on Nvidia and the AI trade because of the overhang of investigations into the alleged Chinese espionage involving the company and others, as well as the possibility for data center moratoriums as Democrats take control of Congress and key governor posts in January. But he also said there are still considerable risks facing the AI trade.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "id": "3453f425bf2d40ee3a0be5353414fcfb2d170e123a9087c31b00d8424ba18cc0",
-      "source": "CNBC",
-      "title": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO",
-      "publishedAtSgt": "2026-11-24T05:22:13+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Major tech stocks rebounded across the board Monday, sharply reversing Friday's steep sell-off when artificial intelligence stocks fell in the Nasdaq's worst week since 2020. The Nasdaq slid 10% last week, with tech stocks having a rocky week as investors remained nervous about the valuation of some AI companies and business models. Shares of Big Tech companies and other stocks related to the AI trade saw a lift Monday on the Nvidia news.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "id": "67d843fb02397704aef278fcb692685855ec95c96a7e4327a87a69a8836e75e4",
-      "source": "CNBC",
-      "title": "2-year Treasury yield jumps as stocks rebound, investors await New York Fed President Williams speech",
-      "publishedAtSgt": "2026-11-24T05:05:02+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "Treasury yields on the short end of the curve rose on Monday, partially unwinding price action seen at the end of last week, as stocks experienced a strong rebound on Wall Street and investors looked ahead to comments from John Williams of the New York Fed. The 2-year Treasury note yield, the most sensitive to short-term Federal Reserve interest rate decisions, was up more than 7 basis points at 4.69%.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:20+08:00"
-    },
-    {
-      "id": "ba17c25c386367823e4fee08ba949f5ca56c5e0c50f48628110b7d0af370e902",
-      "source": "CNBC",
-      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-      "publishedAtSgt": "2026-11-24T05:02:17+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "New York Federal Reserve President John Williams said Monday that policymakers have more work to do to bring inflation under control, though he indicated that further action can unfold over time as the economy continues to grow. He also said that while artificial intelligence is pressuring prices, there's \"little evidence\" it will be the source of more persistent inflation.",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "id": "b542958b664d96ebd1d39429a905b11c0318c9d58e3e1ddbd3bad7e8b77397b5",
-      "source": "CNBC",
-      "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
-      "publishedAtSgt": "2026-11-24T04:26:39+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/23/crowdstrikes-zscaler-deal-investors-are-missing-the-bigger-picture.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Investors are balking at CrowdStrike 's $43.9 billion all-stock acquisition of Zscaler , sending shares down 10%. \"AI safety is multi-dimensional,\" CrowdStrike CEO George Kurtz said during a conference call with analysts and investors. \"We have had several conversations with technology leaders and engineers over the last two weeks against a backdrop of elevated stock volatility,\" they wrote.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "id": "52bb90aca41ab5a898008288caa0119dab61391fc18a3d5f4267f6d33dbeb49d",
-      "source": "CNBC",
-      "title": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
-      "publishedAtSgt": "2026-11-24T00:45:31+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 80,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Lawsuits against Elon Musk's SpaceX are stacking up, with Virginia and Oregon becoming the first states to sue the company over issues with its Grok AI image generator. The complaints also allege that SpaceX has falsely represented its AI apps and social network (Grok and X) as generally safe, which the states see as a violation of Virginia's Consumer Protection Act or Oregon's Unlawful Trade Practices Act.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "id": "1919a1d4a6540dd5a1c761ec4c0cabf629787c9e012942fb549e072e6c07f493",
-      "source": "CNBC",
-      "title": "Tokenized stocks face pushback as NYSE, Nasdaq pivot for a new market",
-      "publishedAtSgt": "2026-11-23T23:30:27+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Of the 62 companies whose shares OKXICE first sought to trade, 56 objected to having their shares tokenized and traded on the platform, according to a review of public notices posted between Oct. \"What you're seeing now is the more the companies learn about 24/7 global access, the more receptive they are.\" At launch, tokenized shares of Coinbase, Robinhood, Strategy, Circle, Securitize and BitGo will be available to trade on the platform, OKXICE disclosed in a public notice.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:26+08:00"
-    },
-    {
-      "id": "be723b9243d0d8cce8fa9d7b4c9758e9e81a5b9453b9fd03a72162a1de4cf150",
-      "source": "CNBC",
-      "title": "More Americans pay this Obama-era investment tax every year — how to avoid it",
-      "publishedAtSgt": "2026-11-23T21:15:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/net-investment-income-tax-niit.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Every year, more Americans pay an extra tax levy on their investment gains — but there's still time to reduce or avoid that bill for 2026, experts say. Net investment income tax, or NIIT, is a 3.8% levy on investment income once earnings exceed $200,000 for single filers or $250,000 for married couples filing jointly.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:25+08:00"
-    },
-    {
-      "id": "f4014968f4133785d9308e7d575e527d1cdc084087777c1edf3049de9f9c4927",
-      "source": "CNBC",
-      "title": "The biggest money-making energy trade looks over. What to buy instead",
-      "publishedAtSgt": "2026-11-23T20:00:20+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The upshot for investors may be that, as the shares come down, analysts see more upside. Energy policies coming from Washington, D.C., can drive — or destroy — investment dollars. Brian Perhaps the big investor story — which is, like most things lately, related to Jensen-gate and Nvidia—is the sizable selloff in many AI, neocloud, and data center power-related stocks.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:26+08:00"
-    },
-    {
-      "id": "93b8447ca713e5dacf9551c596f85c56c9e8891ca0020b2105cd8ba065845dd4",
-      "source": "CNBC",
-      "title": "Futures rally after Wall Street's nightmare week",
-      "publishedAtSgt": "2026-11-23T19:10:34+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/futures-rally-after-wall-streets-nightmare-week-.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "stocks looks set to help major markets crawl away from correction territory. Technology stocks sank in overnight trading, with SK Hynix among the biggest losers, weighing on South Korea's Kospi. Meanwhile, chip stocks are also in the green, rebounding from last week's sell-off.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:26+08:00"
-    },
-    {
-      "id": "1cffa7327234c1559efc24d3551a4af3171cf6e06739a2ad425bfe7bd3e081c6",
-      "source": "CNBC",
-      "title": "French biotech rejects short seller’s cancer-risk claims after shares plunge 17%",
-      "publishedAtSgt": "2026-11-23T17:45:42+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/abivax-scorpion-capital-obefazimod.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "French biotech Abivax's stock has partially recovered after the company responded to short seller Scorpion Capital accusing it of serious scientific and safety shortcomings in its experimental inflammatory bowel disease drug, obefazimod. After the closing bell, Abivax said Scorpion's report contained \"numerous factually inaccurate and misleading statements, assumptions, and conclusions.\" Shares rose 10% in Monday morning trading.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T06:06:27+08:00"
-    },
-    {
-      "id": "39d3af6d3d8ec303d736650440f3c0926025d5e7e37405475d5c5f8cc301d722",
-      "source": "CNBC",
-      "title": "Investors gives a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares",
-      "publishedAtSgt": "2026-11-23T15:25:24+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/tata-steel-acquisition-deal-apl-india.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The acquisition will boost Tata Steel's downstream integration to around 53% from 35%, the company said in a stock exchange filing. Investors reacted negatively to the deal, with shares of Tata Steel sliding over 9% on Monday, while APL Apollo's stock crashed more than 19%. While the deal is likely to be positive in the long term, the complex structure and lack of clarity have rattled investors, Deven Choksey, founder and managing director of wealth management firm DRChoksey FinServ, told CNBC.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-23T17:14:21+08:00"
-    },
-    {
-      "id": "24c56025eb65efb7b98c8f1b175997fe7422a99090204744204880e7633b093c",
-      "source": "CNBC",
-      "title": "How Asian countries are looking to prop up markets as AI downturn sinks stocks",
-      "publishedAtSgt": "2026-11-23T14:50:48+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/asia-markets-kospi-taiwan-china-csi300.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "South Korean stocks have seen wild swings over 2026 as investors piled into, then fled from its two tech heavyweights, Samsung Electronics and SK Hynix, both critical companies in the AI supply chain. The ministry said that it \"assessed that volatility in domestic and international stock markets has significantly increased recently due to internal and external uncertainties surrounding the global AI and semiconductor industries, as well as U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-23T17:14:21+08:00"
-    },
-    {
-      "id": "919bf1d6e10c41dd4852f70df2d115e5927f9877f53b674d39e423b03b4f2ade",
-      "source": "CNBC",
-      "title": "U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case",
-      "publishedAtSgt": "2026-11-23T13:08:03+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Director of National Intelligence Jay Clayton said the U.S. Treasury Secretary Scott Bessent told CBS on Sunday that the administration was seeking answers from Nvidia about its chip sales to China, including who oversaw compliance and which levels of the company knew about the activity.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-23T17:14:21+08:00"
     }
   ]
 }

@@ -5,6 +5,99 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "e2944037a170712ef9cd4ba5fe858be7ec67577b6e4602d3aef76c1c906707b8",
+      "source": "CNBC",
+      "title": "Prada rebrands as 1913 Group after Versace acquisition",
+      "publishedAtSgt": "2026-12-01T22:14:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Italian luxury fashion group Prada is renaming itself 1913 Group, as the parent company expands beyond its namesake brand. 2, 2025, has also raised the group's growth ambitions. Prada's Frankfurt-listed shares were 1.72% higher in early afternoon trade.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
+      "id": "39edbcc4f0857b9e8e73149982c3f525b21c57a412f59ac9c5a4690b6d158e3d",
+      "source": "CNBC",
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "publishedAtSgt": "2026-12-01T21:19:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Strength in the AI food-chain stocks and Magnificent 7 has frequently come when the majority of stocks were weak, and vice versa. Here is a plot of the six-month trailing relative performance of Goldman Sachs' Hedge Fund VIP stock basket, which tracks the stocks that appear most frequently in the top ten holdings of fundamental equity hedge funds.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
+    },
+    {
+      "id": "709f6a4e363353a998325e02e2a5351143229042c79d96d5ad8d12e094078ff1",
+      "source": "CNBC",
+      "title": "Investors await Huang's hearing with stock futures cautiously higher",
+      "publishedAtSgt": "2026-12-01T20:22:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stock futures are cautiously higher in early trading, as investors prepare for the main event of the day — Huang on the Hill. - Cramer says: CNBC's Jim Cramer says Anthropic's rebound \"changes everything,\" adding that it has become a more important stock to watch in the AI trade than Nvidia. Separately, the Financial Times is reporting that OpenAI is struggling to close a $20 billion funding round as investor doubts grow over its valuation and capital needs.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
+      "id": "58b1dcc6d9c0a21f033121f5011e9b6ca5cc24d360bca6333c9b725cc0e67c76",
+      "source": "CNBC",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "publishedAtSgt": "2026-12-01T19:23:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Soaring energy costs have led the European Central Bank to raise interest rates twice so far this year, in June and September, taking its key rate from 2% to 2.5%. The ECB said at its October meeting that it did not currently see price pressures translating into underlying inflation in areas such as wages, though it flagged a higher risk of stronger inflation and lower economic growth.",
+      "feeds": [
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
+      "id": "4e48179bffb40af630569425b869eed8d590dffc1346dc3d6587a1d9b25d6684",
+      "source": "CNBC",
+      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "publishedAtSgt": "2026-12-01T16:33:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "The Tata Sons' board has approved \"submission of the listing implementation plan\" to the Reserve Bank of India, and the listing process is \"all set to commence,\" a person aware of the proceedings told CNBC. Chandrasekaran, executive chairman of Tata Sons, cast the decisive vote in the board meeting, paving the way for the IPO, the person added.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
+    },
+    {
+      "id": "4832c6d5c3348ca01cf113a558404f4c2b53baa5152fbb1b9e2aba1467307a02",
+      "source": "CNBC",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "publishedAtSgt": "2026-12-01T16:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "South Korea's exports more than doubled in November from a year earlier, hitting a monthly record as semiconductor shipments surged. The country also became the fourth in the world to surpass $1 trillion in annual exports, with cumulative shipments reaching $1.05 trillion in the first 11 months of the year, according to data released Tuesday by the Ministry of Trade, Industry and Resource.",
+      "feeds": [
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
+    },
+    {
       "id": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
       "source": "CNBC",
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -136,6 +229,6 @@
       "collectedAtSgt": "2026-12-01T15:03:47+08:00"
     }
   ],
-  "articleCount": 8,
-  "updatedAtSgt": "2026-12-01T15:03:47+08:00"
+  "articleCount": 14,
+  "updatedAtSgt": "2026-12-02T12:42:38+08:00"
 }

@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "95d4bed9401cf4e3d1ddba3544c29d5cea8176f7f897a8cdc202ef8352c21d77",
+      "source": "CNBC",
+      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "publishedAtSgt": "2026-12-02T12:21:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Warren Buffett began quietly accumulating stakes in Japanese trading houses in 2019 when sentiment around the country's equities was low, laying the foundations for what would become a nearly $20 billion investment gain. That bet came as traditional value stocks were falling out of favor and Wall Street piled into technology shares. Berkshire began offloading shares in 2022, after BYD's stock price had risen more than twentyfold, before fully exiting the investment by the end of March 2025.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "9192a627bbd05959004346671dfbe119df7ba3de3c87caa1568b685463f3b4a2",
+      "source": "CNBC",
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "publishedAtSgt": "2026-12-02T12:20:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Senate Banking Committee Chairman Tim Scott, R-S.C., on Tuesday said he is \"prepared to compel\" Commerce Secretary Howard Lutnick to testify about Nvidia after the Cabinet official reneged on his prior agreement to do so. \"His refusal to appear next week is troubling and potentially telling,\" Scott said of Lutnick in a statement Tuesday evening.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "6f04cc8923c4b2672ed192be438cb74a063edb9f502f62184ae059f64376fc45",
+      "source": "CNBC",
+      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "publishedAtSgt": "2026-12-02T11:32:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia CEO Jensen Huang exhibited \"willful blindness\" about U.S. \"But he spoke very clearly about his passion for, you know, the innovation and making sure America leads in this area of technology, and he was very regretful about his affairs.\" Moolenaar said that in his view, Huang was \"very naive about the Chinese Communist Party and the role of Chinese national security laws and the effect on the Chinese people and the leverage that that would have in the situation that he put himself.\"...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "06ab833ceaccc06225bb16aa8a5c0074a5f138de8ccd1406ea7fd496d379823e",
+      "source": "CNBC",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "publishedAtSgt": "2026-12-02T09:15:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated. The country's GDP expanded 1.9% in the July to September period from a year ago, according to the Australian Bureau of Statistics, missing economists' expectations for 2.1% growth in a Reuters poll.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "ebc81f2539487256a180c2c3d701bef38d46f0bddf1910f78891f914e009ec12",
+      "source": "CNBC",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "publishedAtSgt": "2026-12-02T08:42:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The incident should pull down year-over-year revenue growth for Microsoft 365 Commercial Cloud by 1 to 2 percentage points, Judson Althoff, CEO of Microsoft's commercial business, told UBS analyst Karl Keirstead on Tuesday at the UBS Global Tech Conference in Scottsdale, Arizona. At the low end of the range, the impact would exceed $200 million, not including currency effects. Microsoft stock ended Tuesday down 2%, making it the worst performer on the Dow Jones Industrial Average.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "2b816e14ab65817207e4f79c1eae9d87f61c6409e9523d036a10052678348bf7",
+      "source": "CNBC",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "publishedAtSgt": "2026-12-02T07:04:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The House of Representatives on Tuesday passed a long-sought bill to overhaul the nation's environmental permitting laws as Congress attempts to speed the buildout of energy and other critical infrastructure. The measure is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "id": "7620aad948d7610a99279413f8ab317651d1675254b6679473e10d0dcf4dec00",
+      "source": "CNBC",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "publishedAtSgt": "2026-12-02T05:33:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Okta topped Wall Street fiscal third-quarter earnings expectations but issued underwhelming guidance that failed to satisfy the high bar for cybersecurity companies in the artificial intelligence era. He said the company has \"got to turn that pipeline into closed deals, and we're confident in the guidance and working hard to do that.\" Highly capable AI agents that can disrupt businesses and critical infrastructure are driving a rush to identity security.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "e8d527960bd324c7a8a8d4253f0f8ed75b43e3c9c27ed7f77e9ee044427d457e",
+      "source": "CNBC",
+      "title": "Disney shares are nearing a once-improbable milestone",
+      "publishedAtSgt": "2026-12-02T03:27:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "For years, the world's happiest place was anything but for investors. Shares have been flat to lower over the past decade as investors have worried about how streaming has disrupted the media giant's traditional film and television units. Ironically, Netflix shares have lost more than half their value as investors grapple with the streaming giant's lackluster viewership.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "f723b2240dfbe839089703e6cea42a78abbce427583e123c9f5d93e64cfcfa6d",
+      "source": "CNBC",
+      "title": "Salesforce options are doing something unusual ahead of earnings",
+      "publishedAtSgt": "2026-12-02T03:15:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The stock closed Monday at $193.56, about 27% below its 52-week closing high and down 15.5% over the last 20 sessions. Software stocks have been caught in the AI debate this year, and strong results haven't always translated into lasting gains. For investors who like Salesforce's long-term story, that's a way to own the stock at a discount.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "77d2356ae81e8d05f011dabec2e00b4dc012c26aa9f646128576535e8c5e847a",
+      "source": "CNBC",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "publishedAtSgt": "2026-12-02T02:37:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "As AI financing ramps up, companies are getting resourceful and looking outside the corporate bond market to access capital. Barclays expects a greater share of 2027 investment-grade AI financing to come through chip, data center and neocloud financing. But both investment-grade and lower-rated firms may now have scant choice but to finance AI capex outside the bond market.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "id": "995d82b3ded4d898283dc6c9a57f4ffeac1f00b8e3c85c691b6e005afe308cea",
+      "source": "CNBC",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "publishedAtSgt": "2026-12-02T02:16:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Holiday sales through the December holidays are expected to top $1 trillion for the first time, though some of that growth is driven by inflation. That spending comes against a backdrop of high inflation, fluctuating gas prices and macroeconomic uncertainty. Artificial intelligence also drove significant spending and product discovery during the holiday weekend, according to Salesforce.",
+      "feeds": [
+        "latest",
+        "business",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-02T12:42:33+08:00"
+    }
+  ],
+  "articleCount": 11,
+  "updatedAtSgt": "2026-12-02T12:42:33+08:00"
+}
