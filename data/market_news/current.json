@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-02T12:42:38+08:00",
+  "generatedAtSgt": "2026-12-03T17:13:05+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,183 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "cea472a99c498f118d71efee50a24d8cb8e28f6ee38c085d5b34bc030e9dfcab",
+      "source": "CNBC",
+      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+      "publishedAtSgt": "2026-12-03T13:43:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Iran's military leader has renewed threats to destroy energy infrastructure across the Middle East, if Tehran's own facilities are targeted, as fighting with U.S. Abdollahi said that Iran would not spare any regional energy infrastructure, including oil terminals, if its power plants or facilities were hit. The bank sees a sizeable energy surplus emerging next year.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:12:59+08:00"
+    },
+    {
+      "id": "0e7afb52d795b7554aed40193648da14d97c2a5cd70f7948d46a0be926f189ae",
+      "source": "CNBC",
+      "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
+      "publishedAtSgt": "2026-12-03T08:13:48+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Legendary investor Warren Buffett built a reputation for savvy investment picks over his roughly six-decade career, most notably at the helm of Berkshire Hathaway. \"Everyday investors don't need to have Warren Buffett's stock-picking ability to benefit from discipline associated with long-term investing, being patient and giving compounding time to work,\" said certified financial planner Stephen Cohn, a co-president and co-founder of Sage Financial Group in West Conshohocken, Pennsylvania.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "id": "0acdd4c09a484eb27d425e5e0ae2479fdd8e00170f610649a1797883c47da1b7",
+      "source": "CNBC",
+      "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+      "publishedAtSgt": "2026-12-03T07:34:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Here's what Cramer had to say on each: Cramer reiterated his long-held \"own it, don't trade it\" mantra on the iPhone maker's stock, which was Berkshire's largest position by market value. and the best technology, I am not changing my view.\" Cramer said he was pounding the table on American Express, given the stock's current valuation of roughly 16 times forward earnings, according to FactSet.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "id": "b34f4a05af55180f5e8962160b340e385bc1c76d793c40396807d7da2839e783",
+      "source": "CNBC",
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "publishedAtSgt": "2026-12-03T07:09:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Salesforce shares dropped 10% in extended trading on Wednesday after the cloud software vendor issued quarterly guidance that fell short of analysts' estimates. And artificial intelligence services are contributing to growth. The plugin will connect to OpenAI's dots AI agents, and is compatible with the artificial intelligence lab's voice mode, giving users the ability to plan client meetings and update pipelines by speaking to ChatGPT.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:12:59+08:00"
+    },
+    {
+      "id": "075a2cc7983b7bd1c945ce34bce46973dda72d9f471e8cd85e682b337d1f2169",
+      "source": "CNBC",
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "publishedAtSgt": "2026-12-03T06:41:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Huang has admitted to an affair with Megapseed executive Alice Huang, a suspected Chinese intelligence asset who reportedly has ties to several Chinese companies that acquired servers containing advanced Nvidia semiconductor chips that the U.S. Secretary of State Marco Rubio, in an interview with NBC News on Wednesday that touched on investigations of Nvidia chip diversion, said, \"We'll let the evidence and the facts take us where it may, and then we'll take the appropriate steps.\" \"I'm sure...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "id": "8a60133b68a27eaaa4276d99d0f9c1044863cacf882848d1e6e9213cf6d6a34f",
+      "source": "CNBC",
+      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "publishedAtSgt": "2026-12-03T06:36:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investment managers say that now could be a great time to invest in quantum computing companies as their capabilities grow along with AI – especially since they've taken such a hit during the downtrend in the AI trade over the past few months. \"There's a lot of opportunity,\" Sylvia Jablonski, CIO of Defiance ETFs and a specialist in quantum investing, told CNBC on Tuesday, emphasizing the prospect of big returns for investors who intend to hold the industry's shares for the very long term.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:01+08:00"
+    },
+    {
+      "id": "cc287de58bb0a88b7bf2ebe679cfdcf855d9d1df97cb6ee7c8ca7e268ef8a147",
+      "source": "CNBC",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "publishedAtSgt": "2026-12-03T05:37:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Snowflake shares rose 10% in extended trading after the data analytics software maker reported a revenue beat but delivered lower profit than expected. Adjusted earnings exclude stock-based compensation costs. Meanwhile, Snowflake is seeing growth as clients adopt artificial intelligence services.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:01+08:00"
+    },
+    {
+      "id": "dc6ba7bc0d6106d69fcb7204bb5aba032312d5c5f3aefbadf4b21f67045f8caa",
+      "source": "CNBC",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "publishedAtSgt": "2026-12-03T05:28:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The National Security Agency on Wednesday urged businesses to immediately upgrade digital systems to combat emerging artificial intelligence risks following a significant encryption breakthrough. AI labs have also disclosed and discussed the impact of these discoveries with the U.S. Businesses typically use cryptography to protect sensitive data, but the findings raise questions about how AI advancements can affect cryptographic systems created to withstand future quantum computing attacks.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:01+08:00"
+    },
+    {
+      "id": "034670f4a2e6dee1457d637b23b30c9e151f111fe722b350079f5d1fe7b5f02d",
+      "source": "CNBC",
+      "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+      "publishedAtSgt": "2026-12-03T04:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The Trump administration on Wednesday signaled it will allow renewable energy projects to proceed after Congress passed sweeping, bipartisan legislation to streamline the permitting process for major infrastructure. Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office. Energy Secretary Chris Wright told CNBC later Wednesday that the legislation is a win not only for the oil and gas industry but also for renewables.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:02+08:00"
+    },
+    {
+      "id": "291e3df1c344912a79f12c07126cfc849d0e9d665f04fbbfa2af2e30130aea3d",
+      "source": "CNBC",
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "publishedAtSgt": "2026-12-03T04:08:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Elizabeth Warren, D-Mass., and Ron Wyden, D-Ore., are opening a new front in the congressional scrutiny of Nvidia, questioning whether the chipmaker changed its accounting practices to conceal sales tied to suspected chip smuggling, according to a letter obtained by CNBC. In the Wednesday letter to Nvidia CEO Jensen Huang, the senators asked why the company stopped separately reporting billions of dollars in sales billed to customers in Singapore after federal investigators in May 2025 began...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "id": "569d31f501546ba62ec785055b1f6b120ac1a6fe7c33e18382bd60a791311bd7",
+      "source": "CNBC",
+      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "publishedAtSgt": "2026-12-03T01:48:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Huang faced more than 11 hours of closed-door questioning from lawmakers on Capitol Hill as both Democrats and Republicans seek answers about the Nvidia boss' relationship with Megaspeed executive Alice Huang, a suspected Chinese spy; alleged chip smuggling to China; and his relationship with President Donald Trump and the White House. John Moolenaar, R-Mich., chairman of the House Select Committee on China, also described Huang's testimony as a shift on chip diversion.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-03T17:13:02+08:00"
+    },
     {
       "id": "95d4bed9401cf4e3d1ddba3544c29d5cea8176f7f897a8cdc202ef8352c21d77",
       "source": "CNBC",
@@ -1434,183 +1611,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-11-25T02:58:11+08:00"
-    },
-    {
-      "id": "c90267599d98b09c445a1bac902d4a36fd186bae11f77bc8f85341e91577b923",
-      "source": "CNBC",
-      "title": "As Anthropic falls below its IPO price, here's how big-money traders are reacting",
-      "publishedAtSgt": "2026-11-25T02:17:12+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Anthropic shares are back trading below the IPO price after a 13% sell-off Tuesday and a 1.5% drop Monday, despite a broad rally in most big-tech AI names. Trading below $76 Tuesday, the stock's now 8.5% below its IPO level and 34% below its intraday high of $115. Options volume on the stock is picking up as the shares drop and implied volatility jumps to 96, according to ThinkOrSwim data.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:09+08:00"
-    },
-    {
-      "id": "f3fd6079390c68fb2625f69c6b913339c09bb1831f76919e0a9e23c8a1737777",
-      "source": "CNBC",
-      "title": "Treasury yields are steady after inflation warning from New York Fed's Williams, investors await 5-year auction",
-      "publishedAtSgt": "2026-11-25T02:01:33+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Treasury yields were steady on Tuesday as investors took stock of a speech by John Williams of the New York Fed and looked ahead to a 5-year bond auction due later in the session. The 2-year Treasury note yield, the most sensitive to short-term Federal Reserve interest rate decisions, was higher by more than 1 basis point at 4.679%.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:13+08:00"
-    },
-    {
-      "id": "30b3f5ec079bfb707e2c3ce734374b315248bb1e294a911cf81fc4d1ca5b499f",
-      "source": "CNBC",
-      "title": "Anthropic sinks 8%, falling below $83 IPO price, but analysts are still largely positive",
-      "publishedAtSgt": "2026-11-25T01:30:26+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Shares of Anthropic fell 8% on Tuesday, sending the stock below the artificial intelligence company's $83 IPO price. Investors eagerly awaited Anthropic's debut in hopes that the company would revitalize the broader AI trade, which has been volatile in recent weeks over concerns about the feasibility of a multitrillion-dollar infrastructure buildout.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:09+08:00"
-    },
-    {
-      "id": "c8a26e1929c100520e284021268fd476759a64016d5d91d6da2d55685d7a3229",
-      "source": "CNBC",
-      "title": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years",
-      "publishedAtSgt": "2026-11-24T23:49:27+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Insmed shares rose 14.3% to roughly $170.40 in morning trading, while Sanofi stock climbed 8% in Paris. Investors are also calling for sustainable revenue growth as major drugs lose exclusivity. \"Sanofi could offer a far more attractive investment opportunity given the significantly improved growth outlook,\" Barclays said in a note early Tuesday.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:16+08:00"
-    },
-    {
-      "id": "c33019bb263dc95d016517e1b2138f8a4ebec25607018c53da2a68db496a8ac8",
-      "source": "CNBC",
-      "title": "Kushner-backed OakNorth secures U.S. bank charter as global digital banks push into America",
-      "publishedAtSgt": "2026-11-24T23:34:10+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/oaknorth-us-bank-charter.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The U.K.'s OakNorth has secured a federal bank charter, saying it is the first foreign digital bank to do so, as international competitors vie for U.S. The charter clears OakNorth, which is backed by Jared Kushner's private equity firm, to acquire Michigan-based Community Unity Bank, subject to an $80 million capital injection, according to approval documents issued by the Office of the Comptroller of the Currency on Nov.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:16+08:00"
-    },
-    {
-      "id": "2246ecafae5e080c85eb89d160909fea7ac906f27274845ec850ec94315e200c",
-      "source": "CNBC",
-      "title": "Commercial real estate activity falls 14% in October, as interest rates rise",
-      "publishedAtSgt": "2026-11-24T23:05:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/commercial-real-estate-activity-falls-14percent-in-october.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. After settling in the low-to-mid-4% range, the yield on the 10-year Treasury moved above 5% and has been wavering around there with the potential to move even higher due to stubborn inflation. During $100 oil earlier this year, it didn't dip.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "id": "a01c3b45a2e18d1f392a63a8ab4bb783bd1528bb97e99c4cbcb372a7462d42da",
-      "source": "CNBC",
-      "title": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
-      "publishedAtSgt": "2026-11-24T22:51:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "The consumer electronics retailer reported comparable sales growth of 6.1%, a significant beat over expectations of 2.3%, according to market intelligence platform StreetAccount. The company said that growth was its highest in five years. It reported a domestic comparable sales increase of 6.2% and international comparable sales growth of 4.9%.",
-      "feeds": [
-        "latest",
-        "business",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "id": "deed420731c7980faf45b2c13c069aebb4570fec49f27e9a03460218db9b591d",
-      "source": "CNBC",
-      "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks",
-      "publishedAtSgt": "2026-11-24T22:46:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Privacy-focused messaging application Signal is tightening protections against artificial intelligence agents that can access information displayed on users' screens, citing concerns over privacy and security. Signal said AI agents built into mobile operating systems, such as Google's Gemini and Apple's Siri with onscreen awareness, can \"scan\" information on users' screens, potentially capturing and storing Signal data outside its control.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "id": "c954d3ad0aeefbb322c8948fc645e5d936c856a01421b07465a8fafd7661903f",
-      "source": "CNBC",
-      "title": "Some U.S. food banks see demand top pandemic levels",
-      "publishedAtSgt": "2026-11-24T20:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/us-food-banks-demand-snap.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "economy ground to a halt — and many of the people now seeking food also have jobs. In the Federal Reserve's October Beige Book, the central bank's New York regional branch described a sharp rise in first-time food pantry users. One nonprofit leader told the Federal Reserve Bank of New York that the strain was comparable to the pandemic, \"but without the same philanthropic and government support.\" Data from Plentiful, a technology platform that connects people with food pantries and tracks their...",
-      "feeds": [
-        "latest",
-        "business"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "id": "7522e88ae688242fa3e207f80004d93223d5dd00b79dee24eb6fe1c7d94ab3f2",
-      "source": "CNBC",
-      "title": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-      "publishedAtSgt": "2026-11-24T13:05:08+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Treasury on Monday announced new sanctions on more than two dozen Iranian exchange houses, front companies and key personnel as part of what it called \"a sweeping effort to disrupt Iran's global shadow banking networks.\" Iran's economy has come under growing pressure as Washington expanded sanctions under its so-called \"Operation Economic Outcast\" since August, aimed at crippling financial networks behind the country's oil revenue.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "id": "e103a89314dae2c25702a82c947724e7a7148ec9f6d60f2fc116b5e47420ef10",
-      "source": "CNBC",
-      "title": "Six key questions raised by Jensen Huang's return to Nvidia",
-      "publishedAtSgt": "2026-11-24T11:05:49+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-politics-market.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "11 to retain records related to Nvidia exports of advanced AI chips to China and associated national security concerns. The longer-term question, he said, is whether customer orders and artificial intelligence investment can sustain that pace. Luria told CNBC that concerns about the broader AI trade remain, including the cost of financing data centers, potential overbuilding by neocloud companies and obstacles to building new facilities.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
     }
   ]
 }
