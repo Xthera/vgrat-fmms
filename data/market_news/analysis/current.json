@@ -1,10 +1,337 @@
 {
-  "generatedAtSgt": "2026-12-02T12:58:37.608947+08:00",
+  "generatedAtSgt": "2026-12-03T17:30:16.413634+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 175,
+  "articleCount": 166,
   "analyses": [
+    {
+      "articleId": "cea472a99c498f118d71efee50a24d8cb8e28f6ee38c085d5b34bc030e9dfcab",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Iran's military has threatened regionwide retaliation against Middle Eastern energy infrastructure, including oil terminals, if its own facilities are targeted amidst ongoing conflicts.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Middle East",
+        "Iran",
+        "USA"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil & Gas"
+      ],
+      "investorImpact": "Increased geopolitical tensions in the Middle East threaten global energy supplies and could drive up oil prices and market volatility.",
+      "reasoning": "Classified as GEOPOLITICAL due to threats involving military conflict and energy infrastructure, which directly impacts energy markets and investor risk sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+      "publishedAtSgt": "2026-12-03T13:43:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-03T17:12:59+08:00"
+    },
+    {
+      "articleId": "0e7afb52d795b7554aed40193648da14d97c2a5cd70f7948d46a0be926f189ae",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Warren Buffett's long-term investing strategy and the power of compounding are highlighted as principles that everyday investors can apply through patience and discipline.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Provides general educational value on long-term investing principles and compounding, but contains no immediate actionable market data or specific asset recommendations.",
+      "reasoning": "Classified as MARKET because it discusses overarching investment strategy principles associated with Warren Buffett. Importance is set to LOW due to its general educational nature rather than breaking market-moving news.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
+      "publishedAtSgt": "2026-12-03T08:13:48+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "articleId": "0acdd4c09a484eb27d425e5e0ae2479fdd8e00170f610649a1797883c47da1b7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Jim Cramer shares his perspective on Berkshire Hathaway's top stock holdings, reiterating a positive stance on Apple and American Express based on valuations and business quality.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials",
+        "Conglomerates"
+      ],
+      "investorImpact": "Provides general commentary on major equity holdings like Apple and American Express, but offers little actionable short-term market alpha for institutional portfolio adjustments.",
+      "reasoning": "Classified under MARKET as it discusses individual equity performance and valuation opinions by a media analyst, but maintains LOW importance and false fund monitoring relevance as it is standard media commentary rather than material fundamental news.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+      "publishedAtSgt": "2026-12-03T07:34:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "articleId": "b34f4a05af55180f5e8962160b340e385bc1c76d793c40396807d7da2839e783",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Salesforce shares dropped 10% in extended trading after reporting a weak quarterly earnings and revenue forecast, while also noting that artificial intelligence services, including integrations with OpenAI, are contributing to growth.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "The significant 10% drop in Salesforce stock highlights downside risks and weaker forward guidance in the software sector, impacting investor sentiment around enterprise tech valuations and AI monetization timelines.",
+      "reasoning": "Classified as MARKET due to the major stock price reaction following an earnings and guidance report. It is important for fund monitoring as it reflects sector-specific headwinds in cloud and enterprise software despite AI integration efforts.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "publishedAtSgt": "2026-12-03T07:09:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-03T17:12:59+08:00"
+    },
+    {
+      "articleId": "075a2cc7983b7bd1c945ce34bce46973dda72d9f471e8cd85e682b337d1f2169",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia faces scrutiny following testimonies and reports involving executive connections and potential advanced semiconductor chip diversion to Chinese companies, prompting remarks from U.S. officials regarding ongoing investigations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Regulatory and geopolitical scrutiny regarding chip exports and executive conduct poses headline risk and potential compliance headwinds for Nvidia and the broader semiconductor sector.",
+      "reasoning": "The article details congressional testimony and U.S. government commentary concerning potential chip diversion and executive associations, directly impacting Nvidia's regulatory and geopolitical risk profile.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "publishedAtSgt": "2026-12-03T06:41:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "articleId": "8a60133b68a27eaaa4276d99d0f9c1044863cacf882848d1e6e9213cf6d6a34f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Investment managers suggest that current market conditions present an appealing opportunity to invest in quantum computing companies following a recent downtrend in the AI trade, highlighting potential long-term returns.",
+      "assetClasses": [
+        "Equities",
+        "ETFs"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Quantum Computing"
+      ],
+      "investorImpact": "Investors may find attractive entry points in quantum computing equities and related ETFs following recent sector pullbacks, though holdings require a long-term investment horizon.",
+      "reasoning": "The article discusses market opportunities and investment prospects in the quantum computing sector following a recent tech downtrend, making it relevant for market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "publishedAtSgt": "2026-12-03T06:36:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-03T17:13:01+08:00"
+    },
+    {
+      "articleId": "cc287de58bb0a88b7bf2ebe679cfdcf855d9d1df97cb6ee7c8ca7e268ef8a147",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Snowflake shares rose 10% in extended trading after reporting a third-quarter revenue beat and strong forecast, driven by AI service adoption, despite reporting lower profit than expected when including adjusted metrics.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "Investors reacted positively to the revenue beat and strong forecast, lifting shares by 10% in extended trading, though mixed earnings metrics like lower profit warrant monitoring.",
+      "reasoning": "Classified as MARKET due to the equity price movement following a major company earnings report, with MIXED sentiment reflecting the revenue beat paired with lower profit expectations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "publishedAtSgt": "2026-12-03T05:37:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-03T17:13:01+08:00"
+    },
+    {
+      "articleId": "dc6ba7bc0d6106d69fcb7204bb5aba032312d5c5f3aefbadf4b21f67045f8caa",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The NSA is urging businesses to accelerate encryption upgrades following an artificial intelligence breakthrough and discoveries that raise security risks for cryptographic systems.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "The urgent call for faster encryption upgrades highlights growing cybersecurity vulnerabilities driven by AI advancements, which may increase corporate and government spending on cybersecurity solutions.",
+      "reasoning": "Classified under technology due to the intersection of AI discoveries and cryptographic security, with medium importance given the potential implications for cybersecurity sector spending and enterprise risk management.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "publishedAtSgt": "2026-12-03T05:28:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-03T17:13:01+08:00"
+    },
+    {
+      "articleId": "034670f4a2e6dee1457d637b23b30c9e151f111fe722b350079f5d1fe7b5f02d",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "The Trump administration has signaled it will stop blocking renewable energy projects following the passage of a bipartisan congressional permitting reform bill for major infrastructure, benefiting both traditional oil and gas and renewable sectors.",
+      "assetClasses": [
+        "Equities",
+        "Infrastructure"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Utilities"
+      ],
+      "investorImpact": "The removal of administrative roadblocks for renewable energy projects combined with permitting reform reduces regulatory uncertainty, which is positive for renewable energy developers and infrastructure investors.",
+      "reasoning": "Classified as GEOPOLITICAL due to the direct involvement of the presidential administration and federal legislation impacting a major regulated sector. It is important for funds exposed to energy and infrastructure assets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+      "publishedAtSgt": "2026-12-03T04:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-03T17:13:02+08:00"
+    },
+    {
+      "articleId": "291e3df1c344912a79f12c07126cfc849d0e9d665f04fbbfa2af2e30130aea3d",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Senators Elizabeth Warren and Ron Wyden are questioning Nvidia CEO Jensen Huang regarding whether the company altered its accounting practices to conceal billions of dollars in sales tied to suspected chip smuggling, specifically concerning reporting changes for customers in Singapore.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Increased regulatory and congressional scrutiny on Nvidia poses headline and compliance risks, which could introduce volatility for technology equities and semiconductor sector sentiment.",
+      "reasoning": "The article details a high-profile congressional inquiry into accounting and sales practices of a major semiconductor company, making it directly relevant for technology sector monitoring and governance risk assessment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "publishedAtSgt": "2026-12-03T04:08:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-03T17:13:00+08:00"
+    },
+    {
+      "articleId": "569d31f501546ba62ec785055b1f6b120ac1a6fe7c33e18382bd60a791311bd7",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia CEO Jensen Huang admitted during closed-door congressional testimony that company chips had been diverted to China, as lawmakers investigated chip smuggling allegations, ties to a suspected Chinese spy, and political relationships.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The admission of chip diversion to China heightens regulatory and geopolitical risks for Nvidia and the broader semiconductor sector, potentially leading to stricter export controls and compliance scrutiny.",
+      "reasoning": "Classified as GEOPOLITICAL and HIGH importance due to direct regulatory scrutiny on a major semiconductor leader regarding export control violations and U.S.-China trade relations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "publishedAtSgt": "2026-12-03T01:48:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-03T17:13:02+08:00"
+    },
     {
       "articleId": "95d4bed9401cf4e3d1ddba3544c29d5cea8176f7f897a8cdc202ef8352c21d77",
       "relevant": true,
@@ -480,6 +807,37 @@
       "collectorRelevanceScore": 100,
       "collectorRelevanceReason": "financial_market_legal_story",
       "collectedAtSgt": "2026-12-02T12:42:37+08:00"
+    },
+    {
+      "articleId": "4832c6d5c3348ca01cf113a558404f4c2b53baa5152fbb1b9e2aba1467307a02",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "South Korea's exports more than doubled in November, hitting a monthly record driven by a 265% surge in semiconductor shipments. Cumulative annual exports surpassed $1 trillion for the first time.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "South Korea"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Manufacturing"
+      ],
+      "investorImpact": "The massive surge in South Korean semiconductor exports highlights robust global demand for tech hardware, signaling strength for the technology sector and broader Asian equities.",
+      "reasoning": "The article reports major macroeconomic data reflecting historic export growth and semiconductor demand, making it highly relevant for economic and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "publishedAtSgt": "2026-12-01T16:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
     },
     {
       "articleId": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
@@ -4655,626 +5013,6 @@
       "collectorRelevanceScore": 57,
       "collectorRelevanceReason": "supporting_market_description",
       "collectedAtSgt": "2026-11-20T07:06:59+08:00"
-    },
-    {
-      "articleId": "18c8ccea8736f5ef4bf145f5103cede579e66f9894604269301ed62f6afc6cfe",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "The upcoming Anthropic IPO is expected to create hundreds of centimillionaires and drive the formation of new, leaner family offices, personal investment companies, venture funds, and investor partnerships to manage the resulting wealth windfalls.",
-      "assetClasses": [
-        "Private Equity",
-        "Venture Capital",
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financial Services"
-      ],
-      "investorImpact": "The proliferation of leaner family offices and new venture funds spawned by AI wealth creation highlights growing private market liquidity and shifts in how high-net-worth individuals manage concentrated tech sector windfalls.",
-      "reasoning": "Classified as MARKET due to its focus on IPO wealth creation and the structural evolution of private investment vehicles. Sentiment is positive given the wealth generation and new investment opportunities discussed.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic IPO, AI wealth spawn a new, leaner kind of family office",
-      "publishedAtSgt": "2026-11-19T22:57:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ai-wealth-spawn-a-new-leaner-kind-of-family-office.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-20T07:07:03+08:00"
-    },
-    {
-      "articleId": "2d52cd1386723763581a7f19afcfa3cefb9f94f39ea391b881800dc0d871e1f4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Anthropic's IPO prospectus indicates that shares will be available to retail investors through major brokerages like Charles Schwab, Fidelity, Robinhood, SoFi, and E*Trade, which enforce anti-flipping policies to discourage quick selling of IPO shares.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Retail investors participating in the Anthropic IPO must be aware of brokerage anti-flipping penalties, which could restrict quick liquidity and trading strategies immediately following the public debut.",
-      "reasoning": "Classified as MARKET due to its focus on IPO mechanics and brokerage trading rules for a prominent technology company. Important for monitoring retail investor behavior and market access dynamics surrounding major primary issuances.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Anthropic IPO: Investors who flip the stock may face brokerage penalty",
-      "publishedAtSgt": "2026-11-19T21:05:40+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-flipping-rules.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 100,
-      "collectorRelevanceReason": "financial_market_legal_story",
-      "collectedAtSgt": "2026-11-19T21:31:05+08:00"
-    },
-    {
-      "articleId": "5e84084c113b2c81aa47ced58ebad572ceacddcef1235b33cae5b30b580b26d7",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "According to the CNBC Family Office Portfolio Tracker, family offices increased their stock holdings in the third quarter while hedging AI-related risks by increasing bets on the financial sector, showing resilience despite tech weakness and bubble concerns.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Investors can gauge institutional sentiment and risk management strategies from ultra-high-net-worth family offices, noting a rotation or hedging strategy away from pure-play AI tech into financials.",
-      "reasoning": "The article reports on broad institutional portfolio shifts among family offices, highlighting asset allocation trends which are critical for market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Family offices move more money into stocks, hedge AI risk, according to CNBC Family Office Portfolio Tracker",
-      "publishedAtSgt": "2026-11-19T20:46:28+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/family-offices-moved-more-money-into-stocks-but-hedged-ai-risk.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T21:31:05+08:00"
-    },
-    {
-      "articleId": "0bdb467186da0a189988140e494845ba3a2953c8c07bf443831ab484db92cc6d",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Anthropic has lifted Nasdaq futures and tech stocks ahead of its record-breaking IPO, raising $81.3 billion by selling around 980 million shares and surpassing SpaceX's record IPO from June. Retail investors can access the offering through certain mutual funds or ETFs, while the massive IPO provides a major alternative vehicle for AI sector exposure.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The record-breaking IPO by Anthropic provides a significant positive catalyst for tech stocks and Nasdaq futures while offering investors a major new vehicle to gain exposure to the artificial intelligence trade, though it may also shift capital dynamics within the sector.",
-      "reasoning": "Classified as MARKET due to its direct impact on Nasdaq futures and tech equities driven by a historic IPO event. It is important for fund monitoring as it affects broader technology sector sentiment and portfolio allocation alternatives.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic lifts Nasdaq futures and tech stocks ahead of its record-breaking IPO",
-      "publishedAtSgt": "2026-11-19T20:30:29+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/anthropic-lifts-nasdaq-futures-and-tech-stocks-ahead-of-its-record-breaking-ipo.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T21:31:06+08:00"
-    },
-    {
-      "articleId": "61a6b96a7100e892b9bf4305fdb5bff20ecd2cc9a03986dce5c75c650cef4824",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Anthropic's IPO is slated to be the largest in history by dollar amounts and one of the most rapid wealth creation events, with the average employee projected to be worth over $40 million and hundreds worth over $100 million based on SEC filings and investors.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The massive IPO highlights extreme wealth generation in the artificial intelligence sector, signaling robust public market demand for leading AI companies and potential liquidity shifts for high-net-worth consumers.",
-      "reasoning": "The article covers a major market event—a historic IPO with massive capital and wealth creation implications in the technology sector, making it highly relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic IPO could create thousands of multimillionaire employees",
-      "publishedAtSgt": "2026-11-19T20:30:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-could-create-thousands-of-multimillionaire-employees.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T21:31:05+08:00"
-    },
-    {
-      "articleId": "49cb0a42b7c4e4eb3a7ad58dd35e2f03ce2e833af8a416c45d0390223454ed10",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "The IEA reports that global data center electricity use could double by 2030, driven by surging power demands and significant infrastructure investments. Additionally, renewable power generation is projected to grow substantially faster over the next decade, while recent energy crises may accelerate global electrification efforts.",
-      "assetClasses": [
-        "Equities",
-        "Infrastructure",
-        "Commodities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Utilities",
-        "Energy"
-      ],
-      "investorImpact": "Investors in technology infrastructure, data centers, and renewable energy will find significant growth opportunities and capital expenditure requirements as power demand doubles by 2030, impacting utility grids and energy suppliers.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on data center electricity demand and energy infrastructure projections reported by the IEA. It is highly important and fund-monitoring relevant because it highlights major structural shifts in energy demand and infrastructure spending affecting technology and utility sectors globally.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Data center electricity use could double by 2030, IEA says",
-      "publishedAtSgt": "2026-11-19T19:34:24+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-19T21:31:06+08:00"
-    },
-    {
-      "articleId": "7b1425c0684501b2b46aa30eba9be87425885fdab1934ff241dd4074bd9cffbf",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Novartis raised its blockbuster drug forecasts to $18 billion while addressing investor concerns about long-term growth beyond 2031 and patent expiries on older drugs, with shares falling 2.4% in Swiss trading.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Switzerland",
-        "Global"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Pharmaceuticals"
-      ],
-      "investorImpact": "Investors are weighing the upgraded forecasts for growth drugs against the looming patent expiries of older drugs and questions about long-term sustainability past 2031, which drove a temporary drop in share price.",
-      "reasoning": "The article details corporate guidance updates and market reaction for a major pharmaceutical company, providing relevant insights for healthcare sector and equity monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last",
-      "publishedAtSgt": "2026-11-19T17:57:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 95,
-      "collectorRelevanceReason": "business_market_event",
-      "collectedAtSgt": "2026-11-19T21:31:06+08:00"
-    },
-    {
-      "articleId": "ff298b405a602a058d74678d68ae0e577d9c9f25e0194168e7223ede548da7fb",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "South Korean entertainment, gaming, and travel stocks rallied following the conclusion of a trade deal between Seoul and Beijing that grants Korean companies greater access to China's consumer market, with gaming firms like Krafton and Shift Up seeing notable gains.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "South Korea",
-        "China"
-      ],
-      "sectors": [
-        "Entertainment",
-        "Gaming",
-        "Travel"
-      ],
-      "investorImpact": "The trade agreement provides a positive catalyst for South Korean media, gaming, and travel sectors by opening up access to the Chinese consumer market, potentially boosting revenues and stock performance for companies operating in these industries.",
-      "reasoning": "The article highlights direct market movements and sector rallies resulting from a significant bilateral trade development between South Korea and China, making it highly relevant for equity market monitoring and regional sector strategies.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "'Parasite' backer and other South Korean media, gaming and travel stocks rally on China trade deal",
-      "publishedAtSgt": "2026-11-19T10:54:37+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/china-south-korea-trade-deal-films-gaming.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T11:40:51+08:00"
-    },
-    {
-      "articleId": "4597895641cffe4d9dcdfefd97d8b6a0273275f7cc650237df506e40ed02fbc7",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Palo Alto Networks stock surged significantly in after-hours and regular trading sessions following a strong earnings report and growing recognition of cybersecurity's critical role in the artificial intelligence era.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity"
-      ],
-      "investorImpact": "Highlights strong market demand and positive sentiment for cybersecurity equities driven by the AI expansion, offering growth opportunities for tech-focused portfolios.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on cybersecurity and AI integration. The sentiment is POSITIVE because of the stock surge and strong market performance. Fund monitoring is relevant as it reflects sector trends in tech and security.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Palo Alto stock surges as all signs point to how important cybersecurity is in the AI age",
-      "publishedAtSgt": "2026-11-19T09:29:06+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/18/palo-alto-surges-as-all-signs-point-to-cybersecurity-need-in-the-ai-age.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-19T11:40:51+08:00"
-    },
-    {
-      "articleId": "ed068a456aa323875d8dc016a1275dc2dfca111925cf6083578bd8b8e5793787",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Palo Alto Networks shares surged over 7% following a strong fiscal first-quarter earnings beat and the announcement of a $4.5 billion acquisition of AI startup Applied Compute, reflecting high demand for cybersecurity amid rising AI threats.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity"
-      ],
-      "investorImpact": "The positive earnings report and large strategic acquisition signal robust demand in the cybersecurity sector, potentially boosting investor confidence in tech equities with AI integration strategies.",
-      "reasoning": "Classified as MARKET due to direct stock price movement and earnings results, with HIGH importance given the scale of the $4.5 billion acquisition and strong earnings beat.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings",
-      "publishedAtSgt": "2026-11-19T08:07:06+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T11:40:51+08:00"
-    },
-    {
-      "articleId": "fed881d169742ef5e5207381d1ee7dbe695022f28a3cc432e8c8fe71ae5e3cca",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Foreign capital inflows have helped Indian equities recover as global managers diversify out of artificial intelligence trades, driven by strong economic growth and corporate earnings. However, accelerating inflation has recently breached the central bank's comfort level, posing a new risk to the market rally.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "India"
-      ],
-      "sectors": [],
-      "investorImpact": "Investors allocating to Indian equities must weigh the benefits of strong economic growth and corporate earnings against the emerging headwind of accelerating inflation, which could impact monetary policy and market valuations.",
-      "reasoning": "Classified as ECONOMIC because it deals with macroeconomic factors such as foreign portfolio flows and inflation trends in India. The sentiment is MIXED as positive foreign inflows and economic growth are countered by the rising inflation threat. It is relevant for fund monitoring given its implications for emerging market equity allocations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Inside India newsletter: Foreign flows helped the market recover. Now it faces the inflation test",
-      "publishedAtSgt": "2026-11-19T08:01:23+08:00",
-      "url": "https://www.cnbc.com/2026/11/19/india-inflation-foreign-investor-nifty50.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-19T11:40:51+08:00"
-    },
-    {
-      "articleId": "a2fe064319058b9d01d7068f997a59524ff26dd8b98cbf6d33aa8500f90b2381",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Jim Cramer highlights a new challenge for Nvidia as Anthropic's blockbuster IPO draws investor enthusiasm and capital away from the chipmaker, offering an alternative way to invest in the artificial intelligence boom.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors may face rotation out of Nvidia shares into newly available AI pure-play IPOs like Anthropic, potentially impacting Nvidia's short-term valuation momentum.",
-      "reasoning": "The article discusses capital rotation within the technology sector driven by a major IPO competitor, which is relevant for portfolio managers monitoring AI exposure and market sentiment.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer says Nvidia has a new problem — and it has nothing to do with earnings",
-      "publishedAtSgt": "2026-11-19T07:46:32+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/nvidia-cramer-anthropic-ipo-ceo.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T11:40:51+08:00"
-    },
-    {
-      "articleId": "bcd1dff2a7aa4752e1a344a177f7f9f381bd64b5e8a9b8bd332e180d341afdd6",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "An early investor and vocal AI doomer is set to make billions from Anthropic's upcoming IPO on Nasdaq under ticker ANT, which is expected to be one of the largest IPOs of all time and the first public debut for an AI lab.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The IPO of Anthropic represents a monumental market event for the AI sector and equity markets generally, providing a crucial liquidity and valuation benchmark for generative AI pure-plays.",
-      "reasoning": "The article details a major upcoming public offering of a leading AI lab with significant financial implications, making it highly relevant for market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "One of AI's most notorious 'doomers' stands to make billions in Anthropic's IPO",
-      "publishedAtSgt": "2026-11-19T05:28:04+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/jaan-tallinn-anthropic-ipo-series-a-investment.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:48+08:00"
-    },
-    {
-      "articleId": "ac424bb09c4b2764cdc01d9916c5ef4ef7fb3a589bcf6bef78292e6a185e73b1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Anthropic priced its IPO at $83 per share, exceeding the expected range, ahead of its Nasdaq listing. This marks a major milestone for the artificial intelligence sector, driven by strong growth in 2026 from products like Claude Code.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The strong IPO pricing above expectations signals robust investor demand for leading artificial intelligence companies, which could positively impact broader tech sector sentiment and venture capital valuations.",
-      "reasoning": "The article details a major market event involving a leading AI company pricing its IPO above expectations, making it highly relevant for market monitoring and tech sector equity investments.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic prices IPO at $83 per share, above expected range, source tells CNBC",
-      "publishedAtSgt": "2026-11-19T05:22:04+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:48+08:00"
-    },
-    {
-      "articleId": "8d2debcbcabf92f409434dd29315d09d5c8c6fcd9648ca72e8b97acf9cd56733",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Cross-asset selling has occurred with slumping crypto prices, a sharp drop in metals prices from gold to copper, and a major Nvidia reversal despite strong earnings, as traders potentially rotate cash ahead of Anthropic's upcoming IPO.",
-      "assetClasses": [
-        "Equities",
-        "Commodities",
-        "Cryptocurrency"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Mining",
-        "Metals"
-      ],
-      "investorImpact": "Investors face heightened cross-asset volatility and potential liquidity shifts as capital rotates ahead of a major upcoming IPO, impacting major tech stocks and commodities alike.",
-      "reasoning": "The article is classified as MARKET and HIGH importance due to widespread cross-asset selling and significant volatility in major assets like Nvidia and metals, driven by anticipation of the Anthropic IPO.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia reverses, metals crash ahead of Anthropic IPO",
-      "publishedAtSgt": "2026-11-19T04:10:07+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/nvidia-reverses-metals-crash-ahead-of-anthropic-ipo-options-action-live.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:48+08:00"
-    },
-    {
-      "articleId": "148fe291c8b59b9b8be643407378e8129419ca3263ff8bea34f38549bcb85c94",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Jim Cramer advises investors to take profits on certain stocks for capital preservation amid selling pressure driven by capital reallocation ahead of Anthropic's upcoming initial public offering (IPO).",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors may experience near-term market volatility and selling pressure as capital is reallocated to accommodate major upcoming IPOs like Anthropic, suggesting a need for strategic portfolio rebalancing and profit-taking.",
-      "reasoning": "The article is classified under MARKET as it discusses stock market behavior, capital preservation strategies, and portfolio reallocations driven by major IPO activity, making it relevant for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Why Anthropic's hot IPO is bringing out sellers — plus, a silver lining of the down market",
-      "publishedAtSgt": "2026-11-19T03:46:12+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/18/why-anthropics-hot-ipo-is-bringing-out-sellers-plus-a-down-market-silver-lining.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:49+08:00"
-    },
-    {
-      "articleId": "bbf414404bc6704ce427213f762e6e5145c24038e100cb35159d08e2f617ff2f",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Federal Reserve minutes from October indicate that officials expect further interest rate hikes to combat persistent inflation and view artificial intelligence demand as a material source of inflation risk, even though they opted to hold rates steady temporarily.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Expectations of further rate hikes and persistent inflation pressures driven by structural factors like AI demand suggest higher-for-longer interest rates, creating valuation headwinds for equities and upward pressure on bond yields.",
-      "reasoning": "The article is classified under ECONOMIC because it discusses Federal Reserve policy, interest rate expectations, and macroeconomic inflation risks. It is important for fund monitoring as monetary policy directly impacts asset valuations across multiple classes.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
-      "publishedAtSgt": "2026-11-19T03:41:59+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-19T05:28:48+08:00"
-    },
-    {
-      "articleId": "29411bfdf1c9ea99c8e897956613ed9c37d6976fb6ed1f0c444506fdcd5deb90",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Anthropic is preparing for an initial public offering on the Nasdaq under the ticker ANT, offering 825 million shares at an expected price range of $70 to $78, with strong retail investor enthusiasm expected to rival the SpaceX debut.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The massive retail interest and high expected valuation for Anthropic's IPO signal strong ongoing investor appetite for major artificial intelligence sector debuts, creating potential new allocation opportunities and affecting broader technology sector sentiment.",
-      "reasoning": "Classified as MARKET due to the major upcoming IPO event and strong retail investor sentiment. It is classified as HIGH importance and fund monitoring relevant because high-profile tech IPOs impact equity markets and technology allocations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Retail investor enthusiasm for Anthropic IPO to rival SpaceX debut",
-      "publishedAtSgt": "2026-11-19T02:42:29+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-retail-investors.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:49+08:00"
-    },
-    {
-      "articleId": "f324169f9cbf0a18fd231b14584fd66fe36f35478a7f3884b70a0ba95407b981",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Apple has served as a safe haven within the technology sector as investors rotate away from other tech plays, prompting discussions on whether it is truly immune to market shifts and how to trade it with lower risk.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors holding or looking to trade Apple can use the insights to re-evaluate its safe-haven status and consider risk-mitigation strategies.",
-      "reasoning": "The article discusses market sentiment and trading strategies regarding Apple within the technology sector, making it relevant for market analysis and portfolio monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Is Apple the safe haven investors think it is? Here's a way to trade it with less risk",
-      "publishedAtSgt": "2026-11-19T02:10:21+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/is-apple-the-safe-haven-investors-think-it-is-heres-a-way-to-trade-it-with-less-risk.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:48+08:00"
-    },
-    {
-      "articleId": "8b64b3bf6d7bb9b73d57e66535c864e0d800e33c10fb708ed53ef6e49f060a88",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Nvidia CEO Jensen Huang agreed to appear before the Senate banking committee, while the House Energy and Commerce Committee requested briefings from interim CEO Colette Kress regarding chip exports and executive relationships, alongside inquiries for Lutnick regarding export controls.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Increased regulatory and congressional scrutiny on Nvidia and semiconductor exports could create headline volatility for tech equities and semiconductor valuations, impacting investor sentiment regarding trade policy and export restrictions.",
-      "reasoning": "The article details high-level legislative scrutiny involving a major semiconductor leader and export control policies, which falls under Geopolitical/Regulatory risk assessment for tech-heavy portfolios.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jensen Huang has agreed to appear before Senate banking committee, Chairman Scott says",
-      "publishedAtSgt": "2026-11-19T01:50:37+08:00",
-      "url": "https://www.cnbc.com/2026/11/18/jensen-huang-nvidia-tim-scott-congress.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:49+08:00"
-    },
-    {
-      "articleId": "56e30c894360b3d56a9ca5884e815245e35be17bcd3c80222403f6645c0c153b",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The S&P 500 reversed earlier gains and dropped after Federal Reserve Governor Christopher Waller warned of a potential half-point interest rate hike in December to tame inflation, overshadowing positive earnings and Anthropic's IPO.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financial",
-        "Technology"
-      ],
-      "investorImpact": "Investors face heightened volatility and downward pressure on equities as hawkish signals from the Federal Reserve raise the probability of aggressive monetary tightening.",
-      "reasoning": "The article is classified as MARKET and HIGH importance because it directly addresses broad equity market movements and macroeconomic policy shifts impacting market sentiment and valuations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer looks at what turned the market lower and where stocks could go next",
-      "publishedAtSgt": "2026-11-19T00:54:42+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/18/cramer-looks-at-what-turned-the-market-lower-where-stocks-could-go-next.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-19T05:28:49+08:00"
     }
   ]
 }
