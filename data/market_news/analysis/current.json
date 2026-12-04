@@ -1,10 +1,195 @@
 {
-  "generatedAtSgt": "2026-12-04T15:30:08.248688+08:00",
+  "generatedAtSgt": "2026-12-05T00:23:06.894186+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 158,
+  "articleCount": 164,
   "analyses": [
+    {
+      "articleId": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "The U.S. economy unexpectedly shed 6,000 jobs in November, complicating the outlook for the Federal Reserve as it approaches its upcoming meeting, while the unemployment rate edged lower.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Labor Market"
+      ],
+      "investorImpact": "The unexpected drop in employment complicates the Federal Reserve's policy decisions regarding interest rates, creating uncertainty for equity and fixed-income markets.",
+      "reasoning": "Classified as ECONOMIC because it deals with employment data and central bank policy expectations. Sentiment is MIXED due to the unexpected job losses contrasting with a lower unemployment rate. Importance is HIGH given its direct implications for monetary policy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "publishedAtSgt": "2026-12-04T23:52:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 63,
+      "collectorRelevanceReason": "supporting_economic_description",
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "articleId": "9b676768273dba6adce8adb6b86b0ea2513adb8371f67a3be7dbe257c9d44bfd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Major custodians like Schwab and Fidelity are implementing restrictions, increased minimums, leverage caps, and potential fee changes on tax-aware long-short accounts, prompting wealthy clients and their financial advisors to explore rival platforms and alternative vehicles like commingled funds from firms such as AQR and Quantinno.",
+      "assetClasses": [
+        "Equities",
+        "Alternative Investments"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Wealth Management"
+      ],
+      "investorImpact": "Wealthy investors and financial advisors utilizing tax-aware long-short accounts face friction from new custodian restrictions, driving potential asset flows toward alternative investment structures and rival custodian platforms.",
+      "reasoning": "The article is classified as MARKET and given MEDIUM importance because structural shifts in custody and tax-aware trading options directly impact wealth management practices and asset allocation flows among high-net-worth individuals.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "publishedAtSgt": "2026-12-04T23:35:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "articleId": "b7fee35aa1c665b45ecc9b671864cf4fc7a26105d2385f019b9332402d4041a5",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Fears regarding OpenAI's revenue targets and uncertainty surrounding Nvidia following Jensen Huang's hearing are weighing on Nasdaq futures. Chip stocks and neocloud group shares are falling in premarket trading amid reports of lower-than-expected internal revenue figures.",
+      "assetClasses": [
+        "Equities",
+        "Futures"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in technology and semiconductor equities face near-term volatility and downward pressure as market sentiment reacts to growth concerns surrounding key industry players like OpenAI and Nvidia.",
+      "reasoning": "The article directly addresses market movements affecting Nasdaq futures and technology shares due to specific earnings and regulatory uncertainties, making it highly relevant for market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "publishedAtSgt": "2026-12-04T23:19:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "articleId": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Neoclouds and semiconductor stocks plunged in premarket trading after a report indicated OpenAI is missing fourth-quarter revenue targets, raising investor concerns over the broader artificial intelligence sector valuations and monetization.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Cloud Computing"
+      ],
+      "investorImpact": "Investors holding positions in AI-related equities, semiconductor manufacturers, and neocloud providers face heightened volatility and valuation scrutiny as doubts grow over near-term monetization of AI infrastructure.",
+      "reasoning": "The article is classified as MARKET and HIGH importance because a major valuation bellwether like OpenAI facing revenue challenges directly triggers a broad sell-off across AI supply chain and cloud stocks, impacting fund portfolios exposed to technology growth assets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "publishedAtSgt": "2026-12-04T18:35:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "articleId": "a045799ad3a826b774bcf4eebe01c0e406e48b0df48af28e80b594a3c8ff90e7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "The UK's FTSE 100 closed at a record high as investors rotated away from volatile U.S. artificial intelligence stocks into traditional sectors like banking and mining, leading some to view the index's traditional makeup as an advantage amid current tech volatility.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Mining",
+        "Technology"
+      ],
+      "investorImpact": "Investors seeking diversification and defensive positioning away from U.S. tech and AI volatility may find opportunities in traditional equity markets like the UK's FTSE 100.",
+      "reasoning": "The article highlights a notable market rotation and outperformance of the FTSE 100 driven by investor aversion to AI-related volatility in U.S. markets. This provides useful context for cross-asset and geographic portfolio allocation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "publishedAtSgt": "2026-12-04T17:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "articleId": "53e6a94dc07e303a23ea95dda111b37df825e2806b1aa3bd4102de5045fd85ab",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Indonesia's sovereign wealth fund is actively courting global investors across strategic sectors such as data centers, energy, renewables, critical minerals, and advanced manufacturing, showcasing over $194 billion worth of projects at the New Asia Forum in Bali.",
+      "assetClasses": [
+        "Private Equity",
+        "Infrastructure",
+        "Direct Investment"
+      ],
+      "geographies": [
+        "Indonesia",
+        "Asia"
+      ],
+      "sectors": [
+        "Energy",
+        "Renewables",
+        "Technology",
+        "Manufacturing",
+        "Infrastructure"
+      ],
+      "investorImpact": "Presents significant cross-border investment opportunities in emerging market infrastructure, clean energy, and technology sectors, offering private capital deployment avenues in Southeast Asia.",
+      "reasoning": "Classified as MARKET due to the focus on global private capital raising and strategic infrastructure projects. Sentiment is POSITIVE reflecting active engagement and large-scale project presentations. Important for monitoring emerging market infrastructure and sovereign fund activity.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
+      "publishedAtSgt": "2026-12-04T16:38:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
     {
       "articleId": "b9d6f4198f8235ab2d5c60d8b00bb5220f47766f759e5fd85f36b08d4115e7d7",
       "relevant": true,
