@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-03T17:13:05+08:00",
+  "generatedAtSgt": "2026-12-04T15:11:58+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,247 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "b9d6f4198f8235ab2d5c60d8b00bb5220f47766f759e5fd85f36b08d4115e7d7",
+      "source": "CNBC",
+      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "publishedAtSgt": "2026-12-04T14:50:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The announcement comes as Southeast Asia's largest economy pushes to expand domestic mineral processing and capture more value from its natural resources. Speaking at the forum, Prabowo also outlined broader economic ambitions, saying he wants Indonesia to become \"one of the safest and most dependable places\" for economic development.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "962d5d47d67ec31d68dd4118ced78e8238e5eefddcf4980c71f7d126b90e8a31",
+      "source": "CNBC",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "publishedAtSgt": "2026-12-04T14:03:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month. The central bank's inflation forecasts are on \"the aggressive side,\" and it indicates at least two more hikes, Anubhuti Sahay, head of India economic research at Standard Chartered Bank, told CNBC.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "cf8b462aff20213a9ab0508cb366f0b7119f6aa1bacacd521d6eb5331e2f4d2b",
+      "source": "CNBC",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "publishedAtSgt": "2026-12-04T12:57:36+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investors are deploying millions of dollars in call options tied to the S&P 500, Nasdaq-100, semiconductor stocks and Tesla, according to a Thursday note from Susquehanna Financial Group. Chip stocks are also attracting bullish bets, with one investor spending $4.72 million on call options tied to the VanEck Semiconductor ETF, with a breakeven price roughly 5.5% above the fund's price at the time of the trade.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "ececec27275f68c29a4fa59c649ca40b2883033bae5fa79f99b7aa4edaa0b5a1",
+      "source": "CNBC",
+      "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+      "publishedAtSgt": "2026-12-04T12:14:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The two technology and business hubs will be linked by a daily Airbus A350-900 service, with flights taking roughly 14 to 17 hours depending on direction and time of year. Seattle's technology, cloud computing and aerospace sectors have strong commercial links with Singapore, which acts as a regional headquarters and investment hub for US multinational companies,\" he added.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:54+08:00"
+    },
+    {
+      "id": "efe88047d2191993369cb07a76f34a6dfbafb080b779fcbc760ca4afc7a91c42",
+      "source": "CNBC",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "publishedAtSgt": "2026-12-04T09:49:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "Two weeks after holding a record IPO, Anthropic is getting set to join the Nasdaq-100 Index as part of the benchmark's annual December reconstitution, Nasdaq said in a statement. Shares of Anthropic rose 8% to close at $121.04 on Thursday, above their opening price of $111.50 in their Nasdaq debut last month. The Nasdaq-100 tracks 100 of the largest non-financial companies listed on the Nasdaq stock exchange.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "70073afe932dafa9e1c7536b5a44c168c49c80adfa56b3f12f963bfe61d73229",
+      "source": "CNBC",
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "publishedAtSgt": "2026-12-04T07:53:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Amazon's first open-weight artificial intelligence model and Nvidia's planned expansion of its Nemotron family mark a broader U.S. On AI routing platform OpenRouter, Chinese labs accounted for 73% of tokens — the basic units of data that models break information into to read, reason, and generate responses — in the latest week tracked as of Dec. 3, according to a Five Badgers AI tracker, compared with 19% for U.S.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:54+08:00"
+    },
+    {
+      "id": "4e75ac05723e44062241f0d008eaa7bbbc17c5434e6c0b155fe57334b3e1aa50",
+      "source": "CNBC",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "publishedAtSgt": "2026-12-04T07:47:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "An artificial intelligence breakthrough in cryptography, which helps secure the internet, is sending shockwaves across industries and hitting a cybersecurity sector already scrambling to patch vulnerabilities and respond to attacks. Amir Shavitt, head of research at startup Zafran Security, called it a \"major earthquake.\" Anthropic announced Monday that its AI models found a way to solve math problems tied to advanced encryption systems.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "b8232345a601a6be35b8655e6e2a29f33254224db7630e7688de51343621b808",
+      "source": "CNBC",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "publishedAtSgt": "2026-12-04T05:37:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Tesla Board Chair Robyn Denholm said on Thursday that the automaker hasn't yet come to terms on a merger agreement with SpaceX, and told investors at the annual shareholders meeting that she's leading the company's special committee in the negotiations. Musk, the world's wealthiest person, currently holds about 80% of SpaceX and 20% of Tesla shares.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "963d8d9bf880c8345c8b6a561e78e5aef7f43e69365cfac81149a4ab92d45024",
+      "source": "CNBC",
+      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "publishedAtSgt": "2026-12-04T04:59:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "It was backed by the renewable energy and oil industries which have long complained that projects get bogged down in too much red tape. \"We brought together Republicans and Democrats, unions, business leaders, renewable energy, oil and gas producers, and Americans from all across the political spectrum,\" Trump said. Opponents believe the Trump administration will use the law to quickly advance oil and gas projects while continuing to obstruct renewable energy.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:53+08:00"
+    },
+    {
+      "id": "091bdbca76f56e01f2eabd23abf4b3d0f7ffbe2c7a9aa5fab66ae8944fdecd9f",
+      "source": "CNBC",
+      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "publishedAtSgt": "2026-12-04T04:31:42+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks after an urgent warning from big technology companies and the government about digital system vulnerabilities due to AI. The Club stocks surged at open and ran higher following circulation Wednesday night of a joint statement from Amazon , Anthropic, Apple , Cloudflare, Alphabet's Google, Microsoft , OpenAI, and Oracle in support of what the National Security Agency said earlier in the day about the immediate need for businesses to...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "8fad06c4c3ae82f2eb50cc87ec50badf933f273382587b240a24d3509e69986b",
+      "source": "CNBC",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "publishedAtSgt": "2026-12-04T03:55:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Tesla will hold its annual shareholder meeting Thursday in Austin, Texas, as investors seek more details on a potential merger. Shares of SpaceX have dropped about 6% since Oct. A major focus for investors will be the exchange ratio in the stock swap.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "d86ee93b17f1649162e5008b6388bef04f4465c02c0762d9c676d04076f85494",
+      "source": "CNBC",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "publishedAtSgt": "2026-12-04T02:01:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia artificial intelligence chips were used to train an Iranian-owned Chinese satellite's AI that targeted U.S. placed export restrictions on the A800 and other AI chips to prevent the most powerful artificial intelligence technology from falling into the hands of its enemies.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "8f5aa701916ad28110fad3246e387a79bfd987d95d76780e159e616cfa59df6f",
+      "source": "CNBC",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "publishedAtSgt": "2026-12-03T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "The National Security Agency said Wednesday that businesses urgently need to upgrade their digital systems to protect against artificial intelligence security risks that \"present a significant threat to cryptographic systems protecting sensitive information.\" Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement in response to the NSA warning.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
+    },
+    {
+      "id": "65d6431cb8060eaa6cf58992180535ed068f84319bb527843117b2b660495be1",
+      "source": "CNBC",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "publishedAtSgt": "2026-12-03T22:48:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Changes to AI chip compliance rules could have far-reaching implications for the whole tech sector, Ed Mills, Washington policy analyst at Raymond James, said. As well as the new interim rule from the Commerce Department, proposed legislation, the Remote Access Security Act, would also clamp down on China's AI chip access.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
+    },
+    {
+      "id": "33f76870e44e70e426c5ff7d0795c729c14bf38ffd0e90dacc501d06ee5c3f9e",
+      "source": "CNBC",
+      "title": "Buffett's best advice for most individual investors",
+      "publishedAtSgt": "2026-12-03T21:46:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investors have been souring on chip stocks, neoclouds, and other parts of the AI trade. Berkshire under Buffett was a proxy for the American economy — holding industrials, energy, technology, consumer staples and financials in the stock portfolio, while also owning a conglomerate of operating companies in everything from insurance to housing and aerospace.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
+    },
     {
       "id": "cea472a99c498f118d71efee50a24d8cb8e28f6ee38c085d5b34bc030e9dfcab",
       "source": "CNBC",
@@ -1369,248 +1610,6 @@
         "finance"
       ],
       "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "id": "af4cc59315ff7aedf75af4ef085243333ea0f7c5a66ea04e4cd6c4b3c12930a1",
-      "source": "CNBC",
-      "title": "Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade",
-      "publishedAtSgt": "2026-11-26T00:05:25+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Anthropic shares didn't even rally on Monday, when most stocks in the AI trade ripped higher on news of Jensen Huang's return to Nvidia as CEO. That's the main cloud over the AI trade stemming from Anthropic's stock price struggles. Nevertheless, investors are understandably trying to draw conclusions about the implications because a financially strong Anthropic is not enough on its own to keep the AI trade afloat.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:52+08:00"
-    },
-    {
-      "id": "a014a1be731e26caa160cc8923f6c5ee6d494881fe9256c8731ed34e57df6678",
-      "source": "CNBC",
-      "title": "Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say",
-      "publishedAtSgt": "2026-11-26T00:00:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "billionaire Todd Boehly's asset management company Eldridge have struck a deal to buy Lukoil's assets outside of Russia, sources confirmed to CNBC. International Development Finance Corporation and Catena Investments, based in the United Arab Emirates, are also parties to the deal, the sources said. The deal transfers Lukoil's international refineries and other production assets in Bulgaria, Romania, Africa and the Middle East to the U.S.-led group, the sources said.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:52+08:00"
-    },
-    {
-      "id": "f3cf88bc012293e66d6936436e607f6e220ca5ece3dcd26335c8766cc2848bff",
-      "source": "CNBC",
-      "title": "Wealthy investors seek tax savings from municipal bonds as yields remain elevated",
-      "publishedAtSgt": "2026-11-25T23:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/wealthy-investors-seek-tax-savings-from-municipal-bonds.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "For top-bracket investors, municipal bonds can offer a twofold benefit: tax-equivalent yields that approach long-run stock-market returns, and losses that may offset gains elsewhere in a portfolio, according to Ran Leshem, BlackRock's head of SMA solutions. \"We are seeing yields that haven't been around for quite a few years, so it's a good opportunity for clients to lock in yields at these higher rates.\" Rising yields earlier this fall pushed bond prices down, leaving some investors with paper...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:57+08:00"
-    },
-    {
-      "id": "0b37e6c97179665cf79415ee05c8a7f4c9d57b13cdbfe7a3fa22f55682d1c51f",
-      "source": "CNBC",
-      "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-      "publishedAtSgt": "2026-11-25T22:18:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Inflation moved further away from the Federal Reserve's target in October, reinforcing expectations that another interest rate hike is in the cards for December and raising questions about how much more work the central bank will have to do in 2027. The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate and nearly twice the central bank's goal.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T22:38:13+08:00"
-    },
-    {
-      "id": "1eadd96128cdca84aca75c3edd7626a4fcfaf1f1896ea1d37510daa31f29e366",
-      "source": "CNBC",
-      "title": "Our top 10 things to watch in the stock market Wednesday",
-      "publishedAtSgt": "2026-11-25T22:15:30+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/25/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Precious metals and bond yields are also falling, as investors brace for fresh tariff hikes and rate increases into year-end. The Fed's preferred inflation gauge came in hotter than expected , likely cementing another interest rate increase at the central bank's Dec. The Claude creator's IPO was supposed to be a clearing event for the AI trade, but that's not happened.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-25T22:38:13+08:00"
-    },
-    {
-      "id": "883019dd449cc337290c9a1b947077a97a621a9c26d72130647ec35995ef0bff",
-      "source": "CNBC",
-      "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
-      "publishedAtSgt": "2026-11-25T21:37:35+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The new tariffs will not stack on top of existing duties, except for China, which faces a 20% tariff on top of the 25% imposed in 2018 over forced technology transfers. The new duties on the world's second-largest economy could jump to 40% if it does not hold up its end of the trade truce agreed in Busan, South Korea, in Oct.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T22:38:13+08:00"
-    },
-    {
-      "id": "62fb4ffd58e3b2313d228f3316219527362afa8227b3047f62da53784b2fba61",
-      "source": "CNBC",
-      "title": "AI debt worries grow as Nvidia rebound masks Big Tech spending squeeze",
-      "publishedAtSgt": "2026-11-25T14:29:46+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/ai-debt-big-tech-spending-nvidia.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Jensen Huang's reinstatement as Nvidia CEO on Monday gave an already-rising stock market a further lift, with tech shares leading a broad rebound on Wall Street after last week's sharp sell-off as Anthropic's landmark IPO failed to lift the broader sector. But investors are now starting to ask harder questions about the bill for the AI build-out — and demanding evidence that the huge spending is actually adding value for shareholders, according to Dan Taylor, deputy chief investment officer and...",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T22:38:14+08:00"
-    },
-    {
-      "id": "e74b898190e8e9773261802dd390f9db5f7a9d6c69a8122645f87c5a27f3151b",
-      "source": "CNBC",
-      "title": "U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets",
-      "publishedAtSgt": "2026-11-25T10:43:33+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Chinese technology giant Huawei was convicted Tuesday in New York on multiple federal criminal charges, including fraud, U.S. sanctions violations and conspiracy to steal trade secrets, following a three-month trial, according to the U.S. A federal jury found Huawei and three of its subsidiaries guilty of multiple offenses, including bank and wire fraud and conspiracy to commit money laundering, the Justice Department said in a statement.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "id": "38910952eb3fe5319f0759cee947e95f7dcd0699a21c0a612876f07f0a842536",
-      "source": "CNBC",
-      "title": "SoftBank drops 14% as Wall Street AI sell-off ripples across Asian tech names",
-      "publishedAtSgt": "2026-11-25T09:57:29+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Asian technology stocks tumbled Wednesday, led by a rout in Japanese semiconductor stocks, as renewed concerns over the artificial intelligence trade rattles investors following an overnight sell-off on Wall Street. Japanese semiconductor stocks tied to the global AI supply chain were among the hardest hit. Technology conglomerate SoftBank Group shed 13.8%, while semiconductor inspection equipment maker Lasertec lost 10.15%.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "id": "48d08294c4ec8611b0cad9a6f47236c042dc00ae3e70dd747b3773263776b5ae",
-      "source": "CNBC",
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "publishedAtSgt": "2026-11-25T09:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "If not, Trump warned, the founder of the AI chip giant could hypothetically have taken a job in China. Nvidia \"was shaken without a single chip or model changing,\" said Winston Ma, an AI investor and adjunct professor of law at New York University. She also said a Meta engineer in Canada took an offer from a Chinese AI startup for a salary of 1.4 million yuan ($210,000), in addition to stock options.",
-      "feeds": [
-        "latest",
-        "finance",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "id": "8e4fc310cef964a3199a2b3fc1e5ac3f8f24c6c550acba67d0486f158d1826f4",
-      "source": "CNBC",
-      "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
-      "publishedAtSgt": "2026-11-25T06:07:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The company's overall sales more than doubled on an annual basis during the third quarter, driven by AI server demand. The company's largest line is its infrastructure solutions group, or ISG, which makes AI servers and systems, often based around AI chips from companies like Nvidia and AMD. \"Every AI order is vetted for access to capital, end customer quality, trade and export compliance and access to land and power,\" Clarke said on an earnings call with analysts.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "id": "7cb7987a013fb79f8811d1b1ca59646cd82322815e5847a5cc9fae732d63d11c",
-      "source": "CNBC",
-      "title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
-      "publishedAtSgt": "2026-11-25T06:03:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Abdulrahman Alfozan, the Saudi national accused of bugging an OpenAI executive conference room, will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Alfozan was stealing trade secrets, or to support the speculation that he was acting as an unregistered foreign agent for Saudi Arabia.\" The San Francisco U.S.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "id": "6fe426036e5dad6e41da7c07565b538e25aa76f014dd061977b6c6e32313de46",
-      "source": "CNBC",
-      "title": "Who qualifies for Costco’s $30-per-share dividend — plus, Meta puts share plan on hold",
-      "publishedAtSgt": "2026-11-25T03:23:59+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/24/who-qualifies-for-costcos-dividend-plus-meta-pauses-share-plan.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Tech stocks and the broader AI trade are facing a wave of selling, with Anthropic's drop below its $83 IPO price contributing to the negative sentiment. As the AI trade fell back, defensive sectors like healthcare and staples outperformed. The shares were intended to give Meta a way to fund its AI infrastructure buildout or make acquisitions without diluting CEO Mark Zuckerberg's voting power.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "id": "b73de41486b9e9895d668982eeba6ba7982e2c816a9558721c74e17869e3837a",
-      "source": "CNBC",
-      "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-      "publishedAtSgt": "2026-11-25T02:34:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 102,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Consumers grew significantly more optimistic in November in the wake of the midterm elections, with a growing number of Americans now seeing improvement in the labor market and expecting inflation to cool. While respondents \"continued to express frustration with high prices and rising costs,\" they also \"cited hope for the general economy,\" said Fergus McCormick, the board's senior economist for global indicators.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:09+08:00"
-    },
-    {
-      "id": "33b15103b5e2cc889bb0ec441ec470e777a07c705c49bedf658e466f2dadba7f",
-      "source": "CNBC",
-      "title": "Nvidia shares fall 7% as Huang comeback rally cools",
-      "publishedAtSgt": "2026-11-25T02:30:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Nvidia shares fell around 7% on Tuesday, paring a massive Monday rally that was sparked by the return of Jensen Huang as CEO. semiconductor stocks also trended lower after posting strong increases Monday. \"We believe reinstatement of CEO Jensen Huang RETURNS Investor CONFIDENCE in the AI trade,\" Mizuho analysts wrote in a note on Monday.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-25T02:58:11+08:00"
     }
   ]
 }

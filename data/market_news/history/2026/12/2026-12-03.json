@@ -5,6 +5,53 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "8f5aa701916ad28110fad3246e387a79bfd987d95d76780e159e616cfa59df6f",
+      "source": "CNBC",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "publishedAtSgt": "2026-12-03T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "The National Security Agency said Wednesday that businesses urgently need to upgrade their digital systems to protect against artificial intelligence security risks that \"present a significant threat to cryptographic systems protecting sensitive information.\" Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement in response to the NSA warning.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
+    },
+    {
+      "id": "65d6431cb8060eaa6cf58992180535ed068f84319bb527843117b2b660495be1",
+      "source": "CNBC",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "publishedAtSgt": "2026-12-03T22:48:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Changes to AI chip compliance rules could have far-reaching implications for the whole tech sector, Ed Mills, Washington policy analyst at Raymond James, said. As well as the new interim rule from the Commerce Department, proposed legislation, the Remote Access Security Act, would also clamp down on China's AI chip access.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
+    },
+    {
+      "id": "33f76870e44e70e426c5ff7d0795c729c14bf38ffd0e90dacc501d06ee5c3f9e",
+      "source": "CNBC",
+      "title": "Buffett's best advice for most individual investors",
+      "publishedAtSgt": "2026-12-03T21:46:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investors have been souring on chip stocks, neoclouds, and other parts of the AI trade. Berkshire under Buffett was a proxy for the American economy — holding industrials, energy, technology, consumer staples and financials in the stock portfolio, while also owning a conglomerate of operating companies in everything from insurance to housing and aerospace.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
+    },
+    {
       "id": "cea472a99c498f118d71efee50a24d8cb8e28f6ee38c085d5b34bc030e9dfcab",
       "source": "CNBC",
       "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
@@ -182,6 +229,6 @@
       "collectedAtSgt": "2026-12-03T17:13:02+08:00"
     }
   ],
-  "articleCount": 11,
-  "updatedAtSgt": "2026-12-03T17:13:02+08:00"
+  "articleCount": 14,
+  "updatedAtSgt": "2026-12-04T15:11:58+08:00"
 }

@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "b9d6f4198f8235ab2d5c60d8b00bb5220f47766f759e5fd85f36b08d4115e7d7",
+      "source": "CNBC",
+      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "publishedAtSgt": "2026-12-04T14:50:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The announcement comes as Southeast Asia's largest economy pushes to expand domestic mineral processing and capture more value from its natural resources. Speaking at the forum, Prabowo also outlined broader economic ambitions, saying he wants Indonesia to become \"one of the safest and most dependable places\" for economic development.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "962d5d47d67ec31d68dd4118ced78e8238e5eefddcf4980c71f7d126b90e8a31",
+      "source": "CNBC",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "publishedAtSgt": "2026-12-04T14:03:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month. The central bank's inflation forecasts are on \"the aggressive side,\" and it indicates at least two more hikes, Anubhuti Sahay, head of India economic research at Standard Chartered Bank, told CNBC.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "cf8b462aff20213a9ab0508cb366f0b7119f6aa1bacacd521d6eb5331e2f4d2b",
+      "source": "CNBC",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "publishedAtSgt": "2026-12-04T12:57:36+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investors are deploying millions of dollars in call options tied to the S&P 500, Nasdaq-100, semiconductor stocks and Tesla, according to a Thursday note from Susquehanna Financial Group. Chip stocks are also attracting bullish bets, with one investor spending $4.72 million on call options tied to the VanEck Semiconductor ETF, with a breakeven price roughly 5.5% above the fund's price at the time of the trade.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "ececec27275f68c29a4fa59c649ca40b2883033bae5fa79f99b7aa4edaa0b5a1",
+      "source": "CNBC",
+      "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+      "publishedAtSgt": "2026-12-04T12:14:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The two technology and business hubs will be linked by a daily Airbus A350-900 service, with flights taking roughly 14 to 17 hours depending on direction and time of year. Seattle's technology, cloud computing and aerospace sectors have strong commercial links with Singapore, which acts as a regional headquarters and investment hub for US multinational companies,\" he added.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:54+08:00"
+    },
+    {
+      "id": "efe88047d2191993369cb07a76f34a6dfbafb080b779fcbc760ca4afc7a91c42",
+      "source": "CNBC",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "publishedAtSgt": "2026-12-04T09:49:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "Two weeks after holding a record IPO, Anthropic is getting set to join the Nasdaq-100 Index as part of the benchmark's annual December reconstitution, Nasdaq said in a statement. Shares of Anthropic rose 8% to close at $121.04 on Thursday, above their opening price of $111.50 in their Nasdaq debut last month. The Nasdaq-100 tracks 100 of the largest non-financial companies listed on the Nasdaq stock exchange.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    },
+    {
+      "id": "70073afe932dafa9e1c7536b5a44c168c49c80adfa56b3f12f963bfe61d73229",
+      "source": "CNBC",
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "publishedAtSgt": "2026-12-04T07:53:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Amazon's first open-weight artificial intelligence model and Nvidia's planned expansion of its Nemotron family mark a broader U.S. On AI routing platform OpenRouter, Chinese labs accounted for 73% of tokens — the basic units of data that models break information into to read, reason, and generate responses — in the latest week tracked as of Dec. 3, according to a Five Badgers AI tracker, compared with 19% for U.S.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:54+08:00"
+    },
+    {
+      "id": "4e75ac05723e44062241f0d008eaa7bbbc17c5434e6c0b155fe57334b3e1aa50",
+      "source": "CNBC",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "publishedAtSgt": "2026-12-04T07:47:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "An artificial intelligence breakthrough in cryptography, which helps secure the internet, is sending shockwaves across industries and hitting a cybersecurity sector already scrambling to patch vulnerabilities and respond to attacks. Amir Shavitt, head of research at startup Zafran Security, called it a \"major earthquake.\" Anthropic announced Monday that its AI models found a way to solve math problems tied to advanced encryption systems.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "b8232345a601a6be35b8655e6e2a29f33254224db7630e7688de51343621b808",
+      "source": "CNBC",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "publishedAtSgt": "2026-12-04T05:37:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Tesla Board Chair Robyn Denholm said on Thursday that the automaker hasn't yet come to terms on a merger agreement with SpaceX, and told investors at the annual shareholders meeting that she's leading the company's special committee in the negotiations. Musk, the world's wealthiest person, currently holds about 80% of SpaceX and 20% of Tesla shares.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "963d8d9bf880c8345c8b6a561e78e5aef7f43e69365cfac81149a4ab92d45024",
+      "source": "CNBC",
+      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "publishedAtSgt": "2026-12-04T04:59:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "It was backed by the renewable energy and oil industries which have long complained that projects get bogged down in too much red tape. \"We brought together Republicans and Democrats, unions, business leaders, renewable energy, oil and gas producers, and Americans from all across the political spectrum,\" Trump said. Opponents believe the Trump administration will use the law to quickly advance oil and gas projects while continuing to obstruct renewable energy.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:53+08:00"
+    },
+    {
+      "id": "091bdbca76f56e01f2eabd23abf4b3d0f7ffbe2c7a9aa5fab66ae8944fdecd9f",
+      "source": "CNBC",
+      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "publishedAtSgt": "2026-12-04T04:31:42+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks after an urgent warning from big technology companies and the government about digital system vulnerabilities due to AI. The Club stocks surged at open and ran higher following circulation Wednesday night of a joint statement from Amazon , Anthropic, Apple , Cloudflare, Alphabet's Google, Microsoft , OpenAI, and Oracle in support of what the National Security Agency said earlier in the day about the immediate need for businesses to...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "8fad06c4c3ae82f2eb50cc87ec50badf933f273382587b240a24d3509e69986b",
+      "source": "CNBC",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "publishedAtSgt": "2026-12-04T03:55:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Tesla will hold its annual shareholder meeting Thursday in Austin, Texas, as investors seek more details on a potential merger. Shares of SpaceX have dropped about 6% since Oct. A major focus for investors will be the exchange ratio in the stock swap.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
+    },
+    {
+      "id": "d86ee93b17f1649162e5008b6388bef04f4465c02c0762d9c676d04076f85494",
+      "source": "CNBC",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "publishedAtSgt": "2026-12-04T02:01:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia artificial intelligence chips were used to train an Iranian-owned Chinese satellite's AI that targeted U.S. placed export restrictions on the A800 and other AI chips to prevent the most powerful artificial intelligence technology from falling into the hands of its enemies.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
+    }
+  ],
+  "articleCount": 12,
+  "updatedAtSgt": "2026-12-04T15:11:54+08:00"
+}
