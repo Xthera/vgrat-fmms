@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-05T00:06:48+08:00",
+  "generatedAtSgt": "2026-12-05T07:21:44+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,112 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
+      "source": "CNBC",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAtSgt": "2026-12-05T05:42:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "category": "MARKET",
+      "relevanceScore": 94,
+      "relevanceReason": "strong_market_title",
+      "summary": "Yields have jumped from about 6% to 8% this year, according to the ICE BofA US High Yield Index. About 8% of the iShares Broad USD High Yield Corporate Bond ETF sits in CCC, lower rated and unrated debt issues. For instance, the Angel Oak High Yield Opportunities ETF has generated a 1.29% total return so far this year compared to the iShares Broad USD High Yield Corporate Bond ETF total return of 0.33%.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAtSgt": "2026-12-05T05:11:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields moved lower on Friday after jobs unexpectedly fell in November ahead of the Federal Reserve's final interest rate decision of 2026 next week. The 10-year Treasury note yield — the main benchmark for mortgages, auto loans and credit card debt — dipped 6 basis points to 5.016%.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:39+08:00"
+    },
+    {
+      "id": "56639bd47d47bb19a3a001fa804c651ea42f75238f516eb4cdc1997dc214d2c1",
+      "source": "CNBC",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "publishedAtSgt": "2026-12-05T04:25:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "As the price of bitcoin tumbles amid cryptographic security fears, some investors could have a year-end tax planning opportunity. Currently, the wash sale rule doesn't apply to direct holdings of digital currency, which means investors can quickly rebuy assets after harvesting losses.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
+      "source": "CNBC",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "publishedAtSgt": "2026-12-05T04:11:40+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Buffett, one of the most successful investors of all time, counted his own home — one he purchased in 1958 and owned for the rest of his life — among his best investments for reasons that had little to do with money. \"All things considered, the third best investment I ever made was the purchase of my home, though I would have made far more money had I instead rented and used the purchase money to buy stocks,\" Buffett wrote in his 2010 annual letter to Berkshire Hathaway shareholders.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:41+08:00"
+    },
+    {
+      "id": "94b5310558d6a5bbf2974c98d2d8ce84374a7ae34448b2c2f3e1bbf55ce62e2e",
+      "source": "CNBC",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "publishedAtSgt": "2026-12-05T03:49:21+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The market is ending the week on a sour note, as the rebound in artificial intelligence stocks takes a breather and investors rotate into more defensive areas. That's reigniting concerns about AI funding and possibly demand for computing power. To be sure, Nvidia's stock is also reacting to business publication Semafor reporting that the chipmaker will delay its quarterly 10-Q filing amid heightened scrutiny over its chip exports.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
+      "source": "CNBC",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Shares of activist investor Carl Icahn's company, Icahn Enterprises, cratered on Friday after a news report said creditors are meeting to discuss the firm's increasingly distressed debt. The stock dropped more than 30% at one point Friday and was last down almost 20%. Its 10% bond due in November 2029 had a yield to maturity of 27.56% on Thursday, according to FactSet.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
+      "source": "CNBC",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Huang's clearance allowed him to access Department of Energy facilities, said Meeks, the ranking member of the House Foreign Affairs Committee. Huang is under fire over his relationship with a tech executive who is suspected of being a Chinese spy and whose company is under investigation for possibly diverting Nvidia's advanced artificial intelligence chips to China.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
     {
       "id": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
       "source": "CNBC",
@@ -1497,117 +1603,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "id": "9ed4d191dc637fc0270d4121fd55fb21764fc107777326bb14003a5da58d78d2",
-      "source": "CNBC",
-      "title": "How Trump’s latest tariff moves hand India an edge over rival Asian exporters",
-      "publishedAtSgt": "2026-11-26T12:12:18+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/trump-us-tariff-india-trade.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "tariff rates announced Wednesday have signaled that Washington is willing to offer India an edge over its competitors if New Delhi agrees to finalize a long-pending trade deal. The Office of the United States Trade Representative has proposed a tariff of 17% on Indian exports if New Delhi \"were to reach an Agreement on Reciprocal Trade\" with Washington.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "id": "254ed86608b8cc5247f380f5adbb0eadc37f7c104f6a14b7fbd2a8e9d7a7ef3a",
-      "source": "CNBC",
-      "title": "South Korea upgrades growth forecast, raises benchmark rates to highest in two years",
-      "publishedAtSgt": "2026-11-26T11:32:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/bok-rate-decision-korea-gdp-inflation.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "South Korea's central bank on Thursday hiked benchmark lending rates to their highest in two years, as inflation continues to run above target while a booming economy allows it room to tighten policy. Inflation is expected to remain above its 2% target level for a considerable time, the BOK added in its statement, saying this was due to the pass-through of elevated cost pressures and as demand-side pressures also gradually strengthen, driven by stronger economic growth.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "id": "b70e6ac695c84776d6f1d9b8a676920c21fad9cca1c909434ac0ed1b2db45258",
-      "source": "CNBC",
-      "title": "K-beauty stocks rally as Korean brands top Amazon bestseller lists globally ahead of Black Friday",
-      "publishedAtSgt": "2026-11-26T11:09:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/k-beauty-firms-amazon-sales-black-friday.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "South Korean beauty stocks jumped Thursday as the country's skincare brands dominated Amazon's bestseller rankings ahead of Black Friday. Shares of K-beauty giant APR climbed 3.77%, while cosmetic contracts manufacturers Kolmar Korea and Cosmax gained 5.46% and 2.91%, respectively. APR shares, in particular, have rallied sharply this week, up 28%, defying a broader market sell-off in Seoul markets, with the benchmark Kospi index down 2.65% during the same period.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "id": "cfdfcabb5ee3dec59233d00b7ac6a9ebc114c5fff5e04c9062e51790765b3a2a",
-      "source": "CNBC",
-      "title": "Asia markets edge higher as investors assess fresh U.S. tariffs; South Korea rate decision in focus",
-      "publishedAtSgt": "2026-11-26T08:20:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Asia-Pacific markets edged higher Thursday, tracking Wall Street gains overnight, while concerns over artificial intelligence spending, sticky inflation and new U.S. South Korea's Kospi rose 0.9%, while the small-cap Kosdaq Index advanced 1.62%, as investors await Bank of Korea's rate decision with Reuters-polled economists expecting a 25 basis point hike Japan's Nikkei 225 rose 1.21% in early trade, while the Topix edged 0.71% higher.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "id": "3b271d4f51bcc1fc984352102f42ad6804a83fa2320fb5b2e4465fa7e5f7f21f",
-      "source": "CNBC",
-      "title": "Inside India newsletter: Roaring economy, foreign investors’ return and now record auto sales",
-      "publishedAtSgt": "2026-11-26T08:12:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/india-auto-slaes-economy-suzuki-hyundai-toyota.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Despite 2026 being a challenging year with high global energy prices and supply chain disruptions, the Indian economy has fared surprisingly well. India's economy expanded at 7.8% in the June quarter, beating expectations, even as growth in several major economies cooled. The auto industry contributes 7.1% to the country's gross domestic product, 49% to manufacturing GDP, 15% to goods and services tax collection, and supports 30 million jobs, as per government data.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "id": "934f4316730631ee1ee16db25b4dea1332fa152cd938549f0e0a770cc6fd0998",
-      "source": "CNBC",
-      "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-      "publishedAtSgt": "2026-11-26T05:56:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Greenspan famously leaned against inflation hawks on his committee in 1995 and 1996, holding the line on interest rates amid strong growth, because he believed in the productivity promise of the internet revolution. Unfortunately, a quick look at the numbers shows just how different the situation is for Warsh when it comes to inflation, the magnitude of the capital-investment boom and the monetary and fiscal stimulus boosting the economy.",
-      "feeds": [
-        "latest",
-        "economy"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "id": "4474c9c76289b699e58479474bce812023873e4b9cc52c65b14202e386b79619",
-      "source": "CNBC",
-      "title": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price",
-      "publishedAtSgt": "2026-11-26T05:04:57+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Technology stocks fell on Wednesday as excitement over Nvidia CEO Jensen Huang's return faded and failed to calm concerns over the sustainability of the artificial intelligence trade. \"What the market is telling you is that the AI growth narrative has hit a wall and given the centrality of that theme at the economic level, the market is expecting some sort of a macro shock,\" he added.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
     }
   ]
 }

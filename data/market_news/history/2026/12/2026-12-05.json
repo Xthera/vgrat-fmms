@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
+      "source": "CNBC",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAtSgt": "2026-12-05T05:42:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "category": "MARKET",
+      "relevanceScore": 94,
+      "relevanceReason": "strong_market_title",
+      "summary": "Yields have jumped from about 6% to 8% this year, according to the ICE BofA US High Yield Index. About 8% of the iShares Broad USD High Yield Corporate Bond ETF sits in CCC, lower rated and unrated debt issues. For instance, the Angel Oak High Yield Opportunities ETF has generated a 1.29% total return so far this year compared to the iShares Broad USD High Yield Corporate Bond ETF total return of 0.33%.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAtSgt": "2026-12-05T05:11:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields moved lower on Friday after jobs unexpectedly fell in November ahead of the Federal Reserve's final interest rate decision of 2026 next week. The 10-year Treasury note yield — the main benchmark for mortgages, auto loans and credit card debt — dipped 6 basis points to 5.016%.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:39+08:00"
+    },
+    {
+      "id": "56639bd47d47bb19a3a001fa804c651ea42f75238f516eb4cdc1997dc214d2c1",
+      "source": "CNBC",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "publishedAtSgt": "2026-12-05T04:25:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "As the price of bitcoin tumbles amid cryptographic security fears, some investors could have a year-end tax planning opportunity. Currently, the wash sale rule doesn't apply to direct holdings of digital currency, which means investors can quickly rebuy assets after harvesting losses.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
+      "source": "CNBC",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "publishedAtSgt": "2026-12-05T04:11:40+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Buffett, one of the most successful investors of all time, counted his own home — one he purchased in 1958 and owned for the rest of his life — among his best investments for reasons that had little to do with money. \"All things considered, the third best investment I ever made was the purchase of my home, though I would have made far more money had I instead rented and used the purchase money to buy stocks,\" Buffett wrote in his 2010 annual letter to Berkshire Hathaway shareholders.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:41+08:00"
+    },
+    {
+      "id": "94b5310558d6a5bbf2974c98d2d8ce84374a7ae34448b2c2f3e1bbf55ce62e2e",
+      "source": "CNBC",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "publishedAtSgt": "2026-12-05T03:49:21+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The market is ending the week on a sour note, as the rebound in artificial intelligence stocks takes a breather and investors rotate into more defensive areas. That's reigniting concerns about AI funding and possibly demand for computing power. To be sure, Nvidia's stock is also reacting to business publication Semafor reporting that the chipmaker will delay its quarterly 10-Q filing amid heightened scrutiny over its chip exports.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
+      "source": "CNBC",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Shares of activist investor Carl Icahn's company, Icahn Enterprises, cratered on Friday after a news report said creditors are meeting to discuss the firm's increasingly distressed debt. The stock dropped more than 30% at one point Friday and was last down almost 20%. Its 10% bond due in November 2029 had a yield to maturity of 27.56% on Thursday, according to FactSet.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "id": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
+      "source": "CNBC",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Huang's clearance allowed him to access Department of Energy facilities, said Meeks, the ranking member of the House Foreign Affairs Committee. Huang is under fire over his relationship with a tech executive who is suspected of being a Chinese spy and whose company is under investigation for possibly diverting Nvidia's advanced artificial intelligence chips to China.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    }
+  ],
+  "articleCount": 7,
+  "updatedAtSgt": "2026-12-05T07:21:41+08:00"
+}
