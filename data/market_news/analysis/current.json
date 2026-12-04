@@ -1,10 +1,217 @@
 {
-  "generatedAtSgt": "2026-12-05T00:23:06.894186+08:00",
+  "generatedAtSgt": "2026-12-05T07:37:37.127059+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 164,
+  "articleCount": 159,
   "analyses": [
+    {
+      "articleId": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Junk bond yields have topped 18% as stress mounts in CCC-rated debt issues, with overall high-yield yields moving higher. The article discusses performance variations among high-yield corporate bond exchange-traded funds and mutual funds amid rising distress in lower-rated credit segments.",
+      "assetClasses": [
+        "Fixed Income",
+        "Credit"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Rising yields and increasing stress in CCC-rated junk bonds signal heightened credit risk and potential default concerns for high-yield fixed income portfolios, prompting fund investors to closely scrutinize credit quality and active versus passive high-yield ETF exposures.",
+      "reasoning": "The article is classified under MARKET as it addresses high-yield bond market conditions and fund performances. Sentiment is NEGATIVE due to rising distress in CCC debt and surging yields. Importance is HIGH because credit stress in the high-yield sector directly impacts fixed income fund valuations and risk management.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAtSgt": "2026-12-05T05:42:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 94,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Treasury yields moved lower on Friday after jobs unexpectedly fell in November, ahead of the Federal Reserve's final interest rate decision of 2026. The 10-year Treasury note yield dipped 6 basis points to 5.016%.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The drop in Treasury yields following weaker-than-expected job numbers suggests shifting expectations for Federal Reserve monetary policy, which directly influences borrowing costs and fixed income valuations.",
+      "reasoning": "The article directly reports on significant movement in benchmark Treasury yields driven by key employment data ahead of a Federal Reserve meeting, making it critical for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAtSgt": "2026-12-05T05:11:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:39+08:00"
+    },
+    {
+      "articleId": "56639bd47d47bb19a3a001fa804c651ea42f75238f516eb4cdc1997dc214d2c1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "As the price of bitcoin tumbles amid cryptographic security concerns, investors have a year-end tax planning opportunity through tax-loss harvesting. The current absence of the wash sale rule for direct digital currency holdings allows investors to quickly rebuy assets after realizing losses.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Digital Assets"
+      ],
+      "geographies": [
+        "Global",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors holding bitcoin can utilize tax-loss harvesting to offset capital gains before year-end, taking advantage of the lack of wash sale rules on direct crypto holdings.",
+      "reasoning": "The article discusses a market event (falling bitcoin prices) and provides actionable tax strategies for digital asset investors, making it relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "publishedAtSgt": "2026-12-05T04:25:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Warren Buffett considers the purchase of his home one of his best investments, not primarily for financial return, but acknowledging that renting and investing the capital in stocks would have yielded more money.",
+      "assetClasses": [
+        "Real Estate",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Financials"
+      ],
+      "investorImpact": "The article offers philosophical insight into long-term personal finance and homeownership from Warren Buffett rather than actionable market-moving intelligence.",
+      "reasoning": "Classified as MARKET due to its focus on investment philosophy by Warren Buffett, but assigned LOW importance and false fund monitoring relevance as it contains no new macroeconomic data or actionable corporate insights.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "publishedAtSgt": "2026-12-05T04:11:40+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:41+08:00"
+    },
+    {
+      "articleId": "94b5310558d6a5bbf2974c98d2d8ce84374a7ae34448b2c2f3e1bbf55ce62e2e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "AI stocks declined amid growth jitters concerning OpenAI and a broader investor rotation into defensive sectors. Additionally, Nvidia's stock faced pressure following reports of a delayed quarterly 10-Q filing due to scrutiny over chip exports.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors holding AI-related equities should prepare for near-term volatility and potential valuation compression as market sentiment shifts toward defensive sectors and regulatory scrutiny increases.",
+      "reasoning": "Classified as MARKET because it details stock market movements, specifically the slide in AI stocks and sector rotation. Significance is medium due to direct impacts on high-profile technology assets and market-wide sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "publishedAtSgt": "2026-12-05T03:49:21+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Shares of Carl Icahn's Icahn Enterprises plunged nearly 20% following reports that creditors are meeting to discuss the company's distressed debt, with bonds signaling severe distress.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors holding Icahn Enterprises stock or bonds face heightened credit and equity risk as creditor negotiations over distressed debt unfold.",
+      "reasoning": "The article discusses significant market movement and credit distress for a prominent activist investor's holding company, making it relevant for market monitoring and credit risk assessment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Rep. Meeks revealed that Nvidia CEO Jensen Huang held a high-level security clearance until November, granting access to Department of Energy facilities. Huang is currently facing scrutiny regarding his ties to a tech executive suspected of being a Chinese spy and whose firm is investigated for potentially diverting Nvidia's advanced AI chips to China.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The disclosures and investigations regarding chip diversion and high-level security clearances create regulatory and headline risks for Nvidia, which could impact sentiment in the semiconductor sector and broader tech equities.",
+      "reasoning": "Classified under GEOPOLITICAL due to national security concerns, trade tensions, and allegations involving advanced AI chips and foreign espionage. The impact is negative for Nvidia and relevant for fund monitoring regarding tech sector governance and regulatory risks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
     {
       "articleId": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
       "relevant": true,
@@ -4596,365 +4803,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-22T01:39:21+08:00"
-    },
-    {
-      "articleId": "c6080175c0c2d9170d3808cf2d4787fc913cd16b8e07ccb2e000b29e564939b0",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Anthropic's blockbuster IPO could not escape a broader stock market correction and sell-off, highlighting growing investor anxiety over AI valuations and potential bubble concerns that will likely keep shares volatile.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors face heightened volatility in the AI trade as market corrections and valuation anxieties impact major technology IPOs, signaling the need for careful risk management in AI-related allocations.",
-      "reasoning": "The article discusses the intersection of a major AI IPO and a broader market correction driven by valuation concerns, making it highly relevant for market and investment monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Why Anthropic's blockbuster IPO couldn't escape the stock market correction",
-      "publishedAtSgt": "2026-11-21T22:07:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-ai-stock-market-selloff.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-22T01:39:24+08:00"
-    },
-    {
-      "articleId": "a69f2c37b29c331c39dd67b195a7177c3fadc346435f89d6d56ba78503b02cea",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "An early breakdown of the stratospheric polar vortex and a record-breaking El Niño event threaten depleted natural gas stocks in Europe, potentially intensifying global competition for LNG cargoes and driving up prices.",
-      "assetClasses": [
-        "Commodities"
-      ],
-      "geographies": [
-        "Europe",
-        "Asia",
-        "South America"
-      ],
-      "sectors": [
-        "Energy",
-        "Utilities"
-      ],
-      "investorImpact": "The convergence of weather phenomena and low gas storage levels creates upside price risks for natural gas and liquefied natural gas (LNG), impacting energy sector equities and utility costs.",
-      "reasoning": "The article is classified under MARKET due to its direct implications for energy commodity pricing and supply competition driven by weather forecasts.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "An early breakdown in the polar vortex is threatening already depleted gas stocks",
-      "publishedAtSgt": "2026-11-21T14:00:02+08:00",
-      "url": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T16:22:18+08:00"
-    },
-    {
-      "articleId": "52f1c6badf26d639ca25d6616619c82d87c59b4fbcdd42309829d1fa5c7c44f6",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Treasury Secretary Scott Bessent confirmed to CNBC that U.S. policy allowing Nvidia's H200 AI chips to be sold to China remains unchanged following discussions between President Trump and Chinese President Xi Jinping in Shenzhen.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The clarification provides near-term regulatory certainty for semiconductor companies exporting to China, particularly Nvidia, maintaining existing revenue streams without new unexpected trade restrictions.",
-      "reasoning": "The article is classified under TECHNOLOGY and GEOPOLITICAL intersections, given high-level diplomatic discussions on trade and AI between U.S. and Chinese leadership. It is significant for investors monitoring technology export controls.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump says he discussed Jensen Huang with Xi; Bessent tells CNBC Nvidia chip export policy is unchanged",
-      "publishedAtSgt": "2026-11-21T06:08:41+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "articleId": "c3132180e56e178313d3c446af061d482b7db474dd92283ddf824c7bb09029e4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Anthropic shares fell 8.5% on Friday to close their first full day of trading following the largest IPO in history, closing at $97.17 as a broader tech stock sell-off weighed on artificial intelligence-related equities.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The weak debut and subsequent drop in Anthropic's shares following a massive IPO signal cooling sentiment and increasing volatility for the artificial intelligence sector and high-growth technology equities, which may impact near-term valuation multiples and broader market risk appetite.",
-      "reasoning": "The article details significant market movement for a landmark high-profile IPO in the technology sector, directly impacting broader tech sentiment and equity valuations. It is highly relevant for market monitoring and investment decisions.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic falls nearly 9% in first full day of trading as tech stocks get shellacked",
-      "publishedAtSgt": "2026-11-21T05:27:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-stock-ai-amd-nvidia.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "articleId": "5c3b229b0c22c006d565144f5ba738b078a5ddcecccc32dfc3b758e32f865890",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Nvidia former CEO Jensen Huang is scheduled to testify publicly before the Senate banking panel, as confirmed by a spokesperson for Committee Chair Tim Scott.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Congressional testimony involving major tech leadership can introduce regulatory scrutiny or policy shifts that impact investor sentiment and technology sector valuations.",
-      "reasoning": "Classified as Geopolitical and regulatory oversight monitoring. The public testimony of a prominent semiconductor executive before a Senate panel has potential policy implications for the tech sector.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jensen Huang to testify publicly before Senate banking panel, Chairman Scott says",
-      "publishedAtSgt": "2026-11-21T03:42:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "articleId": "f659026394f75cb7197d3c27282cc57963415ea55b4f61f90ba5a169595fcd0e",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "As the S&P 500 enters correction territory and the Nasdaq-100 approaches a bear market, a massive near-$100 million bearish options trade was placed on the VanEck Semiconductor ETF (SMH), signaling expectations of further downside for chip stocks.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Technology"
-      ],
-      "investorImpact": "Investors holding semiconductor exposure should note substantial bearish institutional positioning, which may increase near-term volatility and downward pressure on chip stocks as broader markets face correction and bear market pressures.",
-      "reasoning": "Classified as MARKET due to significant options trading activity and equity market indices entering correction or bear market territory. High importance given the large scale of the options trade and sector-specific vulnerability.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "A massive bearish trade just happened in the chip stocks",
-      "publishedAtSgt": "2026-11-21T03:33:31+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T08:52:08+08:00"
-    },
-    {
-      "articleId": "1729535624ab7a3a3b2c577dd825b00103b08d2418343e1e9547ecdee4bb0e19",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Anthropic successfully completed a record initial public offering despite significant market headwinds, including Jensen Huang's exit from Nvidia, anti-AI sentiment in midterm elections, and rising interest rates threatening infrastructure buildouts.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The successful IPO of a major AI firm amidst severe market turbulence and sector headwinds signals strong investor appetite for leading AI assets, but highlights growing volatility and regulatory or political risks facing the sector.",
-      "reasoning": "Classified as MARKET because it covers a major public offering and market dynamics within the AI sector. It is important due to the prominence of the company and broader market turbulence.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic defied the odds in its record IPO. Now it has to reckon with AI market turbulence",
-      "publishedAtSgt": "2026-11-21T02:38:37+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-defies-odds-holding-ipo-despite-massively-disruptive-market.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T02:39:56+08:00"
-    },
-    {
-      "articleId": "757302a61645a564d2a8046405195f4fde6cffd1924259ff24e77fbae89dc385",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "President Trump vowed to stop U.S. companies from building data centers abroad and threatened a tremendous tax, while public polling shows high voter resistance to AI data centers near homes, complicating expansion plans for cloud infrastructure providers.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cloud Computing",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Cloud infrastructure providers and tech companies looking to build data centers internationally may face significant regulatory headwinds, potential tariffs or tax penalties, and domestic resistance, creating policy risk for technology sector investments.",
-      "reasoning": "The article is classified under TECHNOLOGY and tagged as HIGH importance due to potential regulatory intervention and tax threats impacting international expansion strategies of U.S. technology and cloud infrastructure companies.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump vows to stop U.S. companies from building data centers abroad, threatens 'tremendous tax'",
-      "publishedAtSgt": "2026-11-21T02:35:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-21T02:39:54+08:00"
-    },
-    {
-      "articleId": "ef705abb724485465bfdc22128e52004a2212ee6623ddea83a74b8d216cd388a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "An analysis piece comparing Home Depot and Lowe's stocks following earnings reports, mentioning subscriber details for the CNBC Investing Club.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "Provides commentary on major home improvement retailers, but focuses primarily on subscription club disclosures rather than actionable macroeconomic data.",
-      "reasoning": "The article discusses Home Depot and Lowe's stocks post-earnings, which falls under market analysis, but the content is largely promotional and analytical commentary rather than material market-moving news.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Home Depot vs. Lowe's: Which stock has the edge after earnings and our support?",
-      "publishedAtSgt": "2026-11-21T02:26:09+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/home-depot-vs-lowes-which-stock-has-the-edge-after-earnings-and-our-support.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T02:39:56+08:00"
-    },
-    {
-      "articleId": "ba8ed8c6cf76627c10ea0f6414f569db89d560fc53ce15f8738f6453202ef409",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "As stocks continue their tech-driven sell-off, prediction markets traders are seeing a bleaker outlook for the remainder of the year. On Friday, the Nasdaq Composite turned negative for the year as investors continued to dump tech stocks, primarily those with exposure to the artificial intelligence buildout.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors with exposure to technology and artificial intelligence sectors face heightened downside risks and volatility as sentiment and market outlooks deteriorate.",
-      "reasoning": "The article is classified under MARKET with a NEGATIVE sentiment due to the tech-driven sell-off and falling prediction market odds. It is highly important and fund monitoring relevant because it directly impacts equity portfolios exposed to technology and AI.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-      "publishedAtSgt": "2026-11-21T02:05:29+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T02:39:55+08:00"
-    },
-    {
-      "articleId": "3debe15309a30f48dd00017e66b7b4e233b76f39f99b6ff3e6bb7c07f2bdb8b7",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Bitcoin is selling off alongside stocks and failing to act as a 'digital gold' market hedge during a broader market downturn that saw the Dow Jones and S&P 500 enter correction territory.",
-      "assetClasses": [
-        "Cryptocurrency",
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors are reminded that bitcoin currently behaves as a risk-on asset correlated with growth stocks rather than a safe-haven hedge during broad market sell-offs.",
-      "reasoning": "The article discusses the correlation between bitcoin, stocks, and gold during a major market sell-off, making it highly relevant for market and asset allocation monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Bitcoin sell-off: Crypto is failing the 'digital gold' test again as it sinks with stocks",
-      "publishedAtSgt": "2026-11-21T01:25:19+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/bitcoin-price-gold-market-hedge.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-21T02:39:56+08:00"
-    },
-    {
-      "articleId": "8e3a0a349a2e81afec0398c7be20e4d14ad67f8523c66d896d63cea7f1ba3b6f",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Data center construction costs are projected to soar 13% in 2026 due to surging demand and accelerated speed of delivery requirements outpacing any cost inflation stabilization.",
-      "assetClasses": [
-        "Real Estate",
-        "Infrastructure"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Real Estate",
-        "Construction"
-      ],
-      "investorImpact": "Rising data center construction costs may pressure profit margins for developers, real estate investors, and technology companies scaling up infrastructure, while presenting higher capital requirements for private equity and institutional investors.",
-      "reasoning": "The article discusses significant cost inflation in critical digital infrastructure (data centers), which impacts real estate and technology investments, justifying a TECHNOLOGY category and MEDIUM importance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Data center construction costs soar 13% in 2026",
-      "publishedAtSgt": "2026-11-21T00:52:08+08:00",
-      "url": "https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-21T02:39:55+08:00"
     }
   ]
 }
