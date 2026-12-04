@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-04T15:11:58+08:00",
+  "generatedAtSgt": "2026-12-05T00:06:48+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,100 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
+      "source": "CNBC",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "publishedAtSgt": "2026-12-04T23:52:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 63,
+      "relevanceReason": "supporting_economic_description",
+      "summary": "economy unexpectedly shed jobs in November, countering signs of labor market stability ahead of a Federal Reserve meeting where the central bank is widely expected to raise interest rates, though the unemployment rate edged lower. A generally stable labor market has allowed the Fed to focus on inflation, which has run above the central bank's 2% target for some 5½ years.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "9b676768273dba6adce8adb6b86b0ea2513adb8371f67a3be7dbe257c9d44bfd",
+      "source": "CNBC",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "publishedAtSgt": "2026-12-04T23:35:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Wealthy investors are feeling whiplash with the top custodians piling on restrictions, and the changes have left their financial advisors scrambling, waiting for the next boom to fall in the form of increased minimums, caps on leverage and potentially higher fees. AQR and Quantinno, prominent investment management firms in long-short strategies, are also creating commingled vehicles similar to hedge funds for investors, said Haley Schaffer, founder and managing partner at Waypoint West in San...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "b7fee35aa1c665b45ecc9b671864cf4fc7a26105d2385f019b9332402d4041a5",
+      "source": "CNBC",
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "publishedAtSgt": "2026-12-04T23:19:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The encryption scare is keeping assets from bitcoin to exposed stocks in the red, while Nvidia looks set to lead chipmakers lower after Jensen Huang's hearing created more uncertainty for the stock. The WSJ reports that, \"The November figure is nearly 20% lower than its internal outlook for the quarter, one of the people said.\" Chips stocks and neocloud group shares are falling in premarket trading on the report. Shares rallied on Thursday to close at $121.04, well above the IPO opening price.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
+      "source": "CNBC",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "publishedAtSgt": "2026-12-04T18:35:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Neoclouds and semiconductor stocks fell sharply in premarket trading on Friday after The Wall Street Journal reported that OpenAI is falling behind internal revenue targets for its fourth quarter. Markets have grown more concerned about financial metrics and revenues across the artificial intelligence trade, with OpenAI under pressure to justify its valuation to investors ahead of the possible 2027 market debut.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "a045799ad3a826b774bcf4eebe01c0e406e48b0df48af28e80b594a3c8ff90e7",
+      "source": "CNBC",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "publishedAtSgt": "2026-12-04T17:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The FTSE 100 closed at a record high Thursday as investors sought insulation from volatility around the artificial intelligence trade. stocks opening sharply lower later in the session amid fresh concerns about the AI trade. Godber said that the moniker sometimes associated with the FTSE 100 as a \"Victorian index\" — a reference to late 1800s Britain due to its high proportion of mining and banking stocks — was \"suddenly not a bad thing.\" London has faced criticism in the past for its lack of...",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "53e6a94dc07e303a23ea95dda111b37df825e2806b1aa3bd4102de5045fd85ab",
+      "source": "CNBC",
+      "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
+      "publishedAtSgt": "2026-12-04T16:38:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The projects span data centers and the power and water infrastructure needed to support them, as Indonesia looks to draw more private capital into sectors it sees as strategic to growth. That broader investment push was on display at the two-day New Asia Forum in Bali, where more than $194 billion worth of projects across energy, renewables, critical minerals and advanced manufacturing were presented, according to Mansury.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
     {
       "id": "b9d6f4198f8235ab2d5c60d8b00bb5220f47766f759e5fd85f36b08d4115e7d7",
       "source": "CNBC",
@@ -1512,102 +1606,6 @@
       "feeds": [
         "technology",
         "world"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "id": "2acd4124a5a64cccbb2061c65dff577bfdf10a610f682dc152d0bf764ce64df8",
-      "source": "CNBC",
-      "title": "10-year Treasury yield slides despite sticky inflation data as investors buy bonds for protection",
-      "publishedAtSgt": "2026-11-26T05:02:05+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Treasury yields fell on Wednesday, with investors fleeing to bonds for protection after October's personal consumption expenditures price index showed that inflation continued to accelerate. The yield on the 2-year Treasury note, which typically moves in line with short-term Federal Reserve interest rate decisions, was down more than 2 basis points at 4.65%. Separately, economic growth came in much stronger for the third quarter.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "id": "dfb49d5b293906f1813eccf39e35c3ecc81d61a36335cae39257348e473c8328",
-      "source": "CNBC",
-      "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
-      "publishedAtSgt": "2026-11-26T03:52:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "The Federal Communications Commission has authorized Elon Musk's SpaceX to put 1 million artificial intelligence computing satellites in orbit, Chairman Brendan Carr announced on Wednesday. Carr said in a post on X, the social network owned by SpaceX, that the company's Starmind constellation, and \"competitor constellations will use solar power to extend America's lead\" in AI.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:50+08:00"
-    },
-    {
-      "id": "b7eac61e022c37ef2153d9d7a9a36225d720e7ad7b159b99d570516faf9f7aea",
-      "source": "CNBC",
-      "title": "Saudi national in OpenAI bugging case is out on bond after DOJ tries to block release",
-      "publishedAtSgt": "2026-11-26T03:11:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The confirmation of Alfozan's release came a day after a federal judge in San Francisco said the defendant would be allowed out of jail on a $1 million bond, despite prosecutors' warnings that he posed a serious flight risk. Alfozan was stealing trade secrets, or to support the speculation that he was acting as an unregistered foreign agent for Saudi Arabia.\" In a text message to CNBC after that hearing, Rizk said, \"We are simply grateful that the Court made the right decision to release Mr.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "id": "9b94db4a55bd679a2023578b803c138bd355fd6a0ab776da488761e577d30fcb",
-      "source": "CNBC",
-      "title": "Kalshi traders say state data center moratoriums are more likely than not",
-      "publishedAtSgt": "2026-11-26T01:36:54+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/kalshi-traders-say-the-odds-of-states-imposing-data-center-moratoriums-is-more-likely-than-not.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Meanwhile, some investors say unease surrounding the artificial intelligence trade is partly an emotional or sentiment-driven reaction. Doug Clinton, founder and CEO of Intelligent Alpha, told CNBC's \"Closing Bell: Overtime\" the AI sell-off is psychological. \"I actually think it is difficult to point to some fundamental data point from here that all of a sudden would make investors okay,\" Clinton said.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "id": "a848414acb0ee56a6eb4f305de6faae3df4649647485596aebef5adf91a317cf",
-      "source": "CNBC",
-      "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
-      "publishedAtSgt": "2026-11-26T01:28:24+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 82,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Nvidia chip sellers are seeking new buyers for the semiconductor giant's hardware, three people told CNBC, after the Trump administration tightened rules to curb Chinese companies' remote access to the most advanced artificial-intelligence systems. Jack Duhamel, president of AI infrastructure marketplace GPU Mart, and two people familiar with the matter told CNBC the surge in GPUs for sale was directly attributable to the new rule.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "id": "c35038ceab7471532ca282267d29a453250ab2420da3a7322ba3f235ec4ce22f",
-      "source": "CNBC",
-      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-      "publishedAtSgt": "2026-11-26T01:08:03+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Even by October 2027, odds are still only 50-50 that the private company — most recently conducting a funding round at a $1.25 trillion valuation — will make its move to the public markets. OpenAI confidentially filed for an IPO in June, but then in an interview with Fortune published in September CEO Sam Altman ruled out a 2026 public markets debut as questions over artificial intelligence safety grew.",
-      "feeds": [
-        "latest",
-        "finance"
       ],
       "collectedAtSgt": "2026-11-26T08:31:53+08:00"
     }

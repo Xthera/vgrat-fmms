@@ -5,6 +5,100 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
+      "source": "CNBC",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "publishedAtSgt": "2026-12-04T23:52:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 63,
+      "relevanceReason": "supporting_economic_description",
+      "summary": "economy unexpectedly shed jobs in November, countering signs of labor market stability ahead of a Federal Reserve meeting where the central bank is widely expected to raise interest rates, though the unemployment rate edged lower. A generally stable labor market has allowed the Fed to focus on inflation, which has run above the central bank's 2% target for some 5½ years.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "9b676768273dba6adce8adb6b86b0ea2513adb8371f67a3be7dbe257c9d44bfd",
+      "source": "CNBC",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "publishedAtSgt": "2026-12-04T23:35:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Wealthy investors are feeling whiplash with the top custodians piling on restrictions, and the changes have left their financial advisors scrambling, waiting for the next boom to fall in the form of increased minimums, caps on leverage and potentially higher fees. AQR and Quantinno, prominent investment management firms in long-short strategies, are also creating commingled vehicles similar to hedge funds for investors, said Haley Schaffer, founder and managing partner at Waypoint West in San...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "b7fee35aa1c665b45ecc9b671864cf4fc7a26105d2385f019b9332402d4041a5",
+      "source": "CNBC",
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "publishedAtSgt": "2026-12-04T23:19:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The encryption scare is keeping assets from bitcoin to exposed stocks in the red, while Nvidia looks set to lead chipmakers lower after Jensen Huang's hearing created more uncertainty for the stock. The WSJ reports that, \"The November figure is nearly 20% lower than its internal outlook for the quarter, one of the people said.\" Chips stocks and neocloud group shares are falling in premarket trading on the report. Shares rallied on Thursday to close at $121.04, well above the IPO opening price.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
+      "source": "CNBC",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "publishedAtSgt": "2026-12-04T18:35:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Neoclouds and semiconductor stocks fell sharply in premarket trading on Friday after The Wall Street Journal reported that OpenAI is falling behind internal revenue targets for its fourth quarter. Markets have grown more concerned about financial metrics and revenues across the artificial intelligence trade, with OpenAI under pressure to justify its valuation to investors ahead of the possible 2027 market debut.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "a045799ad3a826b774bcf4eebe01c0e406e48b0df48af28e80b594a3c8ff90e7",
+      "source": "CNBC",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "publishedAtSgt": "2026-12-04T17:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The FTSE 100 closed at a record high Thursday as investors sought insulation from volatility around the artificial intelligence trade. stocks opening sharply lower later in the session amid fresh concerns about the AI trade. Godber said that the moniker sometimes associated with the FTSE 100 as a \"Victorian index\" — a reference to late 1800s Britain due to its high proportion of mining and banking stocks — was \"suddenly not a bad thing.\" London has faced criticism in the past for its lack of...",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
+      "id": "53e6a94dc07e303a23ea95dda111b37df825e2806b1aa3bd4102de5045fd85ab",
+      "source": "CNBC",
+      "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
+      "publishedAtSgt": "2026-12-04T16:38:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The projects span data centers and the power and water infrastructure needed to support them, as Indonesia looks to draw more private capital into sectors it sees as strategic to growth. That broader investment push was on display at the two-day New Asia Forum in Bali, where more than $194 billion worth of projects across energy, renewables, critical minerals and advanced manufacturing were presented, according to Mansury.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
+    },
+    {
       "id": "b9d6f4198f8235ab2d5c60d8b00bb5220f47766f759e5fd85f36b08d4115e7d7",
       "source": "CNBC",
       "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
@@ -199,6 +293,6 @@
       "collectedAtSgt": "2026-12-04T15:11:51+08:00"
     }
   ],
-  "articleCount": 12,
-  "updatedAtSgt": "2026-12-04T15:11:54+08:00"
+  "articleCount": 18,
+  "updatedAtSgt": "2026-12-05T00:06:48+08:00"
 }
