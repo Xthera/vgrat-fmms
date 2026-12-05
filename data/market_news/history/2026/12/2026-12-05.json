@@ -5,6 +5,22 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
+      "source": "CNBC",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar \"billions and billions\" of dollars, Energy Minister Saad Sherida Al Kaabi told CNBC on Saturday, as the Gulf state's liquefied natural gas industry continues to recover from missile strikes on key energy infrastructure amid the Iran war.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-06T02:49:54+08:00"
+    },
+    {
       "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
       "source": "CNBC",
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
@@ -111,6 +127,6 @@
       "collectedAtSgt": "2026-12-05T07:21:40+08:00"
     }
   ],
-  "articleCount": 7,
-  "updatedAtSgt": "2026-12-05T07:21:41+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-06T02:49:54+08:00"
 }

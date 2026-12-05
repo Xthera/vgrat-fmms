@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-05T17:15:06+08:00",
+  "generatedAtSgt": "2026-12-06T02:49:54+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,39 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
+      "source": "CNBC",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "publishedAtSgt": "2026-12-06T00:58:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "These are just three examples of projects that have been delayed — and in some cases canceled — because of what many in the energy industry say was a permitting landscape with too much red tape, uncertain timelines and ballooning expenses. Building a 'modern energy economy' \"BAAJA in many ways is the most transformative piece of pro-energy legislation that we've seen in a generation, and it is poised to unleash investment across the entire value chain to meet the demands of the future,\" said...",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-06T02:49:51+08:00"
+    },
+    {
+      "id": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
+      "source": "CNBC",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar \"billions and billions\" of dollars, Energy Minister Saad Sherida Al Kaabi told CNBC on Saturday, as the Gulf state's liquefied natural gas industry continues to recover from missile strikes on key energy infrastructure amid the Iran war.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-06T02:49:54+08:00"
+    },
     {
       "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
       "source": "CNBC",
@@ -1564,40 +1597,6 @@
       "relevanceScore": 91,
       "relevanceReason": "strong_market_title",
       "summary": "Wealthy Europeans are looking to alternative asset classes to build exposure to artificial intelligence themes amid turbulence in public markets. Goldman Sachs Alternatives' inaugural survey of high-net-worth and ultra-high-net-worth investors found 47% of European respondents saw alternatives as the best way to gain exposure to AI and future tech growth, compared to just 24% of U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "id": "42c28e82e7b437d966c5f8c133f9e201173256118ad09b1732b6fe567e40dfee",
-      "source": "CNBC",
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "publishedAtSgt": "2026-11-26T13:36:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The artificial intelligence boom could lead to a recession, whether through a collapse in AI investment or widespread job losses as the technology advances, a hedge fund manager said. \"I do worry that if we don't have an AI-led recession in a few years, we're going to have an unemployment-led recession,\" Sheru Chowdhry, founder and chief investment officer at DSC Meridian Capital, said during a panel discussion moderated by CNBC's Joanna Ossinger at the iConnections Global Alts Asia conference...",
-      "feeds": [
-        "latest",
-        "finance",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "id": "a42e1a5402c6f72c3a9848a1dc57c61c3de834919122fcb1af336129283f3699",
-      "source": "CNBC",
-      "title": "Hedge funds are no longer just for the rich. They’re wooing everyday investors",
-      "publishedAtSgt": "2026-11-26T12:20:18+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/hedge-funds-retail-investors.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"Heightened geopolitical uncertainty, greater market volatility, inflation concerns, and the higher correlation between equities and bonds have raised questions about the effectiveness of conventional portfolio diversification,\" said Ricky Siao, a hedge fund specialist at Swiss private bank UBP. The investment environment has become more challenging for investors who have historically relied on traditional allocations to equities and fixed income, he added.",
       "feeds": [
         "latest",
         "world"
