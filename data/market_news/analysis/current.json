@@ -1,10 +1,74 @@
 {
-  "generatedAtSgt": "2026-12-05T17:30:45.029651+08:00",
+  "generatedAtSgt": "2026-12-06T03:05:30.975085+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 159,
+  "articleCount": 158,
   "analyses": [
+    {
+      "articleId": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "President Trump signed a new law, BAAJA, aimed at speeding up energy projects by cutting through the permitting red tape that has historically delayed or canceled energy and infrastructure developments.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Utilities",
+        "Infrastructure"
+      ],
+      "investorImpact": "The legislation is expected to unleash significant investment across the entire energy value chain, reducing expenses and timelines for energy and data center projects, which benefits energy and infrastructure sector investors.",
+      "reasoning": "The article details a major piece of pro-energy legislation signed into law, which carries direct economic and investment implications for the energy sector, justifying a GEOPOLITICAL/ECONOMIC classification with high importance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "publishedAtSgt": "2026-12-06T00:58:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-06T02:49:51+08:00"
+    },
+    {
+      "articleId": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar billions of dollars, according to its Energy Minister, as the Gulf state's liquefied natural gas industry recovers from missile strikes on energy infrastructure amid the Iran war.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Qatar",
+        "Middle East",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Shipping and Logistics"
+      ],
+      "investorImpact": "Investors in energy markets, particularly natural gas and shipping sectors, face ongoing risks and potential supply volatility due to geopolitical tensions and infrastructure disruptions in the Strait of Hormuz.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on regional conflict and Strait of Hormuz shipping disruptions affecting major energy supplies. Sentiment is NEGATIVE given the massive financial costs and infrastructure damage, with HIGH importance for energy and commodity market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-06T02:49:54+08:00"
+    },
     {
       "articleId": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
       "relevant": true,
@@ -4716,93 +4780,6 @@
       "collectorRelevanceScore": 81,
       "collectorRelevanceReason": "technology_business_or_infrastructure",
       "collectedAtSgt": "2026-11-23T17:14:21+08:00"
-    },
-    {
-      "articleId": "ec5f3e18984d5d84956adbb2ffcc72ca1dc62d95bbaf4690b5697dee847f51a7",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Top Wall Street analysts highlight favored dividend stocks, including Devon Energy following better-than-expected third-quarter results and ConocoPhillips with projected dividend growth and share repurchases.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy"
-      ],
-      "investorImpact": "Investors focused on income and energy sector exposure can use analyst preferences for dividend-paying companies like Devon Energy and ConocoPhillips to guide capital allocation and portfolio yield strategies.",
-      "reasoning": "The article is classified as MARKET because it discusses specific equity analyst recommendations and dividend stocks within the energy sector. It is important for monitoring market trends and income-generating investment opportunities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
-      "publishedAtSgt": "2026-11-22T20:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-23T01:54:55+08:00"
-    },
-    {
-      "articleId": "eca73525028771fe86f39a33ae04703419f14c072ba11fbee3b40cd607d61f0a",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Quantum computing software is being tested on energy transition challenges, such as stabilizing power grids and discovering materials for solar cells and hydrogen production, ahead of drug discovery applications.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United Kingdom",
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Energy",
-        "Clean Energy"
-      ],
-      "investorImpact": "Investors in the quantum computing and clean energy sectors should monitor software firms like Phasecraft, as near-term commercial viability may materialize faster in energy applications than previously expected.",
-      "reasoning": "Classified under TECHNOLOGY as it discusses quantum computing software advancements and commercial applications. It is relevant for fund monitoring given its focus on the intersection of deep tech and the energy transition, offering early-stage investment insights.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Quantum computing’s first real-world payoff may come in energy, not drug discovery",
-      "publishedAtSgt": "2026-11-22T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-22T16:11:20+08:00"
-    },
-    {
-      "articleId": "ed23bc2a1ab6a37da3d5475e1d4f41c8ca3cd04b57beeee1cd7e85a4634b804b",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Anthropic's major IPO coincides with the worst week for technology stocks on Wall Street since 2020, sparking debates among investors regarding whether the company will trade alongside AI hardware or stand alone as a pure-play AI developer.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The simultaneous occurrence of a major pure-play AI IPO and a severe tech sector selloff creates valuation uncertainty and highlights high volatility for tech and AI-focused investments.",
-      "reasoning": "Classified under MARKET because it directly concerns an initial public offering intersecting with broader market selloffs in the technology sector. It is significant for fund monitoring due to its high-profile nature and impact on AI valuation dynamics.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-      "publishedAtSgt": "2026-11-22T00:40:05+08:00",
-      "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-22T01:39:21+08:00"
     }
   ]
 }

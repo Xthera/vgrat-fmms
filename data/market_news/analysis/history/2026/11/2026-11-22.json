@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-22",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 3,
+  "analyses": [
+    {
+      "articleId": "ec5f3e18984d5d84956adbb2ffcc72ca1dc62d95bbaf4690b5697dee847f51a7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Top Wall Street analysts highlight favored dividend stocks, including Devon Energy following better-than-expected third-quarter results and ConocoPhillips with projected dividend growth and share repurchases.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy"
+      ],
+      "investorImpact": "Investors focused on income and energy sector exposure can use analyst preferences for dividend-paying companies like Devon Energy and ConocoPhillips to guide capital allocation and portfolio yield strategies.",
+      "reasoning": "The article is classified as MARKET because it discusses specific equity analyst recommendations and dividend stocks within the energy sector. It is important for monitoring market trends and income-generating investment opportunities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
+      "publishedAtSgt": "2026-11-22T20:13:56+08:00",
+      "url": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-23T01:54:55+08:00"
+    },
+    {
+      "articleId": "eca73525028771fe86f39a33ae04703419f14c072ba11fbee3b40cd607d61f0a",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Quantum computing software is being tested on energy transition challenges, such as stabilizing power grids and discovering materials for solar cells and hydrogen production, ahead of drug discovery applications.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy",
+        "Clean Energy"
+      ],
+      "investorImpact": "Investors in the quantum computing and clean energy sectors should monitor software firms like Phasecraft, as near-term commercial viability may materialize faster in energy applications than previously expected.",
+      "reasoning": "Classified under TECHNOLOGY as it discusses quantum computing software advancements and commercial applications. It is relevant for fund monitoring given its focus on the intersection of deep tech and the energy transition, offering early-stage investment insights.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Quantum computing’s first real-world payoff may come in energy, not drug discovery",
+      "publishedAtSgt": "2026-11-22T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-22T16:11:20+08:00"
+    },
+    {
+      "articleId": "ed23bc2a1ab6a37da3d5475e1d4f41c8ca3cd04b57beeee1cd7e85a4634b804b",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Anthropic's major IPO coincides with the worst week for technology stocks on Wall Street since 2020, sparking debates among investors regarding whether the company will trade alongside AI hardware or stand alone as a pure-play AI developer.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The simultaneous occurrence of a major pure-play AI IPO and a severe tech sector selloff creates valuation uncertainty and highlights high volatility for tech and AI-focused investments.",
+      "reasoning": "Classified under MARKET because it directly concerns an initial public offering intersecting with broader market selloffs in the technology sector. It is significant for fund monitoring due to its high-profile nature and impact on AI valuation dynamics.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
+      "publishedAtSgt": "2026-11-22T00:40:05+08:00",
+      "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-22T01:39:21+08:00"
+    }
+  ]
+}
