@@ -262,68 +262,68 @@
     "bsd": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
     "property": "https://www.mas.gov.sg/regulation/explainers/new-private-property-measures"
   },
-  "checkedUtc": "2026-11-28T04:58:54+00:00",
+  "checkedUtc": "2026-12-06T04:19:35+00:00",
   "updatedUtc": "2026-11-28T04:58:54+00:00",
   "status": {
     "cpfContribution": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "cpfAllocation": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "cpfOwCeiling": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "frs": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "cpfInterest": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "bhs": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "lifePayouts": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "bsd": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "taxRates": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "taxRebate": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "srsCaps": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     },
     "retirementAge": {
       "ok": true,
-      "checkedUtc": "2026-11-28T04:58:54+00:00",
-      "lastGoodUtc": "2026-11-28T04:58:54+00:00"
+      "checkedUtc": "2026-12-06T04:19:35+00:00",
+      "lastGoodUtc": "2026-12-06T04:19:35+00:00"
     }
   },
   "tax": {
