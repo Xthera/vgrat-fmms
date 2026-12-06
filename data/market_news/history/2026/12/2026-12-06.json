@@ -5,6 +5,36 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
+      "source": "CNBC",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "publishedAtSgt": "2026-12-06T05:18:36+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With CEO Jensen Huang recently reinstated after resigning over reports of an affair with a suspected Chinese spy, and multiple contentious hearings that drew bipartisan reproach in Congress, the missed 10-Q deadline added to investors' increasingly critical view of the once-celebrated technology company. Nvidia has long been regarded as a pillar of the global artificial intelligence trade, which has faltered over the past few months but has been showing early signs of a rebound.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-06T09:02:38+08:00"
+    },
+    {
+      "id": "c1ff3c2c3f632b1dc99c205d8017fd2e291e70b100f4c26930d5c5a454b7d4cd",
+      "source": "CNBC",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "publishedAtSgt": "2026-12-06T03:16:29+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "It was also the latest test for the AI trade, with big tech companies and the government warning that AI is getting so sophisticated that businesses need to update their encryption standards immediately. Throw in Salesforce on Wednesday evening giving \"Saaspocolypse\" AI-eating-software bears the ammunition needed to regain control of the stock and Friday's shockingly weaker-than-expected report on the health of the nation's labor market — 6,000 nonfarm payrolls lost in November vs.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-06T09:02:38+08:00"
+    },
+    {
       "id": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
       "source": "CNBC",
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -22,6 +52,6 @@
       "collectedAtSgt": "2026-12-06T02:49:51+08:00"
     }
   ],
-  "articleCount": 1,
-  "updatedAtSgt": "2026-12-06T02:49:51+08:00"
+  "articleCount": 3,
+  "updatedAtSgt": "2026-12-06T09:02:38+08:00"
 }
