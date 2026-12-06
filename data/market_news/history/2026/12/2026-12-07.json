@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
+      "source": "CNBC",
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investor days, earnings, a Fed decision, inflation data, conference presentations. Both our drugmakers are, coincidentally, slated to hold investor days this week, offering the market a detailed look at their long-term strategies and growth plans. For investors to be willing to up even more for J & J shares, they need to be more confident about that double-digit growth target.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:01+08:00"
+    }
+  ],
+  "articleCount": 1,
+  "updatedAtSgt": "2026-12-07T02:47:01+08:00"
+}

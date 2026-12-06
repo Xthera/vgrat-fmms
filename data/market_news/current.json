@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-06T16:58:38+08:00",
+  "generatedAtSgt": "2026-12-07T02:47:05+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,68 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
+      "source": "CNBC",
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investor days, earnings, a Fed decision, inflation data, conference presentations. Both our drugmakers are, coincidentally, slated to hold investor days this week, offering the market a detailed look at their long-term strategies and growth plans. For investors to be willing to up even more for J & J shares, they need to be more confident about that double-digit growth target.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:01+08:00"
+    },
+    {
+      "id": "8bdd936d0af341e6ba6fed539def220f355afb30ba860b06d11c28006d7833ce",
+      "source": "CNBC",
+      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
+      "publishedAtSgt": "2026-12-06T22:59:59+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "We all want our children to succeed in school. But in trying so hard to set them up for success, we can unknowingly become part of what makes school so stressful. Rest is part of what makes learning and growth possible.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
+    },
+    {
+      "id": "276e6bf6d750d8da8a09234a317bf521ef77b51c79f52d4d47cf67dc19fc6a2d",
+      "source": "CNBC",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "publishedAtSgt": "2026-12-06T22:19:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access,\" Cyprys said. hours increasingly looks dated for an asset class with a global investor base.\" The new schedule should give investors more opportunity to respond to market-moving events like breaking news, corporate earnings and geopolitical developments...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
+    },
+    {
+      "id": "da8eecd665c90b9ceadf4e15ebd0ed2d17f24dd0b1f7830b61ec256ccc737e0a",
+      "source": "CNBC",
+      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "publishedAtSgt": "2026-12-06T21:50:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A temporary tax break that had the lofty goal of unleashing investment into economically distressed communities gets a permanent successor on Jan. That credit gives investors a tax credit worth 39% of their investment over seven years for backing businesses in low-income communities.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
+    },
     {
       "id": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
       "source": "CNBC",
@@ -1537,68 +1599,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-27T03:43:01+08:00"
-    },
-    {
-      "id": "5ad7238d11d28810cf0ad0290fa3f940daf1f85ef059e5575a8774295e4357f8",
-      "source": "CNBC",
-      "title": "The great aluminum squeeze: London supply crunch deepens as warehouse stocks slide",
-      "publishedAtSgt": "2026-11-26T22:09:10+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/lme-aluminum-squeeze-supply.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Iran war disruption has driven the historic London Metal Exchange's warehoused stock of aluminum to levels not seen in decades — forcing it to act. LME-registered warehouses' available aluminum stocks have declined by 51% since the war began in late February, according to a Nov. But now the overwhelming majority of stock in LME warehouses — more than 99% — is of Russian origin — a source many Western traders are unwilling to touch.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:41+08:00"
-    },
-    {
-      "id": "ad238784b20c8a198aca29f1a0f9da9deda18b0675a1b4e46593aabefc76e4ed",
-      "source": "CNBC",
-      "title": "Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
-      "publishedAtSgt": "2026-11-26T19:17:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "But Switzerland's biggest bank still faces a major fight over sweeping plans that would force it to hold more capital against its foreign subsidiaries. FINMA, the Swiss markets regulator, said Wednesday that UBS's resolvability — or its ability to fail safely, without wreaking havoc on the economy — has improved since it integrated rival Credit Suisse, with progress made in implementing the emergency plan across group-wide resolution planning.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T03:43:01+08:00"
-    },
-    {
-      "id": "9d80dce9a103548250f4299847cd18bc393a5319ad4e225168030c5a218e9fcb",
-      "source": "CNBC",
-      "title": "Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse",
-      "publishedAtSgt": "2026-11-26T17:02:30+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Norse Atlantic suspended all of its flights on Thursday and warned it may have to file for bankruptcy after its stock collapsed on Wednesday following its warning about its \"critical\" financial situation. Oslo-listed shares of Norse closed 85% lower on Wednesday. The agreement concluded at the end of October this year, with IndiGo citing airspace constraints, elevated fuel costs and currency pressures.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:26+08:00"
-    },
-    {
-      "id": "18c55efb104bb702d505541c7a6c1b097cb39b9af9ca62071579aa44a7ee2358",
-      "source": "CNBC",
-      "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-      "publishedAtSgt": "2026-11-26T16:59:11+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 80,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "\"Ultimately, what drives economic growth is energy,\" he added. The World Bank's Latin America and the Caribbean Economic Update for 2026 projects growth for the region of 2.2%, and highlights the \"restricted fiscal space, sticky inflation and high borrowing costs.\" \"The economic policy and fiscal policy needs to get in line as markets are globally becoming more sensitive to fiscal stories,\" said Costa.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
     }
   ]
 }

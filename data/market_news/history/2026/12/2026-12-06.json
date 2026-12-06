@@ -5,6 +5,53 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "8bdd936d0af341e6ba6fed539def220f355afb30ba860b06d11c28006d7833ce",
+      "source": "CNBC",
+      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
+      "publishedAtSgt": "2026-12-06T22:59:59+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "We all want our children to succeed in school. But in trying so hard to set them up for success, we can unknowingly become part of what makes school so stressful. Rest is part of what makes learning and growth possible.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
+    },
+    {
+      "id": "276e6bf6d750d8da8a09234a317bf521ef77b51c79f52d4d47cf67dc19fc6a2d",
+      "source": "CNBC",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "publishedAtSgt": "2026-12-06T22:19:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access,\" Cyprys said. hours increasingly looks dated for an asset class with a global investor base.\" The new schedule should give investors more opportunity to respond to market-moving events like breaking news, corporate earnings and geopolitical developments...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
+    },
+    {
+      "id": "da8eecd665c90b9ceadf4e15ebd0ed2d17f24dd0b1f7830b61ec256ccc737e0a",
+      "source": "CNBC",
+      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "publishedAtSgt": "2026-12-06T21:50:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A temporary tax break that had the lofty goal of unleashing investment into economically distressed communities gets a permanent successor on Jan. That credit gives investors a tax credit worth 39% of their investment over seven years for backing businesses in low-income communities.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
+    },
+    {
       "id": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
       "source": "CNBC",
       "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -52,6 +99,6 @@
       "collectedAtSgt": "2026-12-06T02:49:51+08:00"
     }
   ],
-  "articleCount": 3,
-  "updatedAtSgt": "2026-12-06T09:02:38+08:00"
+  "articleCount": 6,
+  "updatedAtSgt": "2026-12-07T02:47:05+08:00"
 }
