@@ -1,10 +1,70 @@
 {
-  "generatedAtSgt": "2026-12-06T03:05:30.975085+08:00",
+  "generatedAtSgt": "2026-12-06T09:18:28.852501+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 158,
+  "articleCount": 160,
   "analyses": [
+    {
+      "articleId": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia's delay in filing its 10-Q report has heightened investor anxiety, compounding concerns following CEO Jensen Huang's recent resignation and congressional hearings. This adds scrutiny to a key pillar of the global artificial intelligence trade as it attempts to rebound.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The combination of regulatory filing delays, executive controversy, and bipartisan political scrutiny increases downside risk and volatility for Nvidia and broader artificial intelligence-related equities.",
+      "reasoning": "The article details significant governance and reporting issues at a major market bellwether, directly impacting investor sentiment and risk assessment for tech sector allocations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "publishedAtSgt": "2026-12-06T05:18:36+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-06T09:02:38+08:00"
+    },
+    {
+      "articleId": "c1ff3c2c3f632b1dc99c205d8017fd2e291e70b100f4c26930d5c5a454b7d4cd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Cybersecurity stocks surged amid warnings that AI advancements require businesses to urgently update encryption standards, while Nvidia sank, Salesforce disappointed investors, and November nonfarm payrolls showed a weaker-than-expected loss of 6,000 jobs.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity",
+        "Software"
+      ],
+      "investorImpact": "Mixed market signals from declining major tech stocks like Nvidia, software headwinds for Salesforce, surging cybersecurity demand driven by AI risks, and a surprisingly weak labor market report impact equity allocations and sector rotation strategies.",
+      "reasoning": "The article covers major market movements across multiple key sectors including technology, cybersecurity, software, and broader macroeconomic labor trends, making it highly relevant for market monitoring and investment strategy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "publishedAtSgt": "2026-12-06T03:16:29+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-06T09:02:38+08:00"
+    },
     {
       "articleId": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
       "relevant": true,
