@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-07T17:57:21+08:00",
+  "generatedAtSgt": "2026-12-08T07:53:35+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,182 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
+      "source": "CNBC",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "publishedAtSgt": "2026-12-08T07:36:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With Tesla and SpaceX announcing an end to merger talks on Monday, investors need other reasons to buy into Elon Musk's autos business, which has seen its stock flatline for about five years as growth has slowed. Tesla shares rallied after Musk said in October, on SpaceX's earnings call, that his two companies had each formed special committees to explore a possible tie-up.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "970699f0e863a591d177bacb3d61d34429153e7104dc40d0be29e5c8f8a1382c",
+      "source": "CNBC",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "publishedAtSgt": "2026-12-08T07:29:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Vance issued that call after defending Huang, who is at the center of a churning scandal that has drawn intense bipartisan scrutiny about the diversion of Nvidia's advanced artificial intelligence chips to China. \"That's why we've been pushing export controls in this year's NDAA and are working around the clock to get it done.\" Lawmakers are trying to tack a suite of chip export control bills, including the MATCH Act, AI Overwatch Act and Chip Security Act, to the NDAA.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "b4e97b2172c71e6744ae6146a1df98bd2f66640720b3b38050e757b1db549681",
+      "source": "CNBC",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "publishedAtSgt": "2026-12-08T05:44:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "SpaceX and Tesla said Monday they have terminated discussions regarding a potential merger of Elon Musk's companies after failing to reach an agreement on terms, including valuation. Tesla shares fell 10.36% in regular trading on Monday after the announcement. \"The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation,\" Tesla said in a...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
+    },
+    {
+      "id": "d6cb0b5ac3394e3cdcd3347ee0456355fdb5e67765e4df1243939400370e3add",
+      "source": "CNBC",
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "publishedAtSgt": "2026-12-08T04:42:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With inflation still well above the central bank's 2% target, markets expect further hikes next year as well. \"It's growth without jobs.\" Kelly also questioned how much influence the Fed has over an economy increasingly powered by technology investment, with the impact of higher borrowing costs largely concentrated in housing.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
+    },
+    {
+      "id": "836f55df5ce4cbf234b73339f865faea90121d52f76b9864119cda4bf3bb6303",
+      "source": "CNBC",
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "publishedAtSgt": "2026-12-08T03:47:37+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The hourslong presentation covered a ton of topics and themes, but an overarching message was clear: Lilly sees plenty of runway for growth in obesity, but it's vigorously pursuing compelling science in other disease categories to deliver benefits for patients — and continue delivering returns for investors.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "7346c0b6dd84d550cdafe87c2b64751cd15fa8ea1d3d2e36d4bfe479e25b132e",
+      "source": "CNBC",
+      "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+      "publishedAtSgt": "2026-12-08T03:34:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Elon Musk's SpaceX and Tesla on Monday said they ended talks of a potential merger after failing to reach an agreement, sending prediction market odds of a deal before 2028 sharply lower. \"But I do think there's a lot of merit to combining the companies, as we are pretty much in the super intelligence singularity and there's a lot to be gained from cooperating on developing super intelligent software, chip design, the Terafab, obviously robotics, mass to orbit with the Starmind constellation,\"...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "8c3b719aa2869b5eb4e620855e96412d6faea6e9e9e863bfa88b480e7ad085e5",
+      "source": "CNBC",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "publishedAtSgt": "2026-12-08T02:39:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate this week and again in early 2027 as policymakers work to bring inflation under control. 25, the personal consumption expenditures price index, the Fed's preferred inflation gauge, showed that core inflation — a metric that excludes food and energy prices, which can be volatile — accelerated at its fastest pace in three years.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "66c41431b7e07ca361f580f7d1d5339524232f9b2c34f33b8d296dbd28cdb97a",
+      "source": "CNBC",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "publishedAtSgt": "2026-12-08T01:25:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "category": "MARKET",
+      "relevanceScore": 95,
+      "relevanceReason": "business_market_event",
+      "summary": "Jeff Bezos' Blue Origin closed a more than $10 billion funding round, its first raised from external investors, valuing the space company at roughly $140 billion. Blue Origin said Monday the new funding round will \"further accelerate\" its \"momentum toward high-cadence New Glenn launches.\" It will also go toward manufacturing and deploying its planned TeraWave satellite internet service, along with \"Project Sunrise,\" a proposed orbital data center system.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "dd73caba46be68611047cfeb5b559785ca93aa2df610ae42e24bc5ebbefbdc4e",
+      "source": "CNBC",
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "publishedAtSgt": "2026-12-07T22:51:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "midterm election results or the Nvidia scandal — all of which came to light outside of regular trading hours — expanding trading hours could be an asset to investors looking to trade at a moment's notice. \"Domestically, people want to trade when there's news,\" the senior vice president and head of retail expansion and alternative investment products said in an interview.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "id": "21d3bfca186e032016f054d7bcffc79921262e4fdf57098d378692091f231a4c",
+      "source": "CNBC",
+      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+      "publishedAtSgt": "2026-12-07T19:38:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Stock futures are mixed, with Nasdaq futures lagging as Friday's pullback in AI-related stocks continues to keep investors on edge. CNBC has been monitoring the overnight volumes, with stocks like Nvidia trading over 3.9 million shares, Anthropic around 1.3 million and Strategy at 1.8 million.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "id": "6ab859e3559bf27b20c99519a7b277ac7c4ee90b1e556164bcc25418f5dbc1b8",
+      "source": "CNBC",
+      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "publishedAtSgt": "2026-12-07T19:01:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "payrolls now tests a key assumption underpinning the trade: that the Federal Reserve will press on with further interest rate rises after its expected Wednesday hike. economy shed 6,000 jobs in November, against expectations of an 86,000 rise, according to Friday's nonfarm payrolls report.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
     {
       "id": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
       "source": "CNBC",
@@ -1423,181 +1599,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-29T02:18:00+08:00"
-    },
-    {
-      "id": "74e55768efb721453e5781b8a1e74b49f6e6e3e4468b6ffb566983c2c7877111",
-      "source": "CNBC",
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "publishedAtSgt": "2026-11-28T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "One of the world's largest oil refineries is set to become Africa's biggest public firm in a highly anticipated offering that the continent's richest man has marketed as an \"IPO for the people.\" Dangote Petroleum Refinery and Petrochemicals FZE, founded by Nigerian billionaire Aliko Dangote, is expected to begin trading in Lagos on Dec.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-28T16:58:21+08:00"
-    },
-    {
-      "id": "edd0b258b0b1628353e404eb8700acee2a0ffe4f8d976f7eb087278df2ecc29c",
-      "source": "CNBC",
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "publishedAtSgt": "2026-11-28T00:43:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 54,
-      "relevanceReason": "supporting_technology_description",
-      "summary": "So last month, she turned to Meta's Muse personal artificial intelligence agent. Bittner, chief product officer at fintech startup Imprint, gave Muse the greenlight to buy some wipers on her behalf from AutoZone. The interaction encapsulates the current messy and complicated landscape of agentic shopping apps, the AI tools that can make purchases on behalf of users.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-28T08:07:24+08:00"
-    },
-    {
-      "id": "488b01fbc71ed191176a7e2cb5d6d28ba9fac9d62478fe7c0c201a968f2adf9c",
-      "source": "CNBC",
-      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-      "publishedAtSgt": "2026-11-27T21:58:19+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations throughout the year. \"Despite extensive efforts, the Company has so far not been able to secure sufficient funding to meet its short-term liquidity needs,\" the firm said in a statement Friday. The company's shares closed 85% lower on Wednesday.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:40+08:00"
-    },
-    {
-      "id": "8a23bd25f0461dc07bf14da02e30d38589dfd16dd44265e7c2491331f250109c",
-      "source": "CNBC",
-      "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
-      "publishedAtSgt": "2026-11-27T20:00:22+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Neoclouds have seen stocks plummet in recent months as investors question the sustainability of the AI boom. \"While Jensen Huang's reinstatement as Nvidia CEO is indubitably a boon for the markets and the overall AI trade, it does not assuage every risk and concern about an industry confronting a potential peak in its investment boom and moderating earnings growth.\" The early week rally was \"largely driven\" by Huang's return, said Violeta Todorova, senior research analyst at Leverage Shares.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:40+08:00"
-    },
-    {
-      "id": "afa777ba6487778e381672df2e0f1e7456966af617ae3debd50401a281f9931f",
-      "source": "CNBC",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "publishedAtSgt": "2026-11-27T19:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Economic headwinds have made consumers more cautious — but new data and reports from retailers are painting a picture of robust holiday spending through Black Friday and beyond. High inflation, fluctuating gas prices and labor uncertainty have dampened consumer sentiment and contributed to a pullback in spending. Holiday sales are expected to top $1 trillion this year, but that growth is boosted by inflation.",
-      "feeds": [
-        "business"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:41+08:00"
-    },
-    {
-      "id": "05690ceef5b308aa2432da272db8c2edfd383cf3a09cf3b18574c4b1d34a2da7",
-      "source": "CNBC",
-      "title": "SpaceX shares jump 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-      "publishedAtSgt": "2026-11-27T18:20:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "SpaceX shares rose in premarket trading amid a broader tech rally and after CEO Elon Musk expanded his SpaceX share-donation plan for U.S. Big Tech stocks, including Nvidia, Intel, Marvell, AMD and Micron were all higher in premarket trading as the sector rebounded from a heavy selloff earlier this week.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:40+08:00"
-    },
-    {
-      "id": "92848794f4cf0a923ede59393e5facacb5d6fe6511b3939208d253b633c243de",
-      "source": "CNBC",
-      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-      "publishedAtSgt": "2026-11-27T18:13:44+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Chinese stocks rebounded sharply on Friday after a rare intraday state media readout cheered investors as top policymakers pledged to expand the role of state-backed funds in supporting the market. The CSI Semiconductor index of 40 chip stocks climbed by 17.6% in its biggest single-day gain on record, surpassing the prior record of nearly 17% in late 2024, according to Wind Information.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:41+08:00"
-    },
-    {
-      "id": "3a571f01562eed085661aa8794ba53c12eb023133f95b9076c88494bb283752b",
-      "source": "CNBC",
-      "title": "Private markets are more accessible than ever for investors. Getting out is another matter",
-      "publishedAtSgt": "2026-11-27T16:05:09+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Retail investors are lining up to back private funds. PwC research has found that 77% of fund distributors surveyed said access to private markets is becoming important or very important to what they plan to offer clients, but just 15% of asset managers said they provide comprehensive education for retail investors.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T22:00:40+08:00"
-    },
-    {
-      "id": "05f0420aeac13e316069940b116f137feb9506b8f030c379d6ec14055d8a1b6f",
-      "source": "CNBC",
-      "title": "China industrial profits growth surges to a 5-month high of 20.1% in October",
-      "publishedAtSgt": "2026-11-27T10:04:09+08:00",
-      "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Electronics makers drove the profit gain, with earnings in the sector doubling in the first 10 months from the same period last year, as demand for AI computing power lifted memory chips and related manufacturing, said Yu Weining, chief statistician of the NBS. Commodity producers also saw sharp growth in profits as demand tied to renewable energy and AI pushed up copper and aluminum prices, Yu said.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-27T12:20:11+08:00"
-    },
-    {
-      "id": "b6aee9a8cbc2bfe17ac935c3d928e4b1829343dd92c3b87a489856f14136cbed",
-      "source": "CNBC",
-      "title": "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
-      "publishedAtSgt": "2026-11-27T02:44:15+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "economy exhibited much stronger growth for the third quarter than initially estimated, showing that real GDP grew at a 4.3% annualized rate. \"I would like to wish a Happy Thanksgiving to even those who issued fake Economic Numbers, just prior to the Election, and corrected them yesterday, three weeks late, showing that the GDP was actually 4.3%, versus 3.4%, A RECORD SETTING ERROR, and one so grave that it should be immediately investigated,\" Trump wrote.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-27T03:42:56+08:00"
-    },
-    {
-      "id": "bff0f97c46f006cb70906c73d39ba72298802d7546dd3f013301c2ce59d53eb6",
-      "source": "CNBC",
-      "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-      "publishedAtSgt": "2026-11-27T02:27:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Bogdan Nesvit says his mission is simple: \"We are essentially building Disney for the 21st century.\" Nesvit is the co-founder of microseries app My Drama, built around the latest, bite-sized form of storytelling. Fox Entertainment was one of the earliest Hollywood investors in microdramas. Despite the flurry of investment, Hollywood still faces the challenge of how to translate viewing hours into profit, especially for shorter content.",
-      "feeds": [
-        "latest",
-        "business"
-      ],
-      "collectedAtSgt": "2026-11-27T03:42:57+08:00"
     }
   ]
 }

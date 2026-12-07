@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
+      "source": "CNBC",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "publishedAtSgt": "2026-12-08T07:36:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With Tesla and SpaceX announcing an end to merger talks on Monday, investors need other reasons to buy into Elon Musk's autos business, which has seen its stock flatline for about five years as growth has slowed. Tesla shares rallied after Musk said in October, on SpaceX's earnings call, that his two companies had each formed special committees to explore a possible tie-up.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "970699f0e863a591d177bacb3d61d34429153e7104dc40d0be29e5c8f8a1382c",
+      "source": "CNBC",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "publishedAtSgt": "2026-12-08T07:29:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Vance issued that call after defending Huang, who is at the center of a churning scandal that has drawn intense bipartisan scrutiny about the diversion of Nvidia's advanced artificial intelligence chips to China. \"That's why we've been pushing export controls in this year's NDAA and are working around the clock to get it done.\" Lawmakers are trying to tack a suite of chip export control bills, including the MATCH Act, AI Overwatch Act and Chip Security Act, to the NDAA.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "b4e97b2172c71e6744ae6146a1df98bd2f66640720b3b38050e757b1db549681",
+      "source": "CNBC",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "publishedAtSgt": "2026-12-08T05:44:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "SpaceX and Tesla said Monday they have terminated discussions regarding a potential merger of Elon Musk's companies after failing to reach an agreement on terms, including valuation. Tesla shares fell 10.36% in regular trading on Monday after the announcement. \"The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation,\" Tesla said in a...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
+    },
+    {
+      "id": "d6cb0b5ac3394e3cdcd3347ee0456355fdb5e67765e4df1243939400370e3add",
+      "source": "CNBC",
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "publishedAtSgt": "2026-12-08T04:42:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With inflation still well above the central bank's 2% target, markets expect further hikes next year as well. \"It's growth without jobs.\" Kelly also questioned how much influence the Fed has over an economy increasingly powered by technology investment, with the impact of higher borrowing costs largely concentrated in housing.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
+    },
+    {
+      "id": "836f55df5ce4cbf234b73339f865faea90121d52f76b9864119cda4bf3bb6303",
+      "source": "CNBC",
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "publishedAtSgt": "2026-12-08T03:47:37+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The hourslong presentation covered a ton of topics and themes, but an overarching message was clear: Lilly sees plenty of runway for growth in obesity, but it's vigorously pursuing compelling science in other disease categories to deliver benefits for patients — and continue delivering returns for investors.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "7346c0b6dd84d550cdafe87c2b64751cd15fa8ea1d3d2e36d4bfe479e25b132e",
+      "source": "CNBC",
+      "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+      "publishedAtSgt": "2026-12-08T03:34:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Elon Musk's SpaceX and Tesla on Monday said they ended talks of a potential merger after failing to reach an agreement, sending prediction market odds of a deal before 2028 sharply lower. \"But I do think there's a lot of merit to combining the companies, as we are pretty much in the super intelligence singularity and there's a lot to be gained from cooperating on developing super intelligent software, chip design, the Terafab, obviously robotics, mass to orbit with the Starmind constellation,\"...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "8c3b719aa2869b5eb4e620855e96412d6faea6e9e9e863bfa88b480e7ad085e5",
+      "source": "CNBC",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "publishedAtSgt": "2026-12-08T02:39:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate this week and again in early 2027 as policymakers work to bring inflation under control. 25, the personal consumption expenditures price index, the Fed's preferred inflation gauge, showed that core inflation — a metric that excludes food and energy prices, which can be volatile — accelerated at its fastest pace in three years.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "id": "66c41431b7e07ca361f580f7d1d5339524232f9b2c34f33b8d296dbd28cdb97a",
+      "source": "CNBC",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "publishedAtSgt": "2026-12-08T01:25:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "category": "MARKET",
+      "relevanceScore": 95,
+      "relevanceReason": "business_market_event",
+      "summary": "Jeff Bezos' Blue Origin closed a more than $10 billion funding round, its first raised from external investors, valuing the space company at roughly $140 billion. Blue Origin said Monday the new funding round will \"further accelerate\" its \"momentum toward high-cadence New Glenn launches.\" It will also go toward manufacturing and deploying its planned TeraWave satellite internet service, along with \"Project Sunrise,\" a proposed orbital data center system.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    }
+  ],
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-08T07:53:31+08:00"
+}

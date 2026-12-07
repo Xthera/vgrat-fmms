@@ -5,6 +5,53 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "dd73caba46be68611047cfeb5b559785ca93aa2df610ae42e24bc5ebbefbdc4e",
+      "source": "CNBC",
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "publishedAtSgt": "2026-12-07T22:51:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "midterm election results or the Nvidia scandal — all of which came to light outside of regular trading hours — expanding trading hours could be an asset to investors looking to trade at a moment's notice. \"Domestically, people want to trade when there's news,\" the senior vice president and head of retail expansion and alternative investment products said in an interview.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "id": "21d3bfca186e032016f054d7bcffc79921262e4fdf57098d378692091f231a4c",
+      "source": "CNBC",
+      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+      "publishedAtSgt": "2026-12-07T19:38:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Stock futures are mixed, with Nasdaq futures lagging as Friday's pullback in AI-related stocks continues to keep investors on edge. CNBC has been monitoring the overnight volumes, with stocks like Nvidia trading over 3.9 million shares, Anthropic around 1.3 million and Strategy at 1.8 million.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "id": "6ab859e3559bf27b20c99519a7b277ac7c4ee90b1e556164bcc25418f5dbc1b8",
+      "source": "CNBC",
+      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "publishedAtSgt": "2026-12-07T19:01:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "payrolls now tests a key assumption underpinning the trade: that the Federal Reserve will press on with further interest rate rises after its expected Wednesday hike. economy shed 6,000 jobs in November, against expectations of an 86,000 rise, according to Friday's nonfarm payrolls report.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
       "id": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
       "source": "CNBC",
       "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
@@ -84,6 +131,6 @@
       "collectedAtSgt": "2026-12-07T02:47:01+08:00"
     }
   ],
-  "articleCount": 5,
-  "updatedAtSgt": "2026-12-07T17:57:21+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-08T07:53:35+08:00"
 }
