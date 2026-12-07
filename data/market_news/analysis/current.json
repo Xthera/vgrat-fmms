@@ -1,10 +1,132 @@
 {
-  "generatedAtSgt": "2026-12-07T09:35:02.304374+08:00",
+  "generatedAtSgt": "2026-12-07T18:13:13.655130+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 156,
+  "articleCount": 160,
   "analyses": [
+    {
+      "articleId": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Treasury yields held steady early Monday with the 10-year note yield at 5.038% as investors await the Federal Reserve's upcoming rate decision and $119 billion in note and bond auctions. Meanwhile, oil prices rebounded due to renewed Middle East hostilities.",
+      "assetClasses": [
+        "Fixed Income",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "Middle East"
+      ],
+      "sectors": [
+        "Financials",
+        "Energy"
+      ],
+      "investorImpact": "Investors are closely watching the $119 billion in upcoming Treasury auctions and the upcoming Federal Reserve rate decision, which will dictate direction for borrowing costs and fixed income valuations. Energy markets are also reacting to geopolitical supply risks.",
+      "reasoning": "The article covers core macro market indicators including Treasury yields at critical levels, upcoming Fed decisions, heavy debt supply, and oil market movements, making it highly relevant for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+      "publishedAtSgt": "2026-12-07T17:54:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "articleId": "8e90d5a098c97a108201d6855828e1cf2dc79bb7cd7aa47646e8ba01db349a78",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Stock exchanges are extending their trading days to reach global investors across different time zones, emulating the accessibility of cryptocurrency markets and potentially pressuring rival exchanges in Asia.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "United States",
+        "Asia"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Extended trading hours increase accessibility and trading frequency for global and retail investors, while creating competitive pressure for non-US exchanges.",
+      "reasoning": "Classified as MARKET due to exchange structural shifts. It is important for global equity monitoring as longer trading hours alter liquidity dynamics across time zones.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "publishedAtSgt": "2026-12-07T12:36:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T17:57:20+08:00"
+    },
+    {
+      "articleId": "c71d30353583308aa47ca15450fdffa09bdfb1b7bd047a55bbf625ee991e244c",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The U.S. disabled a tanker attempting to run an Iranian blockade as talks over the Strait of Hormuz stall. CENTCOM stated that the naval blockade has prevented Iran from exporting over $35 billion in crude oil this year, escalating tensions in this critical energy chokepoint.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Escalating geopolitical tensions and naval blockades in the Strait of Hormuz threaten global oil supply chains, increasing volatility in energy prices and affecting shipping and commodities markets.",
+      "reasoning": "Classified as GEOPOLITICAL due to military actions and blockades involving the U.S. and Iran in the Strait of Hormuz. It is highly important and fund-relevant because disruptions in this vital energy chokepoint directly impact global oil prices and energy sector investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "publishedAtSgt": "2026-12-07T10:47:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "articleId": "ec970f2950eeb265a2f54496422009672c605a4dac689718d13869d563b72556",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Elon Musk stated that the first SpaceX shares could be distributed to Trump Accounts within a week, providing a timeline for the stock donations ahead of the company's 180-day IPO lock-up period expiration.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Aerospace and Defense"
+      ],
+      "investorImpact": "The distribution of SpaceX shares and the impending expiration of the 180-day IPO lock-up period represent significant market events for shareholders and liquidity dynamics in the aerospace and technology sectors.",
+      "reasoning": "Classified under MARKET because it deals with share distribution timelines and IPO lock-up period expirations for a major company. Sentiment is POSITIVE due to the progression of share distribution.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "publishedAtSgt": "2026-12-07T10:20:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
     {
       "articleId": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
       "relevant": true,
