@@ -5,6 +5,70 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
+      "source": "CNBC",
+      "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+      "publishedAtSgt": "2026-12-07T17:54:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday and $119 billion in note and bond auctions this week. The 10-year Treasury note yield — the main benchmark for mortgages, auto loans and credit card debt — was broadly flat at 5.038%. Oil rebounded on Monday, with Brent crude at $93.05 and WTI at $84.42, as renewed hostilities in the Middle East raised concerns about further disruptions to Gulf exports.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "id": "8e90d5a098c97a108201d6855828e1cf2dc79bb7cd7aa47646e8ba01db349a78",
+      "source": "CNBC",
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "publishedAtSgt": "2026-12-07T12:36:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "stock exchanges extend their trading day to reach investors across time zones. equities could also put pressure on rival exchanges, particularly in Asia, where investors could increasingly start choosing between domestic and American stocks during the same trading hours. And as traditional stock markets increasingly emulate the accessibility of cryptocurrency markets, the temptation for retail investors to trade more frequently could grow.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-07T17:57:20+08:00"
+    },
+    {
+      "id": "c71d30353583308aa47ca15450fdffa09bdfb1b7bd047a55bbf625ee991e244c",
+      "source": "CNBC",
+      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "publishedAtSgt": "2026-12-07T10:47:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The conflict over the crucial energy chokepoint between warring powers have escalated to its highest intensity since the summer, The New York Times reported last week. military's naval blockade has prevented Iran from exporting more than $35 billion worth of crude oil during the blockade enforcement this year, CENTCOM said, adding that the curtailed revenue from oil shipment by sea has constrained Iranian leadership from funding \"terrorist activities\" against the U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "id": "ec970f2950eeb265a2f54496422009672c605a4dac689718d13869d563b72556",
+      "source": "CNBC",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "publishedAtSgt": "2026-12-07T10:20:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The first SpaceX shares could be distributed to Trump Accounts within about a week, Elon Musk said Sunday, offering the clearest timeline yet for the company's pledged stock donations to American children. \"Hoping to be able to distribute the first SpaceX shares within a week or so,\" Musk wrote on X, adding, \"Be sure to claim your child's account!\" This comes ahead of the expiration of SpaceX's 180-day initial public offering lock-up period on Tuesday, with up to 797.6 million shares...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
       "id": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
       "source": "CNBC",
       "title": "5 big things we're watching in the stock market in the week ahead",
@@ -20,6 +84,6 @@
       "collectedAtSgt": "2026-12-07T02:47:01+08:00"
     }
   ],
-  "articleCount": 1,
-  "updatedAtSgt": "2026-12-07T02:47:01+08:00"
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-07T17:57:21+08:00"
 }
