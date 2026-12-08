@@ -1,10 +1,344 @@
 {
-  "generatedAtSgt": "2026-12-07T18:13:13.655130+08:00",
+  "generatedAtSgt": "2026-12-08T08:10:02.246659+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 160,
+  "articleCount": 154,
   "analyses": [
+    {
+      "articleId": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Tesla and SpaceX have announced an end to their merger talks, placing renewed pressure on Tesla to find alternative growth drivers for its automotive business amid slowing growth and a multi-year flatlining stock price.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Automotive",
+        "Technology",
+        "Aerospace"
+      ],
+      "investorImpact": "The collapse of potential merger talks removes a major speculative catalyst for Tesla stock, forcing investors to re-evaluate the company purely on the fundamentals of its core automotive and slower growth outlook.",
+      "reasoning": "The article discusses major corporate strategy shifts between two high-profile companies led by Elon Musk, directly impacting market sentiment and equity valuation for Tesla, making it highly relevant for market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "publishedAtSgt": "2026-12-08T07:36:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "articleId": "970699f0e863a591d177bacb3d61d34429153e7104dc40d0be29e5c8f8a1382c",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Vance called for strengthening export controls following a hearing involving Nvidia CEO Jensen Huang amidst bipartisan scrutiny over the diversion of advanced AI chips to China, with lawmakers attempting to attach chip export control bills to the NDAA.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Potential tighter export controls and legislative measures could restrict semiconductor sales and supply chains for companies exporting advanced AI chips to China, impacting sector valuations.",
+      "reasoning": "Classified as GEOPOLITICAL due to legislative and government scrutiny on chip exports, with MEDIUM importance given its regulatory impact on the semiconductor industry and tech sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "publishedAtSgt": "2026-12-08T07:29:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "articleId": "b4e97b2172c71e6744ae6146a1df98bd2f66640720b3b38050e757b1db549681",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "SpaceX and Tesla have officially terminated merger talks after failing to reach an agreement on valuation and terms. Following the announcement, Tesla shares experienced a sharp decline of 10.36% in regular trading.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Automotive",
+        "Technology",
+        "Aerospace"
+      ],
+      "investorImpact": "The breakdown of merger talks and the significant 10.36% drop in Tesla shares directly impacts equity investors holding Tesla, signaling valuation concerns and altering the near-term risk profile of the stock.",
+      "reasoning": "Classified as MARKET due to the immediate and significant price impact on Tesla shares following the termination of high-profile corporate merger discussions. It is highly relevant for fund monitoring given the severe equity price movement.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "publishedAtSgt": "2026-12-08T05:44:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
+    },
+    {
+      "articleId": "d6cb0b5ac3394e3cdcd3347ee0456355fdb5e67765e4df1243939400370e3add",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Federal Reserve faces looming interest rate increases due to persistent inflation above the 2% target, with markets anticipating further tightening next year amid economic growth detached from job creation and concentrated impacts in housing.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Real Estate"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Real Estate",
+        "Technology"
+      ],
+      "investorImpact": "Investors must prepare for ongoing macroeconomic uncertainty, potential market volatility, and sector-specific pressures—particularly in housing and rate-sensitive assets—as the central bank continues its tightening cycle.",
+      "reasoning": "The article discusses core macroeconomic policy updates from the Federal Reserve regarding interest rates and inflation, which heavily influence overall market conditions and investor portfolio strategies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "publishedAtSgt": "2026-12-08T04:42:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
+    },
+    {
+      "articleId": "836f55df5ce4cbf234b73339f865faea90121d52f76b9864119cda4bf3bb6303",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Eli Lilly presented its strategy for future growth, highlighting continued potential in obesity treatments alongside expansion into other disease categories to drive returns.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "investorImpact": "Investors can use this update to gauge Eli Lilly's pipeline diversification beyond its core obesity drug portfolio, helping assess medium-to-long-term valuation and revenue drivers.",
+      "reasoning": "Classified as MARKET because it details corporate strategy and growth catalysts for a major pharmaceutical stock amid broader market movements. It is relevant for fund monitoring as it provides insights into sector-specific stock performance and diversification.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "publishedAtSgt": "2026-12-08T03:47:37+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "articleId": "7346c0b6dd84d550cdafe87c2b64751cd15fa8ea1d3d2e36d4bfe479e25b132e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Elon Musk's SpaceX and Tesla ended talks regarding a potential merger after failing to reach an agreement, causing prediction market odds on platforms like Kalshi for a deal to plummet.",
+      "assetClasses": [
+        "Equities",
+        "Alternative Investments"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Automotive",
+        "Technology",
+        "Aerospace"
+      ],
+      "investorImpact": "The termination of merger talks affects speculative sentiment and prediction market contracts tied to the deal, and clarifies the near-term corporate independence strategies for both Tesla and SpaceX.",
+      "reasoning": "Classified as MARKET due to its focus on corporate merger developments and prediction market pricing. Sentiment is NEGATIVE regarding the specific deal outcome and prediction contracts, with MEDIUM importance for market participants tracking these companies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+      "publishedAtSgt": "2026-12-08T03:34:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "articleId": "8c3b719aa2869b5eb4e620855e96412d6faea6e9e9e863bfa88b480e7ad085e5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Federal Reserve is widely expected to raise interest rates to combat accelerating core inflation, impacting borrowing costs for consumers and businesses.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities",
+        "Cash"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Higher benchmark interest rates increase borrowing costs across the board, affecting corporate financing expenses, consumer loan pricing, equity valuations, and fixed income yields.",
+      "reasoning": "Monetary policy shifts by the Federal Reserve are primary drivers of macroeconomic conditions and market valuations, making rate hike expectations highly relevant for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "publishedAtSgt": "2026-12-08T02:39:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "articleId": "66c41431b7e07ca361f580f7d1d5339524232f9b2c34f33b8d296dbd28cdb97a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Jeff Bezos' Blue Origin has closed its first outside funding round of more than $10 billion, valuing the company at roughly $140 billion to accelerate New Glenn launches, deploy the TeraWave satellite internet service, and develop Project Sunrise orbital data centers.",
+      "assetClasses": [
+        "Private Equity",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Aerospace",
+        "Technology",
+        "Telecommunications"
+      ],
+      "investorImpact": "The massive $140 billion valuation and $10+ billion outside funding round highlights strong private market appetite and capital deployment for commercial space ventures, infrastructure, and orbital technology sectors.",
+      "reasoning": "The article details a major private market funding event for a prominent space company, which carries significant valuation and sector implications, making it relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "publishedAtSgt": "2026-12-08T01:25:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 95,
+      "collectorRelevanceReason": "business_market_event",
+      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
+    },
+    {
+      "articleId": "dd73caba46be68611047cfeb5b559785ca93aa2df610ae42e24bc5ebbefbdc4e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Stock trading is moving toward 24/7 operations, offering retail investors the ability to react immediately to news occurring outside of regular market hours, while also presenting new risks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The shift toward 24/7 trading provides retail investors with greater flexibility to react to breaking news outside standard hours, though it may introduce liquidity and volatility risks.",
+      "reasoning": "The article discusses structural changes in market access and trading hours, which directly impacts market mechanics and retail investor participation.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "publishedAtSgt": "2026-12-07T22:51:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "articleId": "21d3bfca186e032016f054d7bcffc79921262e4fdf57098d378692091f231a4c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stock futures are mixed with Nasdaq futures lagging as a pullback in AI-related stocks continues. Key tech and crypto-related equities and assets, including Nvidia, Anthropic, Strategy, and bitcoin, show notable overnight trading volumes and volatility.",
+      "assetClasses": [
+        "Equities",
+        "Cryptocurrency",
+        "Futures"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence",
+        "Cryptocurrency"
+      ],
+      "investorImpact": "Investors face heightened volatility in the technology and cryptocurrency sectors, requiring close monitoring of AI-related equities and digital assets for potential spillover effects on broader market sentiment.",
+      "reasoning": "Classified as MARKET due to the focus on stock futures, market volatility, and trading volumes across major tech and crypto assets. Sentiment is MIXED as Nvidia falls while bitcoin bounces. It is fund monitoring relevant because technology sector volatility directly impacts portfolio risk.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+      "publishedAtSgt": "2026-12-07T19:38:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "articleId": "6ab859e3559bf27b20c99519a7b277ac7c4ee90b1e556164bcc25418f5dbc1b8",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Asset managers who bet big on the US dollar face potential disruption after a surprise jobs report showed the economy shed 6,000 jobs in November against expectations of an 86,000 rise, challenging assumptions about further Federal Reserve interest rate hikes.",
+      "assetClasses": [
+        "Currencies",
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The surprise nonfarm payrolls miss threatens the prevailing long-dollar trade by calling into question future Federal Reserve rate hike assumptions, potentially leading to USD weakness and volatility across currency and fixed income markets.",
+      "reasoning": "Classified as ECONOMIC due to the employment data driving macroeconomic and market expectations for Federal Reserve policy. Assigned HIGH importance because heavy positioning in the US dollar is directly threatened by the jobs miss, impacting broader currency and asset allocations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "publishedAtSgt": "2026-12-07T19:01:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
     {
       "articleId": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
       "relevant": true,
@@ -4316,521 +4650,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-25T02:58:09+08:00"
-    },
-    {
-      "articleId": "c8a26e1929c100520e284021268fd476759a64016d5d91d6da2d55685d7a3229",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Insmed shares rallied 14.3% following an agreement by Sanofi to acquire the drugmaker in the pharmaceutical sector's largest deal in three years. Sanofi shares also climbed 8% in Paris, while analysts noted the deal significantly improves growth outlooks.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "France",
-        "United States"
-      ],
-      "sectors": [
-        "Pharmaceuticals",
-        "Healthcare"
-      ],
-      "investorImpact": "The massive M&A deal provides a strong positive catalyst for pharmaceutical equities, boosting valuations and sentiment across the healthcare sector as investors look for sustainable revenue growth amid patent expirations.",
-      "reasoning": "The article details a major multi-billion dollar M&A transaction within the pharmaceutical industry that significantly impacts stock prices for both companies and influences broader sector sentiment, making it highly relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years",
-      "publishedAtSgt": "2026-11-24T23:49:27+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:16+08:00"
-    },
-    {
-      "articleId": "c33019bb263dc95d016517e1b2138f8a4ebec25607018c53da2a68db496a8ac8",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "The U.K.'s OakNorth has secured a federal bank charter from the Office of the Comptroller of the Currency, becoming the first foreign digital bank to do so. The charter allows OakNorth, backed by Jared Kushner's private equity firm, to acquire Michigan-based Community Unity Bank following an $80 million capital injection.",
-      "assetClasses": [
-        "Private Equity",
-        "Banking"
-      ],
-      "geographies": [
-        "United States",
-        "United Kingdom"
-      ],
-      "sectors": [
-        "Financials",
-        "Fintech",
-        "Banking"
-      ],
-      "investorImpact": "Highlights increasing competition from international digital banks entering the U.S. market and provides growth opportunities within the U.S. banking and private equity sectors.",
-      "reasoning": "Classified as MARKET because it details a significant corporate and regulatory milestone for a digital bank entering the U.S. market. It is relevant to fund monitoring due to its implications for fintech expansion and private equity backing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Kushner-backed OakNorth secures U.S. bank charter as global digital banks push into America",
-      "publishedAtSgt": "2026-11-24T23:34:10+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/oaknorth-us-bank-charter.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:16+08:00"
-    },
-    {
-      "articleId": "2246ecafae5e080c85eb89d160909fea7ac906f27274845ec850ec94315e200c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Commercial real estate activity fell by 14% in October as rising interest rates, driven by the 10-year Treasury yield moving above 5% due to stubborn inflation, impacted the sector.",
-      "assetClasses": [
-        "Real Estate",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Commercial Real Estate"
-      ],
-      "investorImpact": "The decline in commercial real estate activity signals a cooling sector directly pressured by higher borrowing costs and rising Treasury yields, which may impact valuations and deal flows for real estate investors and private equity funds.",
-      "reasoning": "Classified as MARKET due to direct reporting on commercial real estate activity drops tied to macroeconomic yield shifts. Significance is HIGH as it affects asset valuation and investment volumes in real estate portfolios.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Commercial real estate activity falls 14% in October, as interest rates rise",
-      "publishedAtSgt": "2026-11-24T23:05:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/commercial-real-estate-activity-falls-14percent-in-october.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "articleId": "a01c3b45a2e18d1f392a63a8ab4bb783bd1528bb97e99c4cbcb372a7462d42da",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Best Buy reported a comparable sales growth of 6.1%, beating the expectations of 2.3% and marking its highest growth in five years, driven by domestic and international increases.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "Stronger-than-expected sales growth for a major consumer electronics retailer indicates healthier-than-anticipated consumer demand, which can positively impact retail sector equities and broader market sentiment regarding consumer spending.",
-      "reasoning": "Classified under MARKET because it reports on strong quarterly corporate earnings and sales growth for a publicly traded company. It is important for monitoring consumer health and retail sector performance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
-      "publishedAtSgt": "2026-11-24T22:51:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "articleId": "deed420731c7980faf45b2c13c069aebb4570fec49f27e9a03460218db9b591d",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Privacy-focused messaging app Signal is restricting AI agents with onscreen awareness, such as Google's Gemini and Apple's Siri, from accessing and scanning information displayed on users' screens to protect user privacy and security.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Communication Services"
-      ],
-      "investorImpact": "Highlights emerging compliance, security, and privacy friction between consumer operating system AI features and independent app developers, potentially affecting product roadmaps and adoption for major tech platforms.",
-      "reasoning": "Classified under TECHNOLOGY as it addresses the interaction between artificial intelligence agents and application-level data privacy controls. Importance is MEDIUM due to broader implications for tech giants rolling out onscreen AI features.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks",
-      "publishedAtSgt": "2026-11-24T22:46:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "articleId": "c954d3ad0aeefbb322c8948fc645e5d936c856a01421b07465a8fafd7661903f",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "U.S. food banks are experiencing a surge in demand that in some cases surpasses pandemic levels, with a significant portion of seekers being employed individuals, amidst a reduction in philanthropic and government support.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Consumer Staples"
-      ],
-      "investorImpact": "The rising reliance on food banks despite employment highlights persistent consumer financial stress, potentially signaling softening consumer spending power and higher credit risks for consumer-facing sectors.",
-      "reasoning": "Classified as ECONOMIC because it highlights consumer distress and strain on lower-income demographics, which are broader macroeconomic indicators tracked by the Federal Reserve and relevant for consumption trends.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Some U.S. food banks see demand top pandemic levels",
-      "publishedAtSgt": "2026-11-24T20:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/us-food-banks-demand-snap.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:17+08:00"
-    },
-    {
-      "articleId": "7522e88ae688242fa3e207f80004d93223d5dd00b79dee24eb6fe1c7d94ab3f2",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The U.S. Treasury announced new sanctions on over two dozen Iranian exchange houses, front companies, and key personnel to disrupt Iran's global shadow banking networks as part of Operation Economic Outcast, while reports indicate tankers were hit in the Strait of Hormuz.",
-      "assetClasses": [
-        "Commodities",
-        "Equities",
-        "Currencies"
-      ],
-      "geographies": [
-        "Iran",
-        "United States",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Financials",
-        "Transportation"
-      ],
-      "investorImpact": "Escalating geopolitical tensions and expanding sanctions in the Middle East can disrupt crude oil supply routes through the Strait of Hormuz, causing volatility in energy prices, shipping costs, and broader equity markets.",
-      "reasoning": "Classified as GEOPOLITICAL due to military and sanction actions involving Iran and the U.S. It is important and fund-monitoring relevant because it directly impacts global energy supply, commodity prices, and geopolitical risk premiums.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-      "publishedAtSgt": "2026-11-24T13:05:08+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "articleId": "e103a89314dae2c25702a82c947724e7a7148ec9f6d60f2fc116b5e47420ef10",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Jensen Huang's return to Nvidia raises key questions regarding the sustainability of customer orders and AI infrastructure investments, ongoing concerns about the broader AI trade, data center financing costs, potential neocloud overbuilding, and national security inquiries surrounding AI chip exports to China.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "China",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors must carefully evaluate the sustainability of AI-related infrastructure spending, data center financing risks, and regulatory hurdles concerning advanced chip exports, as these factors directly impact tech sector valuations and semiconductor demand.",
-      "reasoning": "The article addresses crucial market-moving themes such as AI demand sustainability, financing costs, and regulatory scrutiny regarding exports, making it highly relevant for equity and sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Six key questions raised by Jensen Huang's return to Nvidia",
-      "publishedAtSgt": "2026-11-24T11:05:49+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-politics-market.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "articleId": "c376f193835362992ff37646bdad0064a57c7d8d1c1fddb73f771e2b8d1f8ec2",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "The U.S. has added Singapore-based Megaspeed and six other Southeast Asian companies to its trade blacklist due to national security and export control concerns related to semiconductor diversion.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Singapore",
-        "Southeast Asia"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors in semiconductor and technology firms exposed to Southeast Asian supply chains and export controls face heightened regulatory scrutiny and potential operational disruptions.",
-      "reasoning": "The addition of companies to the U.S. trade blacklist for semiconductor diversion touches directly on geopolitical trade restrictions and technology supply chain compliance, making it relevant for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
-      "publishedAtSgt": "2026-11-24T10:37:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "articleId": "4ebdd18f1a9088a02c91518f4320b4ab50a603dbb576fe7a6dbb3bcede57d646",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Asian Nvidia-related tech stocks and suppliers experienced a significant surge, with Taiwan-listed partners nearing price limits, following the reinstatement of Nvidia CEO Jensen Huang.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Asia",
-        "Taiwan"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors with exposure to Asian technology and semiconductor equities saw immediate positive momentum and relief rally conditions as leadership stability returned to a key market bellwether.",
-      "reasoning": "Classified as MARKET due to the strong stock price reactions and trading activity across Asian exchanges following corporate leadership news regarding Nvidia. It is highly important for tech sector allocations and regional equity monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Asian Nvidia-related stocks jump after Huang's return, with Taiwan's near price limits",
-      "publishedAtSgt": "2026-11-24T10:20:36+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-asia-chip-stocks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T14:10:27+08:00"
-    },
-    {
-      "articleId": "3879312a290848eb5f216d304a539dc48ca325cd4293cb4ff5c0a8c8bcc8d7f8",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "CrowdStrike CEO George Kurtz defended the company's planned all-stock acquisition of Zscaler, despite a 9% drop in CrowdStrike shares following the announcement.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity"
-      ],
-      "investorImpact": "Investors in CrowdStrike experienced a negative short-term market reaction with a 9% share price decline, highlighting near-term dilution or integration concerns regarding the all-stock deal, while long-term thesis depends on successful platform integration.",
-      "reasoning": "The article covers a major corporate M&A deal in the cybersecurity sector accompanied by significant stock price volatility, making it highly relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'",
-      "publishedAtSgt": "2026-11-24T07:53:20+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-deal-ceo-george-kurtz.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T14:10:27+08:00"
-    },
-    {
-      "articleId": "64daa43cb542a8fd268acd47e3c9780878e3b2b9da1166c4ece4b15638a8c75b",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Investors are weighing the recent surge in Nvidia stock and the broader AI trade against potential headwinds, including investigations into alleged Chinese espionage and the risk of data center moratoriums amid political shifts.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors in Nvidia and the AI sector must balance near-term bullish momentum with regulatory, political, and geopolitical risks that could impact data center expansion and stock valuations.",
-      "reasoning": "The article discusses key market dynamics, sentiment, and risks surrounding a major market leader and thematic trade, making it highly relevant for market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia surge: What investors should do with the stock and the AI trade now",
-      "publishedAtSgt": "2026-11-24T06:43:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T14:10:26+08:00"
-    },
-    {
-      "articleId": "3453f425bf2d40ee3a0be5353414fcfb2d170e123a9087c31b00d8424ba18cc0",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Major tech stocks rebounded sharply, reversing a steep sell-off from the previous week when the Nasdaq experienced its worst week since 2020 due to AI valuation concerns. Shares rallied following news regarding Nvidia's CEO.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The broad market rebound offers temporary relief to tech-heavy portfolios following heavy losses, highlighting ongoing volatility and sensitivity to AI sentiment and leadership news.",
-      "reasoning": "Classified as MARKET because it details a major sector-wide equity rally and recovery following significant volatility in tech stocks. High importance due to its impact on major market indices like the Nasdaq.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tech stocks see monster rally after Jensen Huang returns as Nvidia CEO",
-      "publishedAtSgt": "2026-11-24T05:22:13+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "articleId": "67d843fb02397704aef278fcb692685855ec95c96a7e4327a87a69a8836e75e4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Short-end Treasury yields rose as Wall Street stocks rebounded, with the 2-year Treasury note yield climbing over 7 basis points to 4.69% while investors awaited upcoming remarks from New York Fed President John Williams.",
-      "assetClasses": [
-        "Fixed Income",
-        "Equities",
-        "Treasuries"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Rising 2-year Treasury yields reflect shifts in rate expectations and risk sentiment, directly impacting short-term borrowing costs, fixed-income valuations, and equity market dynamics.",
-      "reasoning": "The article details significant price action in short-term US Treasury yields and stock market rebounds, which are core indicators for macroeconomic and market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "2-year Treasury yield jumps as stocks rebound, investors await New York Fed President Williams speech",
-      "publishedAtSgt": "2026-11-24T05:05:02+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T06:06:20+08:00"
-    },
-    {
-      "articleId": "ba17c25c386367823e4fee08ba949f5ca56c5e0c50f48628110b7d0af370e902",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "New York Federal Reserve President John Williams indicated that further interest rate adjustments may be needed over time to control inflation, while noting that artificial intelligence is currently pressuring prices without showing evidence of causing persistent inflation.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors should monitor potential future interest rate increases which can impact borrowing costs, equity valuations, and fixed income yields.",
-      "reasoning": "The article discusses central bank monetary policy and inflation outlook from a key Federal Reserve official, making it highly relevant for macroeconomic tracking and portfolio positioning.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-      "publishedAtSgt": "2026-11-24T05:02:17+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "articleId": "b542958b664d96ebd1d39429a905b11c0318c9d58e3e1ddbd3bad7e8b77397b5",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Investors are reacting negatively to CrowdStrike's $43.9 billion all-stock acquisition of Zscaler, causing CrowdStrike shares to drop 10% amid concerns over the massive deal.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Cybersecurity"
-      ],
-      "investorImpact": "The significant 10% drop in CrowdStrike's share price following the acquisition announcement highlights investor apprehension regarding large-scale M&A activity and valuation dilution in the cybersecurity sector.",
-      "reasoning": "Classified as MARKET due to the direct impact on equity prices and investor sentiment following a major corporate acquisition in the cybersecurity sector. Importance is set to HIGH because of the multi-billion dollar transaction size and the notable 10% stock movement.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler",
-      "publishedAtSgt": "2026-11-24T04:26:39+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/23/crowdstrikes-zscaler-deal-investors-are-missing-the-bigger-picture.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
-    },
-    {
-      "articleId": "52bb90aca41ab5a898008288caa0119dab61391fc18a3d5f4267f6d33dbeb49d",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Virginia and Oregon have filed lawsuits against Elon Musk's SpaceX regarding AI deepfake porn issues associated with its Grok AI image generator and alleged false safety claims, marking the first state-level consumer protection actions on these issues.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Oregon",
-        "Virginia"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence",
-        "Telecommunications"
-      ],
-      "investorImpact": "The legal action highlights escalating regulatory and legal risks surrounding generative AI tools and consumer protection compliance, potentially creating sentiment headwinds and compliance costs for companies operating in the AI space.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on AI safety and deepfake generation issues involving Grok. Sentiment is NEGATIVE due to state-level consumer protection lawsuits. Importance is MEDIUM as it signals growing state regulatory scrutiny over AI safety claims.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
-      "publishedAtSgt": "2026-11-24T00:45:31+08:00",
-      "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 80,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-24T06:06:18+08:00"
     }
   ]
 }
