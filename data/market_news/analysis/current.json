@@ -1,10 +1,196 @@
 {
-  "generatedAtSgt": "2026-12-08T08:10:02.246659+08:00",
+  "generatedAtSgt": "2026-12-08T20:15:48.274622+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 154,
+  "articleCount": 160,
   "analyses": [
+    {
+      "articleId": "6d52b56640cfd8f9a534c6e1deffcae8e5992e7cf9cd5ce36ba8ee57a556bd0c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields remained relatively unchanged on Tuesday, with longer-term yields edging down as market participants awaited the Federal Reserve's upcoming rate decision in December.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors are holding positions steady ahead of the Fed's imminent monetary policy announcement, which will set expectations for interest rates and impact fixed income valuations.",
+      "reasoning": "The article details movement in Treasury yields ahead of a major central bank meeting, making it important for market and economic tracking but currently neutral in price direction.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields are little changed ahead of Fed’s December meeting",
+      "publishedAtSgt": "2026-12-08T19:20:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "articleId": "70402af490a2ea072d9d5c5c9195f8cd2d88742e3cb0535802832af4a5b389cc",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "An LNG tanker was struck by an unknown projectile in the Strait of Hormuz, causing a fire and escalating energy chokepoint tensions. Meanwhile, Vice President JD Vance stated that the administration remains confident in ensuring the free flow of energy from the Gulf.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "United States",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Shipping"
+      ],
+      "investorImpact": "Attacks on energy transport in the Strait of Hormuz pose immediate upside risks to global energy prices, particularly LNG and crude oil, and increase shipping insurance and freight costs.",
+      "reasoning": "The article details a kinetic attack on an energy tanker within a vital global chokepoint, presenting direct supply chain and geopolitical risks to energy markets, making it highly relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+      "publishedAtSgt": "2026-12-08T15:53:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "articleId": "d554c2cd5451704952300eb0ae14887bf619c65a6cf3c820c26477317140b7de",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Indian carrier SpiceJet faces auditor resignation and grounded flights as the Iran war impacts operations with soaring fuel costs and financial stress, reflecting broader pressures seen in the aviation sector such as Norse Atlantic's bankruptcy.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "India",
+        "Iran"
+      ],
+      "sectors": [
+        "Aviation",
+        "Transportation"
+      ],
+      "investorImpact": "Investors in regional aviation and transport sectors should note increasing operational stress, rising fuel costs, and geopolitical risks impacting airline solvency and market stability.",
+      "reasoning": "The article describes the financial distress and operational disruptions of an airline amid geopolitical conflict and soaring fuel costs, categorizing it as MARKET due to direct impacts on industry participants and airline equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "publishedAtSgt": "2026-12-08T12:48:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "articleId": "4e7af85ff1c03a51c2df5831c9d00be4645cb2877f83ad1f9236acf9aaa1b18b",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "China's November import growth hit a five-year high, outpacing exports for the second consecutive month as policymakers push to rebalance the trade-surreliant economy. Meanwhile, export growth missed forecasts and is expected to slow further next year due to declining upstream AI-related goods prices and front-loaded shipments.",
+      "assetClasses": [
+        "Equities",
+        "Commodities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "China",
+        "Global"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Technology",
+        "International Trade"
+      ],
+      "investorImpact": "The shift in China's trade dynamics—marked by soaring imports and slowing export growth—signals domestic economic rebalancing and potential shifts in global supply chains, affecting commodities demand, emerging market equities, and currency valuations.",
+      "reasoning": "Classified as ECONOMIC because it reports macroeconomic trade data and government policy efforts in China. Sentiment is MIXED as surging imports suggest strengthening domestic demand, while slowing export growth and expected trade moderation highlight risks. Importance is HIGH due to China's systemic role in global trade and commodity markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "publishedAtSgt": "2026-12-08T12:22:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 102,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "articleId": "f253cf5bb8896491668901c6e0c5d1ca1b967ee2a53797e7971a3c0a4212d536",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "A U.S. State Department payment system used for overseas diplomat payroll and expenses was shut down following a cyberattack, adding to recent federal network breaches.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity",
+        "Government"
+      ],
+      "investorImpact": "The incident highlights ongoing cybersecurity vulnerabilities in government systems, potentially driving increased demand for cybersecurity services and software solutions.",
+      "reasoning": "Classified as technology and cybersecurity due to the federal network breach, but carries low overall macroeconomic or market-wide financial impact for broad fund monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "publishedAtSgt": "2026-12-08T10:33:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "articleId": "559fe3e44f24f28c82f817d362766b3f39557aeaf5759358802b4b50f75445be",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia's lawyer testified that the earliest concern within Nvidia regarding possible chip diversion to China likely involved Supermicro, causing Supermicro's shares to decline.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Hardware"
+      ],
+      "investorImpact": "Investors in Supermicro and related semiconductor hardware companies face regulatory and operational risks concerning compliance with export controls to China.",
+      "reasoning": "The article highlights compliance and regulatory concerns involving major tech companies like Nvidia and Supermicro regarding restricted chip exports, which directly impacts market sentiment and valuations in the tech sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "publishedAtSgt": "2026-12-08T10:17:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
     {
       "articleId": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
       "relevant": true,
