@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-08T07:53:35+08:00",
+  "generatedAtSgt": "2026-12-08T19:55:59+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,101 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "6d52b56640cfd8f9a534c6e1deffcae8e5992e7cf9cd5ce36ba8ee57a556bd0c",
+      "source": "CNBC",
+      "title": "Treasury yields are little changed ahead of Fed’s December meeting",
+      "publishedAtSgt": "2026-12-08T19:20:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasurys were little changed on Tuesday, with yields on longer-maturity notes edging lower as investors awaited the Federal Reserve's final interest rate decision of the year. Policymakers at the Fed raised their benchmark interest rate to a target range of 3.75% to 4% in September, marking the central bank's first rate hike since 2023.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "id": "70402af490a2ea072d9d5c5c9195f8cd2d88742e3cb0535802832af4a5b389cc",
+      "source": "CNBC",
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+      "publishedAtSgt": "2026-12-08T15:53:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "An outbound liquefied natural gas tanker caught fire after being struck in the Strait of Hormuz by an \"unknown projectile' on Monday, as hostilities escalated in the energy chokepoint. Maritime Trade Operations said, adding that the crew is safe and no environmental damage has been reported. Vice President JD Vance on Monday said that despite accelerated activity, the administration was confident that it could ensure the \"free energy flow\" coming out from the Gulf.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "id": "d554c2cd5451704952300eb0ae14887bf619c65a6cf3c820c26477317140b7de",
+      "source": "CNBC",
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "publishedAtSgt": "2026-12-08T12:48:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Last month, Norwegian budget carrier Norse Atlantic filed for bankruptcy after it failed to secure funding to alleviate the stress created by soaring fuel costs. \"We are using December to revamp our operations,\" Ajay Singh, chairman and managing director of SpiceJet, said, expressing confidence that the airline would \"emerge stronger\" with the continued support of its investors, lessors and the government.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "id": "4e7af85ff1c03a51c2df5831c9d00be4645cb2877f83ad1f9236acf9aaa1b18b",
+      "source": "CNBC",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "publishedAtSgt": "2026-12-08T12:22:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 102,
+      "relevanceReason": "strong_economic_title",
+      "summary": "China's imports grew at the fastest pace in more than five years in November while export growth missed forecasts, as policymakers signal a push to rebalance an economy that relies heavily on a record trade surplus. China's exports will likely slow further next year as prices for upstream artificial intelligence-related goods come down, said Zhiwei Zhang, president and chief economist at Pinpoint Asset Management, adding that some manufacturers may have front-loaded shipments in anticipation of...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "id": "f253cf5bb8896491668901c6e0c5d1ca1b967ee2a53797e7971a3c0a4212d536",
+      "source": "CNBC",
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "publishedAtSgt": "2026-12-08T10:33:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A State Department payment system that handles overseas payments for American diplomats was shut down after a breach two weeks ago, NBC News reported Monday, the latest in a string of cyberattacks that have swept federal networks. embassies use SHIFTS to process payments for housing, transportation, schooling and payroll for diplomats and other employees overseas, NBC reported.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
+    {
+      "id": "559fe3e44f24f28c82f817d362766b3f39557aeaf5759358802b4b50f75445be",
+      "source": "CNBC",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "publishedAtSgt": "2026-12-08T10:17:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "He added that the earliest concern he recalled hearing within Nvidia about possible chip diversion to China \"probably\" involved Supermicro. Supermicro shares ended Monday 5.9% down and were down a further 1.9% in extended trading as of 8 pm ET. Asked whether former Nvidia sales chief Ajay \"Jay\" Puri's relationship with his wife, former Supermicro chief growth officer Ying Cenly Chen, played a role in the Liaw case or other chip-diversion concerns involving Supermicro, Teter said, \"I don't have...",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-08T19:55:59+08:00"
+    },
     {
       "id": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
       "source": "CNBC",
@@ -1506,99 +1601,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-11-30T23:45:59+08:00"
-    },
-    {
-      "id": "3befef5584b47ba2bb191ee77ebd6a7aafb8daa4172a6eda52ef989ead9b608c",
-      "source": "CNBC",
-      "title": "4 big things we're watching in the stock market in the week ahead",
-      "publishedAtSgt": "2026-11-29T23:49:19+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "That will depend partly on how investors interpret key economic data and react to company-specific updates. 4, as investors look for evidence that Amazon is monetizing the enormous amounts it has spent, and plans to spend, on AI infrastructure. Monday, November 30 Before the bell: Chagee Holdings (CHA) After the bell: Rubik (RBRK) Tuesday, December 1 10:00 am ET: ISM Manufacturing 10:00 am ET: JOLTS Before the bell: Nio (NIO) After the bell: Marvell Technology (MRVL), Trip.com (TRIP), NetApp...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
-    },
-    {
-      "id": "c3adf412f04830a369ad6f0d89aabb17942608f0952311ad704d581132708a77",
-      "source": "CNBC",
-      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
-      "publishedAtSgt": "2026-11-29T21:00:01+08:00",
-      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Ran Barzilay's years of research have a simple takeaway: If you limit kids' smartphone use at home, you stand a better chance of raising successful children. The amount of time a kid spends on their phone each day is associated with a range of physical and mental health outcomes, says Barzilay, a child psychiatrist at Children's Hospital of Philadelphia and associate professor of psychiatry at the Perelman School of Medicine at the University of Pennsylvania.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
-    },
-    {
-      "id": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
-      "source": "CNBC",
-      "title": "K-beauty’s global boom draws investors — but can the growth last?",
-      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
-      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "market and continues to gain global popularity on social media, investors are questioning whether the industry will see long-term gains as tariff swings and fast-moving consumer trends pose potential headwinds. However, viral consumer trends don't always translate into long-term growth for investors, Debach said.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-29T16:53:09+08:00"
-    },
-    {
-      "id": "bedaa94ad5ee1eb60273584a32d6cbb12ac651f06ae0f14bad95f36092d5169e",
-      "source": "CNBC",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "publishedAtSgt": "2026-11-28T22:34:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Crude oil prices have sold off sharply in November as investors see a recovery in Middle East exports tipping the market into a surplus for the first time since the Iran war began. \"The rebound in Gulf exports should not be mistaken for a normalization of the oil market,\" the analyst said. Fragile surplus The International Energy Agency has forecast an oil surplus beginning in the fourth quarter.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
-    },
-    {
-      "id": "e327b875403935418e808213315af03d44c6028dcbed740b96a65c8ea6d33153",
-      "source": "CNBC",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "publishedAtSgt": "2026-11-28T22:06:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Energy supplies through the strait were severely reduced after the war began, sending global oil prices soaring. Brent oil prices snapped a three-week losing streak on Friday, posting their first weekly gain in November, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
-    },
-    {
-      "id": "5f0aa59be5941227731139117ea340f86ad1b2033af26cff57116097b6245a07",
-      "source": "CNBC",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "publishedAtSgt": "2026-11-28T22:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "They have energy, and they have everything,\" Trump said at the end of that week's major tech stock selloff. Amid the nationwide public backlash against data centers and the ongoing market turmoil affecting the artificial intelligence industry itself, there's a more pressing problem with Trump's demand — a worker shortage.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-29T02:18:00+08:00"
     }
   ]
 }
