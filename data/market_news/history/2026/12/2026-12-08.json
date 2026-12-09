@@ -5,6 +5,69 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "df1823ce46775f842ad0bb205f033e2c034dcf63834cd82c44748c9e7c36169a",
+      "source": "CNBC",
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "publishedAtSgt": "2026-12-08T23:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Swiss commodities trader Trafigura will pay a whopping $8 billion to 1,400 shareholders, made up of traders and executives, after posting record annual profits this year, boosted by disruptions to global energy flows caused by the U.S.-Iran war. The privately held trading house posted a record annual profit of $8.3 billion in the year through to the end of September, up from $2.7 billion the year before. More than 1,400 of the firm's roughly 14,000 employees own shares.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "id": "5c5e6e81a39db463d7193a63c1abd611de2988b9031e4f83204fa6bfa7473484",
+      "source": "CNBC",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "publishedAtSgt": "2026-12-08T22:32:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "A further 14% say the economy needs to be slowed to potential, which most economists place around 2% GDP growth, while 21% believe the Fed does not need to slow the economy at all. But the decline in oil prices, concern about the stock market and the outlook for AI investment brought on by the Nvidia scandal give some respondents concern that the Fed should not be hiking at all.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "id": "1937e55c9326c1c7d20b072a7a62cce88c21e852d5148d476cc445081b4c242a",
+      "source": "CNBC",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "publishedAtSgt": "2026-12-08T19:59:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Some sellers of Nvidia's artificial intelligence chips are prioritizing orders for U.S. That compliance burden is also being passed on to chip resellers and neoclouds who then lease access to Nvidia compute. New rules could also benefit U.S.-headquartered chip buyers wherever they operate, Nick Patience, AI lead at The Futurum Group, told CNBC.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:17+08:00"
+    },
+    {
+      "id": "48f443238ef90a73ab00a00195cd9973f315b1b5f0b5e0b357fb90e1c0b918c7",
+      "source": "CNBC",
+      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+      "publishedAtSgt": "2026-12-08T19:52:24+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The \"tech and the rest\" trade is keeping investors on their toes, with a rebound today lifting the broader stock market. Stock futures are in the green, with a bounceback for some of the most beaten-up tech stocks set to lift the Nasdaq. - Bucking the trend: Shares in IBM rallied Monday despite the wider pressure on the tech sector after Bank of America gave the stock a higher valuation on the view it can capitalize on cybersecurity risks.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:17+08:00"
+    },
+    {
       "id": "6d52b56640cfd8f9a534c6e1deffcae8e5992e7cf9cd5ce36ba8ee57a556bd0c",
       "source": "CNBC",
       "title": "Treasury yields are little changed ahead of Fed’s December meeting",
@@ -229,6 +292,6 @@
       "collectedAtSgt": "2026-12-08T07:53:31+08:00"
     }
   ],
-  "articleCount": 14,
-  "updatedAtSgt": "2026-12-08T19:55:59+08:00"
+  "articleCount": 18,
+  "updatedAtSgt": "2026-12-09T08:11:17+08:00"
 }

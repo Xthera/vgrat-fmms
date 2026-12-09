@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-08T19:55:59+08:00",
+  "generatedAtSgt": "2026-12-09T08:11:17+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,149 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
+      "source": "CNBC",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "publishedAtSgt": "2026-12-09T08:10:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "cooling systems maker Modexus Solutions for around $14.5 billion, as the South Korean tech giant seeks to expand its presence in the fast-growing AI data center cooling market. \"The AI infrastructure segment is poised for sustained expansion, and strengthening our presence in AI data center cooling is essential for driving Samsung's future growth,\" Samsung Electronics President and CEO TM Roh said in a statement.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "id": "b76c2c4b57816f55e1933172ca4055ff0551d1754d6c992c40eed294d9cf1283",
+      "source": "CNBC",
+      "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+      "publishedAtSgt": "2026-12-09T07:51:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "CNBC's Jim Cramer warned Tuesday that the Federal Reserve's expected interest rate hike will do little to tame inflation, arguing that two of its biggest drivers — tariffs and elevated oil prices — are largely beyond the central bank's control. Higher interest rates are designed to curb inflation by making borrowing more expensive and cooling consumer and business spending.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:12+08:00"
+    },
+    {
+      "id": "c5833178deea6f3f184147d06ac5f5e730a209014e8ee0a317bb1282e151f70f",
+      "source": "CNBC",
+      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "publishedAtSgt": "2026-12-09T05:49:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The broad market stock average is down more than 5% in the fourth quarter, hobbled by losses tied to the artificial intelligence trade. \"Historically, starting yields offer a good indication of subsequent total returns, and we think current yields can more than compensate for the risks of further yield volatility,\" wrote Ulrike Hoffmann-Burchardi, chief investment officer Americas and global head of equities at UBS Financial Services, in a Nov.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:10+08:00"
+    },
+    {
+      "id": "f874d4df54a2bf56b41c08b1fc796d3cea17d8e09eed005fcb73e0894e985e8e",
+      "source": "CNBC",
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "publishedAtSgt": "2026-12-09T01:13:26+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Microsoft's president is calling on Congress to pass artificial intelligence safety regulation in the first half of 2027, as cyberattacks surge in volume and intensity, overwhelming companies' ability to protect against them. In a blog post Tuesday, Microsoft's Brad Smith, who's also the company's vice chair, wrote that the software maker is recommending limits on the development and use of advanced AI, giving the federal government the power to block releases.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
+    },
+    {
+      "id": "f4dff1b9e3da69bf9cd22ee99bc868a2cf9fc35510542e9f58e9da41b9bc2685",
+      "source": "CNBC",
+      "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "publishedAtSgt": "2026-12-09T00:27:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "With the 10-year treasury hovering around a 5% yield, and moving in a range of 10 basis points to 20 basis points, Schneider said the \"real yields,\" the yields after inflation, represent a good starting point for investors in fixed income between five and 10 year maturities. That avoids volatility at the front-end of the yield curve, he said, but his view goes beyond treasuries, with the Pimco investor saying credit cards, auto loans, mortgage-backed and higher quality corporate bond markets...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
+    },
+    {
+      "id": "df1823ce46775f842ad0bb205f033e2c034dcf63834cd82c44748c9e7c36169a",
+      "source": "CNBC",
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "publishedAtSgt": "2026-12-08T23:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Swiss commodities trader Trafigura will pay a whopping $8 billion to 1,400 shareholders, made up of traders and executives, after posting record annual profits this year, boosted by disruptions to global energy flows caused by the U.S.-Iran war. The privately held trading house posted a record annual profit of $8.3 billion in the year through to the end of September, up from $2.7 billion the year before. More than 1,400 of the firm's roughly 14,000 employees own shares.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "id": "5c5e6e81a39db463d7193a63c1abd611de2988b9031e4f83204fa6bfa7473484",
+      "source": "CNBC",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "publishedAtSgt": "2026-12-08T22:32:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "A further 14% say the economy needs to be slowed to potential, which most economists place around 2% GDP growth, while 21% believe the Fed does not need to slow the economy at all. But the decline in oil prices, concern about the stock market and the outlook for AI investment brought on by the Nvidia scandal give some respondents concern that the Fed should not be hiking at all.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "id": "1937e55c9326c1c7d20b072a7a62cce88c21e852d5148d476cc445081b4c242a",
+      "source": "CNBC",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "publishedAtSgt": "2026-12-08T19:59:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Some sellers of Nvidia's artificial intelligence chips are prioritizing orders for U.S. That compliance burden is also being passed on to chip resellers and neoclouds who then lease access to Nvidia compute. New rules could also benefit U.S.-headquartered chip buyers wherever they operate, Nick Patience, AI lead at The Futurum Group, told CNBC.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:17+08:00"
+    },
+    {
+      "id": "48f443238ef90a73ab00a00195cd9973f315b1b5f0b5e0b357fb90e1c0b918c7",
+      "source": "CNBC",
+      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+      "publishedAtSgt": "2026-12-08T19:52:24+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The \"tech and the rest\" trade is keeping investors on their toes, with a rebound today lifting the broader stock market. Stock futures are in the green, with a bounceback for some of the most beaten-up tech stocks set to lift the Nasdaq. - Bucking the trend: Shares in IBM rallied Monday despite the wider pressure on the tech sector after Bank of America gave the stock a higher valuation on the view it can capitalize on cybersecurity risks.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:17+08:00"
+    },
     {
       "id": "6d52b56640cfd8f9a534c6e1deffcae8e5992e7cf9cd5ce36ba8ee57a556bd0c",
       "source": "CNBC",
@@ -1458,149 +1601,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "id": "a8093fa7100044c53960f72d60384a2d0fc061dc42e3b6e49255b324ce1df5bf",
-      "source": "CNBC",
-      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-      "publishedAtSgt": "2026-12-01T01:37:30+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Rather than committing nearly $110,000 to buy 100 shares ahead of a binary earnings event, bullish traders can use a simple, risk-defined stock replacement strategy: buying the January $1,100 call for $40.35 ($4,035 per contract). Paying $40.35 risks less than 3.7% of the current stock price, tying up a fraction of the capital required to own a \"round lot\" (100 shares, which each options contract represents).",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
-    },
-    {
-      "id": "b60ea5a29183c157ece3dbd5b58bed4b64e5c2b89163a121ac4c1f3e359ca9a3",
-      "source": "CNBC",
-      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-      "publishedAtSgt": "2026-12-01T00:01:13+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 82,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
-    },
-    {
-      "id": "a4af091e3b8e2d675de1bf64c8fbd690b0a1bc3ec6d298933ff78250524269be",
-      "source": "CNBC",
-      "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-      "publishedAtSgt": "2026-11-30T23:32:44+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Anthropic CEO Dario Amodei published an essay on Monday outlining five principles that could serve as a basis for potential artificial intelligence legislation, as the company prepares for Democrats to take control of Congress in January. Amodei said leading AI companies should be required to implement risk assessment standards, have rigorous testing and auditing, embed independent evaluators within their organizations, and take steps to pace advanced model capabilities and prevent full...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
-    },
-    {
-      "id": "53df87a44b46bff26fc6e772ff0b37906fcdf1f4e8ce5ee3fb5c3d23a95f3c89",
-      "source": "CNBC",
-      "title": "Treasury yields rise on final November trading day as markets await jobs data",
-      "publishedAtSgt": "2026-11-30T23:07:49+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Treasury yields were higher on the final trading day of November as investors returned from Friday's holiday-shortened session, with a busy week of economic data up ahead. Investors are gearing up for a flurry of domestic economic data releases this week, including November's nonfarm payrolls data and unemployment rate, both due Friday. Tuesday will also see the latest monthly ISM Manufacturing PMI print, which tracks the economic activity in the U.S.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-30T23:46:00+08:00"
-    },
-    {
-      "id": "9d5a177f8a9f4405cba291aaf9246b57eb6e41b62cc6a301992cb62904cc8662",
-      "source": "CNBC",
-      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-      "publishedAtSgt": "2026-11-30T22:40:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Oil prices traded higher on Monday but remained firmly on track for their first monthly decline since June, after OPEC and non-OPEC allies failed to agree on key issues over the weekend. Oil prices have fallen sharply this month amid a recovery in Middle East exports, although attacks on tankers in the strategically vital Strait of Hormuz and hits on Saudi Arabia's energy facilities and ports have capped losses.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
-    },
-    {
-      "id": "846e4642a5bfa881e102133c9fba307c6dfcc674bd3c7d3fb667edc3566c23f2",
-      "source": "CNBC",
-      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-      "publishedAtSgt": "2026-11-30T19:54:51+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The AI trade could be shaped, once again, by one man this week, as Nvidia's CEO Jensen Huang prepares to face multiple congressional hearings. Technology stocks are driving gains across global equity markets on Monday, with Nasdaq futures building momentum through early trading.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-30T23:46:00+08:00"
-    },
-    {
-      "id": "caa21330134c20c15a085ce48b6fb38811b915ceed3f51041d79548eadedd473",
-      "source": "CNBC",
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "publishedAtSgt": "2026-11-30T19:06:32+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months. Exports reported \"higher growth\" in the July-September quarter, while government final consumption expenditure was \"subdued.\" The high growth print gives the RBI the \"comfort\" to deal with inflationary pressures, Gaura Sengupta, chief economist at India's IDFC First Bank, told CNBC.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
-    },
-    {
-      "id": "87c786216f91f215836ea80ae2f07c3a2db644d176cf30c400e2d8d3fad275cd",
-      "source": "CNBC",
-      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-      "publishedAtSgt": "2026-11-30T18:58:32+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "A third tanker has exploded after striking a naval mine in the Strait of Hormuz, Iran's Revolutionary Guard Corps said early Monday. The incident happened off the coast of Ghanam Island and came after the IRGC said last week that two \"violating supertankers\" had hit mines in the Strait. The attacks came after Houthi strikes last week injured 11 people and damaged the headquarters of the Public Investment Fund, Saudi Arabia's sovereign wealth fund.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
-    },
-    {
-      "id": "1c200dc5cdc2785529d655e1035e411512b27e3d104807cf82f9c783ba5441d5",
-      "source": "CNBC",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "publishedAtSgt": "2026-11-30T14:43:14+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Monthly core inflation in Japan could exceed 3% toward the end of the financial year ending March 2027, according to Bank of Japan governor Kazuo Ueda. Speaking in Nagoya, Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation. The central bank in October declared its 2% underlying inflation target had been met for the first time in 13 years since it set that goal.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
     }
   ]
 }

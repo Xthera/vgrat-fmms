@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
+      "source": "CNBC",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "publishedAtSgt": "2026-12-09T08:10:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "cooling systems maker Modexus Solutions for around $14.5 billion, as the South Korean tech giant seeks to expand its presence in the fast-growing AI data center cooling market. \"The AI infrastructure segment is poised for sustained expansion, and strengthening our presence in AI data center cooling is essential for driving Samsung's future growth,\" Samsung Electronics President and CEO TM Roh said in a statement.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "id": "b76c2c4b57816f55e1933172ca4055ff0551d1754d6c992c40eed294d9cf1283",
+      "source": "CNBC",
+      "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+      "publishedAtSgt": "2026-12-09T07:51:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "CNBC's Jim Cramer warned Tuesday that the Federal Reserve's expected interest rate hike will do little to tame inflation, arguing that two of its biggest drivers — tariffs and elevated oil prices — are largely beyond the central bank's control. Higher interest rates are designed to curb inflation by making borrowing more expensive and cooling consumer and business spending.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:12+08:00"
+    },
+    {
+      "id": "c5833178deea6f3f184147d06ac5f5e730a209014e8ee0a317bb1282e151f70f",
+      "source": "CNBC",
+      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "publishedAtSgt": "2026-12-09T05:49:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The broad market stock average is down more than 5% in the fourth quarter, hobbled by losses tied to the artificial intelligence trade. \"Historically, starting yields offer a good indication of subsequent total returns, and we think current yields can more than compensate for the risks of further yield volatility,\" wrote Ulrike Hoffmann-Burchardi, chief investment officer Americas and global head of equities at UBS Financial Services, in a Nov.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:10+08:00"
+    },
+    {
+      "id": "f874d4df54a2bf56b41c08b1fc796d3cea17d8e09eed005fcb73e0894e985e8e",
+      "source": "CNBC",
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "publishedAtSgt": "2026-12-09T01:13:26+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Microsoft's president is calling on Congress to pass artificial intelligence safety regulation in the first half of 2027, as cyberattacks surge in volume and intensity, overwhelming companies' ability to protect against them. In a blog post Tuesday, Microsoft's Brad Smith, who's also the company's vice chair, wrote that the software maker is recommending limits on the development and use of advanced AI, giving the federal government the power to block releases.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
+    },
+    {
+      "id": "f4dff1b9e3da69bf9cd22ee99bc868a2cf9fc35510542e9f58e9da41b9bc2685",
+      "source": "CNBC",
+      "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "publishedAtSgt": "2026-12-09T00:27:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "With the 10-year treasury hovering around a 5% yield, and moving in a range of 10 basis points to 20 basis points, Schneider said the \"real yields,\" the yields after inflation, represent a good starting point for investors in fixed income between five and 10 year maturities. That avoids volatility at the front-end of the yield curve, he said, but his view goes beyond treasuries, with the Pimco investor saying credit cards, auto loans, mortgage-backed and higher quality corporate bond markets...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
+    }
+  ],
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-09T08:11:16+08:00"
+}
