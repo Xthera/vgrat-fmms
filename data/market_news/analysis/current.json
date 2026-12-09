@@ -1,10 +1,286 @@
 {
-  "generatedAtSgt": "2026-12-09T08:27:21.732294+08:00",
+  "generatedAtSgt": "2026-12-09T21:13:11.985147+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 153,
+  "articleCount": 162,
   "analyses": [
+    {
+      "articleId": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Stellantis shares dropped to their lowest level since the company's 2021 merger as investors and analysts question the credibility and effectiveness of its 60-billion-euro turnaround plan to restore profitability.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Europe",
+        "Global"
+      ],
+      "sectors": [
+        "Automotive"
+      ],
+      "investorImpact": "Investors holding Stellantis stock face ongoing downside risk and uncertainty regarding management's ability to successfully execute its profitability turnaround plan.",
+      "reasoning": "The article details significant negative market movement and loss of investor confidence in a major global automotive company, impacting sectoral equity performance and classification under MARKET category.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "publishedAtSgt": "2026-12-09T20:52:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "articleId": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Trump aide Natalie Harp sent a direct email to members of the Federal Reserve's board of governors demanding interest rate cuts ahead of a policy meeting, escalating political pressure on the independent central bank.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Political pressure on the Federal Reserve threatens its perceived independence, potentially causing heightened volatility in currency, fixed income, and equity markets as investors weigh monetary policy credibility.",
+      "reasoning": "Classified as GEOPOLITICAL due to executive branch pressure on independent monetary institutions, which is a significant factor for market stability and interest rate outlooks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "publishedAtSgt": "2026-12-09T20:52:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "articleId": "3feef17079283cff75c5af3c6412322a590a44d5fe6023cd0706d664469428df",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Options traders are anticipating a historic earnings move for Oracle, an Nvidia-linked hyperscaler. Meanwhile, Oracle's credit spreads have widened significantly by over 200 basis points since its last earnings report, shifting its status from investment grade to high yield.",
+      "assetClasses": [
+        "Equities",
+        "Options",
+        "Credit"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The widening of credit spreads into high-yield territory and expectations of historic volatility in options markets signal severe risk for investors holding Oracle's debt and equity.",
+      "reasoning": "The article details significant market stress for a major technology and AI-linked company, highlighted by credit rating deterioration and high options volatility, making it vital for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+      "publishedAtSgt": "2026-12-09T20:21:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "articleId": "b875b2ee9fc155ea09e7ee32b8789ddbb6b38612bd388e09ddcfafa91d3112da",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Stock futures are slipping as investors await the Fed's decision, with markets pricing in a near-certain 25-basis-point hike to a benchmark range of 4% to 4.25%, amidst friction between Fed Chairman Kevin Warsh and President Donald Trump regarding rate cuts.",
+      "assetClasses": [
+        "Equities",
+        "Rates"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors face increased uncertainty and slipping stock futures as the market prices in a 25-basis-point interest rate hike while navigating political friction between the Federal Reserve and the White House.",
+      "reasoning": "The article is highly relevant to market conditions and monetary policy, directly impacting equities and rate expectations, making it critical for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+      "publishedAtSgt": "2026-12-09T20:11:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "articleId": "b7f14657ba6db6576bd08752c89031c4d80c6f9a59af6b48747131b7b286bd09",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Weekly mortgage demand stalled as 30-year fixed mortgage rates increased to 7.35% from 7.28% ahead of the Federal Reserve's interest rate decision, with luxury homebuilder Toll Brothers highlighting headwinds from rising rates, falling stock markets, and low consumer confidence.",
+      "assetClasses": [
+        "Real Estate",
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Housing",
+        "Banking"
+      ],
+      "investorImpact": "Higher mortgage rates and stalling demand negatively impact housing market activity, homebuilders, and mortgage lenders, while signaling broader consumer headwinds ahead of the Fed's decision.",
+      "reasoning": "Classified as MARKET because it details mortgage demand trends and interest rate impacts on the housing sector. Important for monitoring real estate and broader interest rate sensitivity.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "publishedAtSgt": "2026-12-09T20:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "articleId": "4953b54bb1711b41d544bf2d31ff8e888a3a3ed4ab7cccbe818013c083e2ca13",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "France's 10-year government bond yield has fluctuated amid political uncertainty and budget debates, falling below 4.5% before trading around 4.4679%. Additional investor unease has been driven by proposals regarding France's debt held by the ECB.",
+      "assetClasses": [
+        "Fixed Income",
+        "Government Bonds"
+      ],
+      "geographies": [
+        "France",
+        "Europe"
+      ],
+      "sectors": [
+        "Government",
+        "Financials"
+      ],
+      "investorImpact": "Investors with exposure to French sovereign debt and European fixed income should monitor escalating political and fiscal risks, which are increasing borrowing costs and market volatility.",
+      "reasoning": "The article discusses significant movements and political risks impacting French bond markets, making it highly relevant for fixed income and European macro monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "publishedAtSgt": "2026-12-09T19:39:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "articleId": "d755f687df1afbb794caa629ed2395d8bd9fb6329b78d5be3a4903e3bdfcfa32",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "A Houthi strike on Riyadh's Kingdom Centre tower has injured 13 people amid rising tensions, while the U.S. intensifies economic sanctions on Iranian oil and intercepts drones over the Strait of Hormuz, threatening Persian Gulf energy export routes.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Saudi Arabia",
+        "Iran",
+        "United States",
+        "Middle East"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil & Gas",
+        "Defense"
+      ],
+      "investorImpact": "Heightened geopolitical tensions and attacks on energy infrastructure threaten global oil supply chains, potentially causing upward volatility in crude oil prices and increased risk aversion in broader equity markets.",
+      "reasoning": "The article details a significant escalation in Middle Eastern geopolitical conflict directly impacting key regional infrastructure and energy supply routes, alongside major U.S. sanctions on oil, making it highly critical for monitoring commodity and macroeconomic risks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "publishedAtSgt": "2026-12-09T14:24:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "articleId": "589e5646cc555c4fae2642e3d359e37b0ed68b3f62a80897168d1d619b35079c",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "China's consumer and producer inflation cooled in November as economists warn of a potential return to producer deflation next year, indicating that the energy-driven inflation boost is losing steam.",
+      "assetClasses": [
+        "Equities",
+        "Commodities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Energy",
+        "Manufacturing",
+        "Consumer Goods"
+      ],
+      "investorImpact": "The cooling inflation and risk of renewed producer deflation in China suggest weak domestic demand, which could weigh on Chinese equities, commodity demand, and corporate profit margins, while potentially prompting further monetary easing.",
+      "reasoning": "The article discusses macroeconomic indicators in China (consumer and producer inflation cooling) that impact broader economic growth and corporate earnings, making it important for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "publishedAtSgt": "2026-12-09T12:59:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 102,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "articleId": "f14962e6b70ee274833f18451d18d48cdcb5a7f518ae423c89f321190d46eea1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Marvell Technology CEO Matt Murphy defended the planned acquisition of Lumentum following a steep stock sell-off, emphasizing long-term earnings potential despite strong performance in the standalone business.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors face a tension between Marvell's strong standalone business performance and market skepticism over the Lumentum acquisition, leading to a stock sell-off and mixed sentiment.",
+      "reasoning": "The article is classified as MARKET because it discusses a major corporate M&A transaction, CEO commentary, and resulting stock price volatility. It is relevant for monitoring tech sector equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "publishedAtSgt": "2026-12-09T08:24:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
     {
       "articleId": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
       "relevant": true,
