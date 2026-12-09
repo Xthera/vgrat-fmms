@@ -5,6 +5,147 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
+      "source": "CNBC",
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "publishedAtSgt": "2026-12-09T20:52:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "Shares of auto giant Stellantis have fallen to their lowest level since the formation of the group in early 2021, as analysts cast serious doubt over its 60-billion-euro ($65 billion) turnaround plan to restore profitability. Milan-listed shares of Stellantis fell 1% on Wednesday morning, reversing earlier gains and notching fresh record lows.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
+      "source": "CNBC",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "publishedAtSgt": "2026-12-09T20:52:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The unusual direct email to members of the Fed's top governing body — sent days before a Fed meeting — is an escalation of Trump's efforts to push the central bank to cut interest rates, even as inflation remains well above the Fed's 2% target. The Fed's independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "3feef17079283cff75c5af3c6412322a590a44d5fe6023cd0706d664469428df",
+      "source": "CNBC",
+      "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+      "publishedAtSgt": "2026-12-09T20:21:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With Nvidia shares having nearly given back most of their gains since CEO Jensen Huang returned to the company, and with Mr. The $300 billion market-cap hyperscaler is one of the most central players in Nvidia's sprawling web of AI connectedness. \"Oracle credit spreads have widened over 200 basis points since Oracle's last earnings, taking it from investment grade to high yield,\" said Zed Francis, CIO and Co-Founder of Convexitas.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "b875b2ee9fc155ea09e7ee32b8789ddbb6b38612bd388e09ddcfafa91d3112da",
+      "source": "CNBC",
+      "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+      "publishedAtSgt": "2026-12-09T20:11:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Last week, Fed Chairman Kevin Warsh had called President Donald Trump to laud the strength of the American economy, saying he'd \"never seen an economy like this ever before.\" But the praise has not been enough to change the president's mind about the role of rate cuts in supporting U.S. Stock futures are slipping as investors await the Fed's decision, with markets pricing in a near-certain 25-basis-point hike to a benchmark range of 4% to 4.25%.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "id": "b7f14657ba6db6576bd08752c89031c4d80c6f9a59af6b48747131b7b286bd09",
+      "source": "CNBC",
+      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "publishedAtSgt": "2026-12-09T20:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The average contract interest rate for 30-year fixed-rate mortgages with conforming loan balances, $832,750 or less, increased to 7.35% from 7.28%, with points increasing to 0.82 from 0.78, including the origination fee, for loans with a 20% down payment. On luxury homebuilder Toll Brothers' quarterly earnings call with analysts Tuesday, Executive Chairman Doug Yearley said, \"A rapid rise in rates, a steep decline in the stock market, consumer confidence at all time lows, the geopolitical...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "4953b54bb1711b41d544bf2d31ff8e888a3a3ed4ab7cccbe818013c083e2ca13",
+      "source": "CNBC",
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "publishedAtSgt": "2026-12-09T19:39:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The yield on France's 10-year government bond has eased by around 7 basis points over the course of this week, with the key borrowing cost falling below 4.5% for the first time since September. On Wednesday morning, the 10-year bond yield traded 1 basis point higher at 4.4679%. Mélenchon's proposal of cancelling part of France's debt held by the European Central Bank has further increased investor unease, analysts at Deutsche Bank said Tuesday.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "id": "d755f687df1afbb794caa629ed2395d8bd9fb6329b78d5be3a4903e3bdfcfa32",
+      "source": "CNBC",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "publishedAtSgt": "2026-12-09T14:24:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "A projectile fired by Iran-backed Houthis hit Riyadh's landmark Kingdom Centre tower early Wednesday, the latest escalation in their fight with Saudi Arabia as Washington tightened its economic squeeze on Iran. military bases and energy infrastructure in the Persian Gulf, putting the region's energy export recovery at risk. forces continued intercepting Iranian drones over the Strait of Hormuz and Washington imposed fresh sanctions targeting Iran's oil revenues.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "589e5646cc555c4fae2642e3d359e37b0ed68b3f62a80897168d1d619b35079c",
+      "source": "CNBC",
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "publishedAtSgt": "2026-12-09T12:59:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 102,
+      "relevanceReason": "strong_economic_title",
+      "summary": "China's consumer and producer inflation both cooled in November, a sign that the energy-driven burst of inflation that lifted factory-gate prices out of a record deflationary stretch may be starting to fade. Core inflation, which strips out volatile food and energy prices, came in at 0.8% last month, unchanged from the prior month.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "id": "f14962e6b70ee274833f18451d18d48cdcb5a7f518ae423c89f321190d46eea1",
+      "source": "CNBC",
+      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "publishedAtSgt": "2026-12-09T08:24:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Marvell Technology CEO Matt Murphy on Tuesday defended the chipmaker's planned acquisition of Lumentum, telling CNBC's Jim Cramer that the controversial deal will significantly boost its long-term earnings potential even as its standalone business continues to exceed expectations.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
       "id": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
       "source": "CNBC",
       "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
@@ -85,6 +226,6 @@
       "collectedAtSgt": "2026-12-09T08:11:11+08:00"
     }
   ],
-  "articleCount": 5,
-  "updatedAtSgt": "2026-12-09T08:11:16+08:00"
+  "articleCount": 14,
+  "updatedAtSgt": "2026-12-09T20:56:45+08:00"
 }

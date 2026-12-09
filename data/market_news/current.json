@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-09T08:11:17+08:00",
+  "generatedAtSgt": "2026-12-09T20:56:45+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,147 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
+      "source": "CNBC",
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "publishedAtSgt": "2026-12-09T20:52:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "Shares of auto giant Stellantis have fallen to their lowest level since the formation of the group in early 2021, as analysts cast serious doubt over its 60-billion-euro ($65 billion) turnaround plan to restore profitability. Milan-listed shares of Stellantis fell 1% on Wednesday morning, reversing earlier gains and notching fresh record lows.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
+      "source": "CNBC",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "publishedAtSgt": "2026-12-09T20:52:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The unusual direct email to members of the Fed's top governing body — sent days before a Fed meeting — is an escalation of Trump's efforts to push the central bank to cut interest rates, even as inflation remains well above the Fed's 2% target. The Fed's independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "3feef17079283cff75c5af3c6412322a590a44d5fe6023cd0706d664469428df",
+      "source": "CNBC",
+      "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+      "publishedAtSgt": "2026-12-09T20:21:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "With Nvidia shares having nearly given back most of their gains since CEO Jensen Huang returned to the company, and with Mr. The $300 billion market-cap hyperscaler is one of the most central players in Nvidia's sprawling web of AI connectedness. \"Oracle credit spreads have widened over 200 basis points since Oracle's last earnings, taking it from investment grade to high yield,\" said Zed Francis, CIO and Co-Founder of Convexitas.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "b875b2ee9fc155ea09e7ee32b8789ddbb6b38612bd388e09ddcfafa91d3112da",
+      "source": "CNBC",
+      "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+      "publishedAtSgt": "2026-12-09T20:11:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Last week, Fed Chairman Kevin Warsh had called President Donald Trump to laud the strength of the American economy, saying he'd \"never seen an economy like this ever before.\" But the praise has not been enough to change the president's mind about the role of rate cuts in supporting U.S. Stock futures are slipping as investors await the Fed's decision, with markets pricing in a near-certain 25-basis-point hike to a benchmark range of 4% to 4.25%.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "id": "b7f14657ba6db6576bd08752c89031c4d80c6f9a59af6b48747131b7b286bd09",
+      "source": "CNBC",
+      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "publishedAtSgt": "2026-12-09T20:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The average contract interest rate for 30-year fixed-rate mortgages with conforming loan balances, $832,750 or less, increased to 7.35% from 7.28%, with points increasing to 0.82 from 0.78, including the origination fee, for loans with a 20% down payment. On luxury homebuilder Toll Brothers' quarterly earnings call with analysts Tuesday, Executive Chairman Doug Yearley said, \"A rapid rise in rates, a steep decline in the stock market, consumer confidence at all time lows, the geopolitical...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "4953b54bb1711b41d544bf2d31ff8e888a3a3ed4ab7cccbe818013c083e2ca13",
+      "source": "CNBC",
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "publishedAtSgt": "2026-12-09T19:39:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The yield on France's 10-year government bond has eased by around 7 basis points over the course of this week, with the key borrowing cost falling below 4.5% for the first time since September. On Wednesday morning, the 10-year bond yield traded 1 basis point higher at 4.4679%. Mélenchon's proposal of cancelling part of France's debt held by the European Central Bank has further increased investor unease, analysts at Deutsche Bank said Tuesday.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "id": "d755f687df1afbb794caa629ed2395d8bd9fb6329b78d5be3a4903e3bdfcfa32",
+      "source": "CNBC",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "publishedAtSgt": "2026-12-09T14:24:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "A projectile fired by Iran-backed Houthis hit Riyadh's landmark Kingdom Centre tower early Wednesday, the latest escalation in their fight with Saudi Arabia as Washington tightened its economic squeeze on Iran. military bases and energy infrastructure in the Persian Gulf, putting the region's energy export recovery at risk. forces continued intercepting Iranian drones over the Strait of Hormuz and Washington imposed fresh sanctions targeting Iran's oil revenues.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
+    },
+    {
+      "id": "589e5646cc555c4fae2642e3d359e37b0ed68b3f62a80897168d1d619b35079c",
+      "source": "CNBC",
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "publishedAtSgt": "2026-12-09T12:59:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 102,
+      "relevanceReason": "strong_economic_title",
+      "summary": "China's consumer and producer inflation both cooled in November, a sign that the energy-driven burst of inflation that lifted factory-gate prices out of a record deflationary stretch may be starting to fade. Core inflation, which strips out volatile food and energy prices, came in at 0.8% last month, unchanged from the prior month.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
+    {
+      "id": "f14962e6b70ee274833f18451d18d48cdcb5a7f518ae423c89f321190d46eea1",
+      "source": "CNBC",
+      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "publishedAtSgt": "2026-12-09T08:24:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Marvell Technology CEO Matt Murphy on Tuesday defended the chipmaker's planned acquisition of Lumentum, telling CNBC's Jim Cramer that the controversial deal will significantly boost its long-term earnings potential even as its standalone business continues to exceed expectations.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
+    },
     {
       "id": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
       "source": "CNBC",
@@ -1455,152 +1596,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "id": "58b1dcc6d9c0a21f033121f5011e9b6ca5cc24d360bca6333c9b725cc0e67c76",
-      "source": "CNBC",
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "publishedAtSgt": "2026-12-01T19:23:18+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Soaring energy costs have led the European Central Bank to raise interest rates twice so far this year, in June and September, taking its key rate from 2% to 2.5%. The ECB said at its October meeting that it did not currently see price pressures translating into underlying inflation in areas such as wages, though it flagged a higher risk of stronger inflation and lower economic growth.",
-      "feeds": [
-        "economy"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "id": "4e48179bffb40af630569425b869eed8d590dffc1346dc3d6587a1d9b25d6684",
-      "source": "CNBC",
-      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-      "publishedAtSgt": "2026-12-01T16:33:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-      "category": "MARKET",
-      "relevanceScore": 100,
-      "relevanceReason": "financial_market_legal_story",
-      "summary": "The Tata Sons' board has approved \"submission of the listing implementation plan\" to the Reserve Bank of India, and the listing process is \"all set to commence,\" a person aware of the proceedings told CNBC. Chandrasekaran, executive chairman of Tata Sons, cast the decisive vote in the board meeting, paving the way for the IPO, the person added.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
-    },
-    {
-      "id": "4832c6d5c3348ca01cf113a558404f4c2b53baa5152fbb1b9e2aba1467307a02",
-      "source": "CNBC",
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "publishedAtSgt": "2026-12-01T16:27:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "South Korea's exports more than doubled in November from a year earlier, hitting a monthly record as semiconductor shipments surged. The country also became the fourth in the world to surpass $1 trillion in annual exports, with cumulative shipments reaching $1.05 trillion in the first 11 months of the year, according to data released Tuesday by the Ministry of Trade, Industry and Resource.",
-      "feeds": [
-        "economy"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "id": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
-      "source": "CNBC",
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "publishedAtSgt": "2026-12-01T13:07:54+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "China began enforcing tougher rules on outbound investment on Tuesday, giving Beijing broader oversight of the capital, technology and talent leaving the country as geopolitical tensions have already made Chinese entrepreneurs more cautious about expanding abroad. Those include artificial intelligence and semiconductors, electric vehicles and solar manufacturing. tariff policy and growing concerns over China's excess capacity — has already slowed investment flows by Chinese companies.",
-      "feeds": [
-        "latest",
-        "economy",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
-    },
-    {
-      "id": "1a79465540d9d57db8330b9346b5b9fc98ae72bb914497985b97bb58941ad9f0",
-      "source": "CNBC",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "publishedAtSgt": "2026-12-01T10:56:04+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday. Its stock fell more than 8% in early Tuesday morning trading, amid broad China market declines. UBTech Robotics shares also fell by more than 3%.",
-      "feeds": [
-        "latest",
-        "finance",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
-    },
-    {
-      "id": "f3db98edb757f03e13ea51753cd618f87297312f63866e78e47bbcd724ecc293",
-      "source": "CNBC",
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "publishedAtSgt": "2026-12-01T06:02:52+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 52,
-      "relevanceReason": "supporting_technology_description",
-      "summary": "Trade Representative, came as President Donald Trump has touted his strong ties with Chinese President Xi Jinping. artificial intelligence chips being diverted to China. law, interfere with efforts to diversify supply chains, and restrict transfers of technology and capital.\" \"These measures make China a riskier place to do business and expose American companies and their employees to serious legal and financial consequences,\" the departments warned.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "id": "4f7b3943a73f903ca7112b229aea1c0e5ede8d3cb9cde1b432bba5917fa64676",
-      "source": "CNBC",
-      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "publishedAtSgt": "2026-12-01T06:00:35+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "\"We're looking seriously at a challenge\" of the new tariff plans, Sara Albrecht, chairman and CEO of the Liberty Justice Center, told CNBC by email. Those new duties would be imposed using Section 301 of the Trade Act of 1974, which lets the U.S. That ruling prompted Trump to enact a global 10% tariff using Section 122 of the Trade Act of 1974, and his administration launched multiple Section 301 investigations weeks later.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "id": "54b3b8e022137d2fc8d118f0b24d01a3ad3f6d4cef176fab2fde9834ab01dbf1",
-      "source": "CNBC",
-      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-      "publishedAtSgt": "2026-12-01T04:53:28+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "They could also continue to benefit from the market's rotation away from the AI trade toward more defensive sectors, though that rotation has been on pause the past two sessions. (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "id": "3520c6e5589442df32bf7e43671ee6e76bbd28a8d1d8dd1adeca7f520fcccbc4",
-      "source": "CNBC",
-      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-      "publishedAtSgt": "2026-12-01T03:55:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Saudi Arabia's Energy minister pushed back Monday on speculation that OPEC is on the verge of breaking up after a report that Iraq is considering suspending its membership or outright leaving the group. The Saudi Energy minister said he has not been told that Iraq is considering leaving. Baghdad asked for an extension to review capacity levels with independent consultants, the Saudi energy minister said.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
     }
   ]
 }
