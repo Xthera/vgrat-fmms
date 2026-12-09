@@ -1,10 +1,281 @@
 {
-  "generatedAtSgt": "2026-12-08T20:15:48.274622+08:00",
+  "generatedAtSgt": "2026-12-09T08:27:21.732294+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 160,
+  "articleCount": 153,
   "analyses": [
+    {
+      "articleId": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Samsung shares fell following its announcement of a $14.5 billion buyout of cooling systems maker Modexus Solutions to expand its presence in the AI data center cooling market.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "South Korea"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The decline in Samsung shares suggests market skepticism regarding the high cost of the $14.5 billion acquisition, despite its strategic alignment with AI infrastructure growth.",
+      "reasoning": "The article details a major multi-billion dollar M&A transaction by a leading technology company entering the AI data center infrastructure space, directly impacting equity markets and sector valuations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "publishedAtSgt": "2026-12-09T08:10:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "articleId": "b76c2c4b57816f55e1933172ca4055ff0551d1754d6c992c40eed294d9cf1283",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Jim Cramer argues that the Federal Reserve's expected interest rate hikes will fail to resolve America's inflation problem, as the primary inflation drivers of tariffs and elevated oil prices are outside the central bank's control.",
+      "assetClasses": [
+        "Equities",
+        "Commodities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Macroeconomics"
+      ],
+      "investorImpact": "Investors should note that traditional monetary policy tools like interest rate hikes may prove ineffective against supply-driven inflation factors such as tariffs and oil prices, raising risks of persistent inflation and prolonged higher borrowing costs.",
+      "reasoning": "Classified as ECONOMIC because it discusses inflation and monetary policy effectiveness. Sentiment is NEGATIVE due to warnings about ineffective interest rate controls against persistent supply-side inflation drivers. Fund monitoring relevant as it impacts macroeconomic outlook and asset pricing.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+      "publishedAtSgt": "2026-12-09T07:51:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-09T08:11:12+08:00"
+    },
+    {
+      "articleId": "c5833178deea6f3f184147d06ac5f5e730a209014e8ee0a317bb1282e151f70f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The broad market stock average has declined over 5% in the fourth quarter due to losses in the artificial intelligence trade, prompting recommendations to revamp bond holdings to boost returns amid attractive starting yields.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "Americas",
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors facing equity drawdowns from the AI trade correction should consider reallocating or revamping bond holdings to capture current yields that offer compensation against yield volatility.",
+      "reasoning": "The article discusses recent market volatility affecting equities and provides strategic asset allocation insights regarding fixed income, making it relevant for market and portfolio monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "publishedAtSgt": "2026-12-09T05:49:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T08:11:10+08:00"
+    },
+    {
+      "articleId": "f874d4df54a2bf56b41c08b1fc796d3cea17d8e09eed005fcb73e0894e985e8e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Microsoft's president is urging the U.S. Congress to pass artificial intelligence safety regulation in the first half of 2027 to address surging cyberattacks and recommend limits on advanced AI development, including granting the federal government power to block releases.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Potential new AI safety regulations could impact the development timelines, compliance costs, and deployment strategies of major technology companies, influencing long-term sector valuations and risk profiles.",
+      "reasoning": "The article is classified under TECHNOLOGY as it discusses AI governance and corporate policy calls for federal oversight. It is important for monitoring regulatory risks facing the tech sector and AI developers, and fundMonitoringRelevant is set to true due to potential macroeconomic regulatory headwinds.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "publishedAtSgt": "2026-12-09T01:13:26+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
+    },
+    {
+      "articleId": "f4dff1b9e3da69bf9cd22ee99bc868a2cf9fc35510542e9f58e9da41b9bc2685",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "With the 10-year Treasury yield hovering around 5%, investors are finding attractive real yields in fixed-income maturities between five and 10 years, moving into bonds across Treasuries, credit cards, auto loans, mortgage-backed securities, and high-quality corporate bonds to avoid front-end curve volatility.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds",
+        "Treasuries"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Real Estate"
+      ],
+      "investorImpact": "Investors can lock in attractive real yields in the 5% range across 5-to-10-year fixed income maturities, shifting capital from cash and front-end instruments into broader debt markets.",
+      "reasoning": "The article discusses fixed income market dynamics, yield curves, and investor behavior around Treasury yields and credit markets, making it relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "publishedAtSgt": "2026-12-09T00:27:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
+    },
+    {
+      "articleId": "df1823ce46775f842ad0bb205f033e2c034dcf63834cd82c44748c9e7c36169a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Swiss commodities trader Trafigura is distributing $8 billion to 1,400 of its traders and executives following record annual profits of $8.3 billion, driven by disruptions to global energy flows from the U.S.-Iran war.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Global",
+        "Switzerland",
+        "Iran",
+        "USA"
+      ],
+      "sectors": [
+        "Energy",
+        "Commodities Trading"
+      ],
+      "investorImpact": "Highlights the massive profit windfalls experienced by commodity trading houses during periods of geopolitical conflict and disrupted energy flows, signaling high volatility and lucrative opportunities within the energy trading sector.",
+      "reasoning": "Classified as MARKET due to corporate earnings and commodity trading windfalls directly tied to geopolitical events. It is relevant for fund monitoring as it illustrates the financial impact of energy disruptions on major private market participants.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "publishedAtSgt": "2026-12-08T23:27:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "articleId": "5c5e6e81a39db463d7193a63c1abd611de2988b9031e4f83204fa6bfa7473484",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "A Federal Reserve survey indicates that following a December rate hike, persistent inflation worries point toward another potential rate increase by spring. While some respondents suggest the economy needs slowing or no slowing at all, concerns over oil price declines, stock market volatility, and AI investment outlooks from an Nvidia scandal lead others to argue against further hikes.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors should monitor shifting expectations regarding Federal Reserve rate hikes and inflation, as differing views on economic growth, stock market valuations, and AI investment outlooks create uncertainty for equity and fixed-income portfolios.",
+      "reasoning": "The article is classified as ECONOMIC due to its focus on Federal Reserve policy surveys, inflation concerns, and GDP growth expectations. Sentiment is MIXED because views are split between the necessity of further rate hikes to combat inflation and concerns over slowing the economy amid market and sector pressures. It is important for monitoring monetary policy trajectories.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "publishedAtSgt": "2026-12-08T22:32:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
+    },
+    {
+      "articleId": "1937e55c9326c1c7d20b072a7a62cce88c21e852d5148d476cc445081b4c242a",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Sellers of Nvidia artificial intelligence chips are prioritizing U.S. data center deals and passing compliance burdens to resellers and neoclouds due to China curbs.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should note that regulatory curbs on China are shifting semiconductor supply priorities toward U.S. data centers, potentially altering revenue distribution for chip sellers, resellers, and cloud service providers.",
+      "reasoning": "The article is classified under TECHNOLOGY as it directly discusses Nvidia chip distribution patterns and compliance measures influenced by geopolitical restrictions affecting the semiconductor and cloud infrastructure sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "publishedAtSgt": "2026-12-08T19:59:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-09T08:11:17+08:00"
+    },
+    {
+      "articleId": "48f443238ef90a73ab00a00195cd9973f315b1b5f0b5e0b357fb90e1c0b918c7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stock futures rose as beaten-up tech stocks and the broader stock market rebounded, lifting the Nasdaq. Meanwhile, IBM shares rallied following a higher valuation from Bank of America driven by cybersecurity growth potential, despite wider sector pressures.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors should note ongoing volatility and sector rotation within technology, with specific names like Nvidia facing headwinds while others like IBM gain from favorable analyst updates.",
+      "reasoning": "The article discusses recent stock market movements, specifically the rebound in tech equities and individual company performance like Nvidia and IBM, warranting a MARKET category and MIXED sentiment due to recovery amid broader pressures.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+      "publishedAtSgt": "2026-12-08T19:52:24+08:00",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-09T08:11:17+08:00"
+    },
     {
       "articleId": "6d52b56640cfd8f9a534c6e1deffcae8e5992e7cf9cd5ce36ba8ee57a556bd0c",
       "relevant": true,
@@ -4352,490 +4623,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-11-26T08:31:52+08:00"
-    },
-    {
-      "articleId": "f3cf88bc012293e66d6936436e607f6e220ca5ece3dcd26335c8766cc2848bff",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Wealthy investors in top tax brackets are increasingly turning to municipal bonds to capitalize on elevated yields and seek tax savings, according to BlackRock's Ran Leshem. The higher yields approach long-run stock market returns and provide opportunities to offset portfolio gains.",
-      "assetClasses": [
-        "Fixed Income",
-        "Municipal Bonds"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "High-net-worth investors can leverage elevated municipal bond yields for tax-equivalent returns and loss-harvesting opportunities to offset other portfolio gains.",
-      "reasoning": "Classified as MARKET due to its focus on municipal bond yields and wealth management strategies. Sentiment is POSITIVE because elevated yields present attractive opportunities for investors. Importance is MEDIUM as it highlights a specific asset class trend relevant to high-net-worth portfolio allocation.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Wealthy investors seek tax savings from municipal bonds as yields remain elevated",
-      "publishedAtSgt": "2026-11-25T23:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/wealthy-investors-seek-tax-savings-from-municipal-bonds.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:57+08:00"
-    },
-    {
-      "articleId": "0b37e6c97179665cf79415ee05c8a7f4c9d57b13cdbfe7a3fa22f55682d1c51f",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The personal consumption expenditures price index, the Fed's preferred inflation gauge, accelerated to a 3.8% annual rate in October, moving further away from the Federal Reserve's target and raising expectations for upcoming interest rate hikes.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "The acceleration in inflation reinforces expectations for further interest rate hikes and questions the trajectory of monetary policy, which can negatively impact equity valuations and bond yields.",
-      "reasoning": "Classified as ECONOMIC because it reports on official US inflation data (PCE index). It is HIGH importance and fund monitoring relevant because it directly drives Federal Reserve monetary policy and impacts broader market asset classes.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-      "publishedAtSgt": "2026-11-25T22:18:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-25T22:38:13+08:00"
-    },
-    {
-      "articleId": "1eadd96128cdca84aca75c3edd7626a4fcfaf1f1896ea1d37510daa31f29e366",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Precious metals and bond yields are falling as investors brace for potential tariff hikes and year-end rate increases. The Federal Reserve's preferred inflation gauge came in hotter than expected, likely cementing another rate hike for December, while an anticipated AI IPO clearing event has failed to calm the broader AI trade.",
-      "assetClasses": [
-        "Equities",
-        "Bonds",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors should prepare for increased volatility, potential interest rate hikes, and shifting conditions across equity and bond markets due to persistent inflation and tariff concerns.",
-      "reasoning": "The article is classified as MARKET because it details top market-moving factors including inflation data, interest rate expectations, bond yield movements, and AI sector trends. It is important and relevant for fund monitoring as it impacts broad asset classes and monetary policy expectations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Our top 10 things to watch in the stock market Wednesday",
-      "publishedAtSgt": "2026-11-25T22:15:30+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/25/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T22:38:13+08:00"
-    },
-    {
-      "articleId": "883019dd449cc337290c9a1b947077a97a621a9c26d72130647ec35995ef0bff",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The U.S. has proposed new tariffs on 14 trading partners, including China and the EU. China faces a potential cumulative tariff rate of up to 40% depending on compliance with prior trade agreements.",
-      "assetClasses": [
-        "Equities",
-        "Forex",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States",
-        "China",
-        "European Union"
-      ],
-      "sectors": [
-        "International Trade",
-        "Manufacturing",
-        "Technology"
-      ],
-      "investorImpact": "Increased trade tensions and tariff proposals create market volatility, negatively impacting multinational corporations, supply chains, and equity valuations in exposed sectors and economies.",
-      "reasoning": "The article details major geopolitical trade policy shifts involving the U.S. and key global trading partners like China and the EU, directly impacting macroeconomic stability and international trade sectors.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
-      "publishedAtSgt": "2026-11-25T21:37:35+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-25T22:38:13+08:00"
-    },
-    {
-      "articleId": "62fb4ffd58e3b2313d228f3316219527362afa8227b3047f62da53784b2fba61",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Nvidia experienced a stock rebound driven by Jensen Huang's reinstatement as CEO, lifting the broader tech sector after a recent sell-off and Anthropic's lackluster IPO. However, investors are increasingly worried about AI-related debt and whether massive tech infrastructure spending is generating sufficient shareholder value.",
-      "assetClasses": [
-        "Equities",
-        "Debt"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors face conflicting signals as short-term relief from Nvidia's rebound contrasts with rising concerns over AI debt and capital expenditure sustainability, requiring closer scrutiny of tech sector valuations.",
-      "reasoning": "The article is classified under MARKET with MIXED sentiment because it covers both a positive technical rebound in tech stocks led by Nvidia and growing structural concerns over AI debt and spending, making it highly relevant for monitoring equity and technology sector risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "AI debt worries grow as Nvidia rebound masks Big Tech spending squeeze",
-      "publishedAtSgt": "2026-11-25T14:29:46+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/ai-debt-big-tech-spending-nvidia.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-11-25T22:38:14+08:00"
-    },
-    {
-      "articleId": "e74b898190e8e9773261802dd390f9db5f7a9d6c69a8122645f87c5a27f3151b",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Chinese technology giant Huawei was convicted in a New York federal court on multiple criminal charges including fraud, sanctions violations, and conspiracy to steal trade secrets.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Telecommunications"
-      ],
-      "investorImpact": "The conviction heightens U.S.-China technology tensions and poses regulatory and legal risks for multinational tech companies operating across both jurisdictions.",
-      "reasoning": "Classified as GEOPOLITICAL due to the high-profile legal ruling involving a major Chinese multinational and U.S. federal prosecutors, reinforcing ongoing tech decoupling and regulatory risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets",
-      "publishedAtSgt": "2026-11-25T10:43:33+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "articleId": "38910952eb3fe5319f0759cee947e95f7dcd0699a21c0a612876f07f0a842536",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Asian technology stocks tumbled following an overnight sell-off on Wall Street, with Japanese semiconductor and AI-related stocks experiencing sharp declines, including a 13.8% drop in SoftBank Group and a 10.15% loss in Lasertec.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Asia",
-        "Japan",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors with exposure to Asian technology equities and the global artificial intelligence supply chain face immediate downside risk and heightened volatility following spillover selling from Wall Street.",
-      "reasoning": "Classified as MARKET because it details a significant regional equities sell-off driven by Wall Street sentiment and AI trade concerns. It is highly important and fund-monitoring relevant due to the magnitude of the declines in major tech and semiconductor holdings.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "SoftBank drops 14% as Wall Street AI sell-off ripples across Asian tech names",
-      "publishedAtSgt": "2026-11-25T09:57:29+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "articleId": "48d08294c4ec8611b0cad9a6f47236c042dc00ae3e70dd747b3773263776b5ae",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Jensen Huang's return and recent comments highlight that the U.S.-China AI race extends beyond hardware chips to include a fierce competition for elite artificial intelligence talent.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "USA",
-        "China",
-        "Canada"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors should note that talent acquisition and retention are critical bottlenecks and cost centers in the global AI race, impacting companies beyond hardware manufacturers.",
-      "reasoning": "The article discusses the intersection of geopolitics, technology, and talent mobility in the AI industry, making it highly relevant for tech-focused portfolio monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "publishedAtSgt": "2026-11-25T09:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "articleId": "8e4fc310cef964a3199a2b3fc1e5ac3f8f24c6c550acba67d0486f158d1826f4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Dell reported third-quarter earnings that beat expectations, driven by strong demand for AI servers and infrastructure solutions, alongside a $25 billion share buyback authorization.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The strong earnings beat and significant buyback authorization highlight robust enterprise demand for AI infrastructure, signaling positive momentum for the technology sector and related hardware suppliers.",
-      "reasoning": "Classified as MARKET due to corporate earnings and shareholder return announcements. It is significant for investors tracking AI hardware demand and tech sector performance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
-      "publishedAtSgt": "2026-11-25T06:07:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "articleId": "7cb7987a013fb79f8811d1b1ca59646cd82322815e5847a5cc9fae732d63d11c",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "A San Francisco federal judge ruled that Abdulrahman Alfozan, a Saudi national accused of bugging an OpenAI executive conference room to steal trade secrets and potentially act as an unregistered foreign agent, will be released on a $1 million bond.",
-      "assetClasses": [
-        "Equity",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United States",
-        "Saudi Arabia"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The event highlights corporate espionage and security risks within major artificial intelligence companies like OpenAI, but has minimal direct financial or operational impact on public markets or fund portfolios.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on OpenAI security and trade secrets. It is categorized as low importance and low fund monitoring relevance because it is an isolated legal proceeding regarding corporate espionage rather than a systemic market or macroeconomic driver.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
-      "publishedAtSgt": "2026-11-25T06:03:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "articleId": "6fe426036e5dad6e41da7c07565b538e25aa76f014dd061977b6c6e32313de46",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Tech stocks and the broader AI trade face selling pressure, with Anthropic falling below its IPO price, while defensive sectors like healthcare and consumer staples outperform. Additionally, Costco outlines details for its dividend, and Meta pauses its share plan which was intended to fund AI infrastructure without diluting voting power.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Healthcare",
-        "Consumer Staples"
-      ],
-      "investorImpact": "Investors should note the rotation from tech and AI trades into defensive sectors like healthcare and staples, as well as corporate actions like Meta pausing share plans and Costco's dividend eligibility.",
-      "reasoning": "Classified as MARKET due to broader equity market movements, tech sector sell-offs, and corporate updates regarding dividends and share plans.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Who qualifies for Costco’s $30-per-share dividend — plus, Meta puts share plan on hold",
-      "publishedAtSgt": "2026-11-25T03:23:59+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/24/who-qualifies-for-costcos-dividend-plus-meta-pauses-share-plan.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T11:05:51+08:00"
-    },
-    {
-      "articleId": "b73de41486b9e9895d668982eeba6ba7982e2c816a9558721c74e17869e3837a",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Consumer confidence rose significantly in November following the midterm elections, driven by optimism regarding the labor market and expectations of cooling inflation, though persistent concerns about high prices remain.",
-      "assetClasses": [
-        "Equities",
-        "Consumer Discretionary"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Goods",
-        "Retail"
-      ],
-      "investorImpact": "Higher consumer confidence can support retail and consumer discretionary sectors, signaling potential resilience in consumer spending despite ongoing inflation worries.",
-      "reasoning": "Classified as ECONOMIC because it reports on consumer confidence metrics and economic outlooks following political events. Sentiment is MIXED as positive labor and inflation expectations are balanced against continued frustration over high prices.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-      "publishedAtSgt": "2026-11-25T02:34:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 102,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-25T02:58:09+08:00"
-    },
-    {
-      "articleId": "33b15103b5e2cc889bb0ec441ec470e777a07c705c49bedf658e466f2dadba7f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia shares dropped approximately 7% following a prior rally driven by the return of Jensen Huang as CEO, causing broader semiconductor stocks to pull back as well.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "High volatility in Nvidia and semiconductor stocks can significantly impact broader tech-heavy equity portfolios and AI-related investment strategies.",
-      "reasoning": "Classified as MARKET due to direct stock price movement and sector-wide trading trends for Nvidia and semiconductor equities, carrying HIGH importance given Nvidia's dominant market weighting and role in the AI trade.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia shares fall 7% as Huang comeback rally cools",
-      "publishedAtSgt": "2026-11-25T02:30:58+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:11+08:00"
-    },
-    {
-      "articleId": "c90267599d98b09c445a1bac902d4a36fd186bae11f77bc8f85341e91577b923",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Anthropic shares have fallen below their IPO price after experiencing a 13% sell-off and a subsequent 1.5% drop, diverging from the broader big-tech AI rally. The stock traded below $76, putting it 8.5% below its IPO level and 34% below its intraday high, while options volume surges and implied volatility climbs to 96.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors monitoring AI stocks should note the significant correction in Anthropic relative to broader sector peers, alongside elevated options volatility, which may signal shifting sentiment or risk re-pricing in high-growth AI equities.",
-      "reasoning": "The article details significant market movement, valuation correction, and derivatives activity for a prominent AI stock, making it highly relevant for market and investment monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "As Anthropic falls below its IPO price, here's how big-money traders are reacting",
-      "publishedAtSgt": "2026-11-25T02:17:12+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:09+08:00"
-    },
-    {
-      "articleId": "f3fd6079390c68fb2625f69c6b913339c09bb1831f76919e0a9e23c8a1737777",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Treasury yields held steady as investors digested an inflation warning from New York Fed President John Williams while awaiting an upcoming 5-year Treasury note auction.",
-      "assetClasses": [
-        "Fixed Income",
-        "Bonds"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Government"
-      ],
-      "investorImpact": "Investors monitoring fixed income and interest rate sensitivity should note the steady Treasury yields and upcoming 5-year auction, as comments from Fed officials continue to shape rate expectations.",
-      "reasoning": "The article discusses macroeconomic indicators, specifically Treasury yields and Federal Reserve commentary on inflation, which directly impacts fixed income markets and macroeconomic monitoring for funds.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Treasury yields are steady after inflation warning from New York Fed's Williams, investors await 5-year auction",
-      "publishedAtSgt": "2026-11-25T02:01:33+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-25T02:58:13+08:00"
-    },
-    {
-      "articleId": "30b3f5ec079bfb707e2c3ce734374b315248bb1e294a911cf81fc4d1ca5b499f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Shares of Anthropic dropped 8%, falling below its $83 IPO price, amidst broader volatility and infrastructure buildout concerns in the AI sector.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The decline below the IPO price signals ongoing volatility and investor caution regarding AI infrastructure valuations, potentially impacting sentiment across the broader technology sector.",
-      "reasoning": "The article is classified as MARKET due to the stock price movement and IPO performance, with NEGATIVE sentiment driven by the drop below the IPO price and HIGH importance given its role in reflecting broader AI sector health.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic sinks 8%, falling below $83 IPO price, but analysts are still largely positive",
-      "publishedAtSgt": "2026-11-25T01:30:26+08:00",
-      "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-25T02:58:09+08:00"
     }
   ]
 }
