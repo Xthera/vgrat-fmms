@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-09T20:56:45+08:00",
+  "generatedAtSgt": "2026-12-10T12:18:59+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,194 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
+      "source": "CNBC",
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "publishedAtSgt": "2026-12-10T08:25:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "President Donald Trump's transactional trade policies and tariffs have strained diplomatic ties with several longtime American allies, pushing them to rethink diplomatic and economic reliance on Washington. It added that India is \"the fastest-growing major economy in the world and an important partner in Canada's efforts to expand our trade and attract new investment.\" Modi and his Canadian counterpart Mark Carney have been working to reset ties between the two countries, which had been...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "7b48e82caa9ef1139843ab1fd87a989748df801b46061a16f88cfe34e2324062",
+      "source": "CNBC",
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "publishedAtSgt": "2026-12-10T08:08:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The Senate failed to clear a procedural hurdle on Wednesday to advance a bill to extend government funding as a government shutdown looms. The procedural stumble comes hours after the House passed its own, pared down funding patch on Wednesday. The House version, meanwhile, would largely extends funding at current levels.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "9dca778b03a8241f752a1b02ccf368f3b952cee7cd68fc008ba3107e4fe8c96c",
+      "source": "CNBC",
+      "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+      "publishedAtSgt": "2026-12-10T07:17:22+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "CNBC's Jim Cramer said Wednesday that the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control and preserving the purchasing power of Americans' wealth. \"But if you want those gains to be worth something in the future, because inflation has been brought under control, then you want Warsh to do exactly what he is doing.\" While elevated oil prices and tariffs have contributed significantly to persistent inflation, Cramer argued that robust...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "bf3de8478929edf92326f0e5e8da0c53ded34673ef839cd599e6e6ed292d9d9a",
+      "source": "CNBC",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "publishedAtSgt": "2026-12-10T07:12:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The chipmaker's earnings report lands as Wall Street is turning against the AI buildout trade ahead of the arrival of the new Democrat-controlled Congress in January. However, the concern is all about the future as Broadcom's current growth continues to accelerate, driven by booming demand for its artificial intelligence chips. \"The robust growth continues in Q1 2027,\" he said, adding that AI chip revenue will reach $26 billion in the period.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "50e4fb77c79406a00d4d7acfb8b94c5fe34b89d72caea538c6f5717b441e4f4b",
+      "source": "CNBC",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "publishedAtSgt": "2026-12-10T06:59:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Many investors have long believed in what they call a \"Fed put,\" or the idea that the Fed will step in if stocks fall enough. The president had his assistant, Natalie Harp, send an email to Fed governors complaining about the prospect of a rate increase ahead of the central bank's meeting, as CNBC was the first to report.",
+      "feeds": [
+        "latest",
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "950913e6ac7ae72ccb287d5d5e5ad773409f118eebed564d0ec7ec119254d127",
+      "source": "CNBC",
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "publishedAtSgt": "2026-12-10T06:31:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Gundlach noticed a \"remarkable widening\" in the spread of bank loans, which is growing well over 1,000 basis points, he said in an interview with CNBC's \"Closing Bell\" on Wednesday. Gundlach's comments come after the Federal Reserve raised its benchmark interest rate by a quarter percentage point at its final meeting of 2026, which Gundlach called \"one of the most hawkish meetings I can remember in recent times.\" This was the second such hike in 2026.",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "c2138d85c91e9fe73c0d06e7b3bbdf245b8c5cc7d0f33b6f6f21e6cf0abe41d2",
+      "source": "CNBC",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "publishedAtSgt": "2026-12-10T05:38:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 102,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Still, Fed Chairman Kevin Warsh indicated that he believed the central bank has contained the inflation problem somewhat. \"But I don't believe that the inflation situation is deteriorating.\" BeiChen Lin, a senior investment strategist at Russell Investments, said investors will look for signs in the Thuesday report about how much more work the Fed needs to do.",
+      "feeds": [
+        "latest",
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "ce7bd8138376dd9e23fea3a61a56cb9efc0e85219168b3abe73a92ec907dbf20",
+      "source": "CNBC",
+      "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "publishedAtSgt": "2026-12-10T04:29:48+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stocks fluctuated in the first half of the session, with the Cboe Volatility Index (VIX), slipping to below 21 after the open, the lowest reading of the week. Market-makers are pricing a 9% move in the stock after earnings, the highest implied move going into an earnings since 2015. Options are pointing towards a 9% move after today's report, with the most popular trade the purchase of 200-strike puts expiring Friday, according to SpotGamma data.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "26d632bf9f78d4fc28e86e7ea18ce6d873e1637f1792fb6554d8f7a1cbee9e5e",
+      "source": "CNBC",
+      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+      "publishedAtSgt": "2026-12-10T03:41:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "central bank sets, is the interest rate at which banks borrow and lend to one another overnight. Longer-term rates, like mortgages, are influenced more by inflation expectations, economic growth and broader market conditions. However, mortgage rates may climb as well because bond yields reflect inflation expectations and many of the economic factors behind the Fed's latest move, according to Marta Norton, chief investment strategist at financial services firm Empower.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "id": "61d7a4adfb84b8dcbc440f180ea8bb80277eef0bcd3b6c324271e5d21b5bf1c3",
+      "source": "CNBC",
+      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+      "publishedAtSgt": "2026-12-10T02:34:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Bitcoin and crypto stocks jumped Wednesday after Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing — which have weighed on the market recently and pushed bitcoin to multiyear lows and hurt publicly traded crypto treasury names. Coinbase's stock jumped 9%, while Circle's gained 5% and shares of Galaxy added more than 8%.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:56+08:00"
+    },
+    {
+      "id": "8fe3495b3694e051ec18b65a1a3cdf4cd670952c54e02f3f91f93de8f61a8bd9",
+      "source": "CNBC",
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "publishedAtSgt": "2026-12-10T01:40:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 54,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Google is stepping up its enterprise artificial intelligence push, betting that the next big opportunity in workplace software is selling businesses AI agents that function like employees. The Alphabet-owned company on Wednesday began a global rollout of its Gemini agent, first announced in October, and introduced specialized AI co-workers called \"minis\" that can be assigned ongoing responsibilities and work alongside entire teams.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:56+08:00"
+    },
+    {
+      "id": "21ceb1a563c59df81332a9d5993d60c263e9398544dd3dd063f23348bdcc71d0",
+      "source": "CNBC",
+      "title": "Why this investment could be a 'safe harbor'",
+      "publishedAtSgt": "2026-12-09T21:11:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. \"A lot of our investors, as they're looking at their dry powder and where to put it, a portion of that, when you look at these large, huge institutional groups, are saying a certain part of that portfolio should be going for healthcare.\" Johnson said it's attractive because no matter...",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:59+08:00"
+    },
     {
       "id": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
       "source": "CNBC",
@@ -1401,201 +1589,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-02T12:42:31+08:00"
-    },
-    {
-      "id": "6f04cc8923c4b2672ed192be438cb74a063edb9f502f62184ae059f64376fc45",
-      "source": "CNBC",
-      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-      "publishedAtSgt": "2026-12-02T11:32:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Nvidia CEO Jensen Huang exhibited \"willful blindness\" about U.S. \"But he spoke very clearly about his passion for, you know, the innovation and making sure America leads in this area of technology, and he was very regretful about his affairs.\" Moolenaar said that in his view, Huang was \"very naive about the Chinese Communist Party and the role of Chinese national security laws and the effect on the Chinese people and the leverage that that would have in the situation that he put himself.\"...",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
-    },
-    {
-      "id": "06ab833ceaccc06225bb16aa8a5c0074a5f138de8ccd1406ea7fd496d379823e",
-      "source": "CNBC",
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "publishedAtSgt": "2026-12-02T09:15:17+08:00",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated. The country's GDP expanded 1.9% in the July to September period from a year ago, according to the Australian Bureau of Statistics, missing economists' expectations for 2.1% growth in a Reuters poll.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
-    },
-    {
-      "id": "ebc81f2539487256a180c2c3d701bef38d46f0bddf1910f78891f914e009ec12",
-      "source": "CNBC",
-      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "publishedAtSgt": "2026-12-02T08:42:10+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The incident should pull down year-over-year revenue growth for Microsoft 365 Commercial Cloud by 1 to 2 percentage points, Judson Althoff, CEO of Microsoft's commercial business, told UBS analyst Karl Keirstead on Tuesday at the UBS Global Tech Conference in Scottsdale, Arizona. At the low end of the range, the impact would exceed $200 million, not including currency effects. Microsoft stock ended Tuesday down 2%, making it the worst performer on the Dow Jones Industrial Average.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
-    },
-    {
-      "id": "2b816e14ab65817207e4f79c1eae9d87f61c6409e9523d036a10052678348bf7",
-      "source": "CNBC",
-      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-      "publishedAtSgt": "2026-12-02T07:04:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The House of Representatives on Tuesday passed a long-sought bill to overhaul the nation's environmental permitting laws as Congress attempts to speed the buildout of energy and other critical infrastructure. The measure is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
-    },
-    {
-      "id": "7620aad948d7610a99279413f8ab317651d1675254b6679473e10d0dcf4dec00",
-      "source": "CNBC",
-      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-      "publishedAtSgt": "2026-12-02T05:33:05+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Okta topped Wall Street fiscal third-quarter earnings expectations but issued underwhelming guidance that failed to satisfy the high bar for cybersecurity companies in the artificial intelligence era. He said the company has \"got to turn that pipeline into closed deals, and we're confident in the guidance and working hard to do that.\" Highly capable AI agents that can disrupt businesses and critical infrastructure are driving a rush to identity security.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
-    },
-    {
-      "id": "e8d527960bd324c7a8a8d4253f0f8ed75b43e3c9c27ed7f77e9ee044427d457e",
-      "source": "CNBC",
-      "title": "Disney shares are nearing a once-improbable milestone",
-      "publishedAtSgt": "2026-12-02T03:27:27+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "For years, the world's happiest place was anything but for investors. Shares have been flat to lower over the past decade as investors have worried about how streaming has disrupted the media giant's traditional film and television units. Ironically, Netflix shares have lost more than half their value as investors grapple with the streaming giant's lackluster viewership.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
-    },
-    {
-      "id": "f723b2240dfbe839089703e6cea42a78abbce427583e123c9f5d93e64cfcfa6d",
-      "source": "CNBC",
-      "title": "Salesforce options are doing something unusual ahead of earnings",
-      "publishedAtSgt": "2026-12-02T03:15:14+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The stock closed Monday at $193.56, about 27% below its 52-week closing high and down 15.5% over the last 20 sessions. Software stocks have been caught in the AI debate this year, and strong results haven't always translated into lasting gains. For investors who like Salesforce's long-term story, that's a way to own the stock at a discount.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
-    },
-    {
-      "id": "77d2356ae81e8d05f011dabec2e00b4dc012c26aa9f646128576535e8c5e847a",
-      "source": "CNBC",
-      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-      "publishedAtSgt": "2026-12-02T02:37:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "As AI financing ramps up, companies are getting resourceful and looking outside the corporate bond market to access capital. Barclays expects a greater share of 2027 investment-grade AI financing to come through chip, data center and neocloud financing. But both investment-grade and lower-rated firms may now have scant choice but to finance AI capex outside the bond market.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
-    },
-    {
-      "id": "995d82b3ded4d898283dc6c9a57f4ffeac1f00b8e3c85c691b6e005afe308cea",
-      "source": "CNBC",
-      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "publishedAtSgt": "2026-12-02T02:16:10+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Holiday sales through the December holidays are expected to top $1 trillion for the first time, though some of that growth is driven by inflation. That spending comes against a backdrop of high inflation, fluctuating gas prices and macroeconomic uncertainty. Artificial intelligence also drove significant spending and product discovery during the holiday weekend, according to Salesforce.",
-      "feeds": [
-        "latest",
-        "business",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:33+08:00"
-    },
-    {
-      "id": "e2944037a170712ef9cd4ba5fe858be7ec67577b6e4602d3aef76c1c906707b8",
-      "source": "CNBC",
-      "title": "Prada rebrands as 1913 Group after Versace acquisition",
-      "publishedAtSgt": "2026-12-01T22:14:37+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Italian luxury fashion group Prada is renaming itself 1913 Group, as the parent company expands beyond its namesake brand. 2, 2025, has also raised the group's growth ambitions. Prada's Frankfurt-listed shares were 1.72% higher in early afternoon trade.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "id": "39edbcc4f0857b9e8e73149982c3f525b21c57a412f59ac9c5a4690b6d158e3d",
-      "source": "CNBC",
-      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "publishedAtSgt": "2026-12-01T21:19:09+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Strength in the AI food-chain stocks and Magnificent 7 has frequently come when the majority of stocks were weak, and vice versa. Here is a plot of the six-month trailing relative performance of Goldman Sachs' Hedge Fund VIP stock basket, which tracks the stocks that appear most frequently in the top ten holdings of fundamental equity hedge funds.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
-    },
-    {
-      "id": "709f6a4e363353a998325e02e2a5351143229042c79d96d5ad8d12e094078ff1",
-      "source": "CNBC",
-      "title": "Investors await Huang's hearing with stock futures cautiously higher",
-      "publishedAtSgt": "2026-12-01T20:22:21+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Stock futures are cautiously higher in early trading, as investors prepare for the main event of the day — Huang on the Hill. - Cramer says: CNBC's Jim Cramer says Anthropic's rebound \"changes everything,\" adding that it has become a more important stock to watch in the AI trade than Nvidia. Separately, the Financial Times is reporting that OpenAI is struggling to close a $20 billion funding round as investor doubts grow over its valuation and capital needs.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
     }
   ]
 }

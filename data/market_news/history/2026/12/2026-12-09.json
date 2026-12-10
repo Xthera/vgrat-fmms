@@ -5,6 +5,21 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "21ceb1a563c59df81332a9d5993d60c263e9398544dd3dd063f23348bdcc71d0",
+      "source": "CNBC",
+      "title": "Why this investment could be a 'safe harbor'",
+      "publishedAtSgt": "2026-12-09T21:11:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. \"A lot of our investors, as they're looking at their dry powder and where to put it, a portion of that, when you look at these large, huge institutional groups, are saying a certain part of that portfolio should be going for healthcare.\" Johnson said it's attractive because no matter...",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-10T12:18:59+08:00"
+    },
+    {
       "id": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
       "source": "CNBC",
       "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
@@ -226,6 +241,6 @@
       "collectedAtSgt": "2026-12-09T08:11:11+08:00"
     }
   ],
-  "articleCount": 14,
-  "updatedAtSgt": "2026-12-09T20:56:45+08:00"
+  "articleCount": 15,
+  "updatedAtSgt": "2026-12-10T12:18:59+08:00"
 }
