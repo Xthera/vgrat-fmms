@@ -1,10 +1,366 @@
 {
-  "generatedAtSgt": "2026-12-09T21:13:11.985147+08:00",
+  "generatedAtSgt": "2026-12-10T12:34:50.725090+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 162,
+  "articleCount": 150,
   "analyses": [
+    {
+      "articleId": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "President Donald Trump's trade policies and tariffs have prompted nations to rethink their economic reliance on Washington, with India leveraging the environment to secure trade deals and foster partnerships, such as resetting ties with Canada under Mark Carney.",
+      "assetClasses": [
+        "Equities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "India",
+        "United States",
+        "Canada"
+      ],
+      "sectors": [
+        "Trade",
+        "International Relations"
+      ],
+      "investorImpact": "Investors monitoring emerging markets like India should note how shifting geopolitical dynamics and trade realignments can create new investment opportunities and bilateral trade pathways despite US tariff pressures.",
+      "reasoning": "The article details international trade strategy and geopolitical shifts involving India's economic relations, making it relevant for macroeconomic and geopolitical monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "publishedAtSgt": "2026-12-10T08:25:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "7b48e82caa9ef1139843ab1fd87a989748df801b46061a16f88cfe34e2324062",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Senate failed to clear a procedural hurdle to advance a bill extending government funding, raising the threat of a government shutdown, while the House had earlier passed its own pared-down funding patch.",
+      "assetClasses": [
+        "Equities",
+        "Government Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Government",
+        "Defense"
+      ],
+      "investorImpact": "A potential government shutdown creates near-term market volatility and uncertainty, impacting investor sentiment, federal contractors, and potentially delaying key economic data releases.",
+      "reasoning": "Classified as GEOPOLITICAL due to legislative gridlock and government shutdown risks impacting the broader financial markets and sovereign risk perception.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "publishedAtSgt": "2026-12-10T08:08:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "9dca778b03a8241f752a1b02ccf368f3b952cee7cd68fc008ba3107e4fe8c96c",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "CNBC commentator Jim Cramer argued that the Federal Reserve's interest rate hikes are necessary short-term pain to control inflation and preserve the purchasing power of wealth, noting factors like elevated oil prices and tariffs.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors should weigh the short-term market pain of elevated interest rates against the long-term benefits of inflation control and stabilized purchasing power.",
+      "reasoning": "The article discusses macroeconomic policy, Federal Reserve interest rates, and inflation dynamics which are critical for broader market and economic monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+      "publishedAtSgt": "2026-12-10T07:17:22+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "bf3de8478929edf92326f0e5e8da0c53ded34673ef839cd599e6e6ed292d9d9a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Broadcom reported strong earnings and issued robust guidance, driven by a 245% surge in AI chip sales and projecting $26 billion in AI chip revenue for the upcoming period.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The strong results and guidance reinforce continued robust demand for artificial intelligence infrastructure, supporting valuations in the semiconductor and broader tech sector despite broader macroeconomic and political concerns.",
+      "reasoning": "Broadcom's stellar earnings and AI chip sales performance directly impact market sentiment regarding the technology sector and artificial intelligence infrastructure demand.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "publishedAtSgt": "2026-12-10T07:12:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "50e4fb77c79406a00d4d7acfb8b94c5fe34b89d72caea538c6f5717b441e4f4b",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The article discusses investor expectations regarding the Federal Reserve, the concept of a Fed put, and recent political pressures involving complaints sent to Fed governors regarding potential interest rate increases.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors should monitor central bank independence and shifting expectations regarding Federal Reserve rate policy, as political interference and doubts about a 'Fed put' can introduce market volatility.",
+      "reasoning": "Classified as ECONOMIC because it deals with Federal Reserve policy expectations and political pressures on central bank decisions, which have broad implications for market liquidity and interest rates.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "publishedAtSgt": "2026-12-10T06:59:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "950913e6ac7ae72ccb287d5d5e5ad773409f118eebed564d0ec7ec119254d127",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "DoubleLine's Jeffrey Gundlach warns of credit deterioration and widening spreads in bank loans following a hawkish Federal Reserve rate hike.",
+      "assetClasses": [
+        "Fixed Income",
+        "Credit"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Investors should monitor credit risk and widening spreads closely as further Fed rate hikes increase stress on corporate and loan markets.",
+      "reasoning": "The article highlights critical macroeconomic and credit market warnings from a major industry figure following Federal Reserve monetary policy shifts, making it essential for portfolio and fund risk monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "publishedAtSgt": "2026-12-10T06:31:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "c2138d85c91e9fe73c0d06e7b3bbdf245b8c5cc7d0f33b6f6f21e6cf0abe41d2",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "The upcoming CPI inflation report is set to be released on Thursday, with investors looking for insights into the Federal Reserve's future policy path, while Fed Chairman Kevin Warsh noted that the inflation situation is not deteriorating.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The CPI report is a key indicator that heavily influences Federal Reserve interest rate decisions, directly impacting market volatility, bond yields, and equity valuations.",
+      "reasoning": "Classified as ECONOMIC and HIGH importance because consumer price inflation data drives macroeconomic policy expectations and broad asset class pricing.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "publishedAtSgt": "2026-12-10T05:38:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 102,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "ce7bd8138376dd9e23fea3a61a56cb9efc0e85219168b3abe73a92ec907dbf20",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stocks fluctuated in the first half of the session with the VIX dropping below 21. Options market activity indicates heightened implied volatility and major expected moves around upcoming major corporate earnings reports such as Broadcom and Nvidia, as well as Federal Reserve developments.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors holding positions in major tech stocks or trading options face significant implied volatility and large expected price swings, requiring careful risk management around upcoming earnings and Fed updates.",
+      "reasoning": "The article discusses live options trading, market volatility, and upcoming earnings and central bank events, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "publishedAtSgt": "2026-12-10T04:29:48+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "26d632bf9f78d4fc28e86e7ea18ce6d873e1637f1792fb6554d8f7a1cbee9e5e",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The Federal Reserve has raised interest rates, affecting the federal funds rate and subsequently borrowing costs for consumers including credit cards, mortgages, car loans, and savings.",
+      "assetClasses": [
+        "Fixed Income",
+        "Cash"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Higher interest rates increase borrowing costs for consumers and businesses, potentially impacting consumer discretionary spending and financial sector loan dynamics.",
+      "reasoning": "The article covers a Federal Reserve rate hike, which is a major macroeconomic event affecting broader lending rates and consumer finance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+      "publishedAtSgt": "2026-12-10T03:41:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
+    },
+    {
+      "articleId": "61d7a4adfb84b8dcbc440f180ea8bb80277eef0bcd3b6c324271e5d21b5bf1c3",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Bitcoin and crypto-related equities rallied after a Google report alleviated market concerns regarding quantum computing vulnerabilities. Bitcoin surpassed $50,000, while Coinbase, Circle, and Galaxy shares registered notable gains.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials",
+        "Digital Assets"
+      ],
+      "investorImpact": "The relief rally provides positive sentiment and near-term recovery for investors exposed to digital assets and crypto-related equities after recent multiyear lows driven by quantum computing fears.",
+      "reasoning": "Classified as MARKET due to direct price action in bitcoin and crypto equities. Sentiment is POSITIVE owing to the rebound in asset prices and easing of existential technology fears. Importance is HIGH due to the broad market recovery across major crypto assets and stocks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+      "publishedAtSgt": "2026-12-10T02:34:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:56+08:00"
+    },
+    {
+      "articleId": "8fe3495b3694e051ec18b65a1a3cdf4cd670952c54e02f3f91f93de8f61a8bd9",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Google is rolling out its Gemini agent globally and launching specialized AI co-workers called minis to capture enterprise workplace software demand.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "Highlights Alphabet's continued monetization and product expansion in enterprise artificial intelligence, indicating sustained competition in the workplace software and AI agent space.",
+      "reasoning": "Classified as TECHNOLOGY due to the focus on Google's AI agent rollout. Sentiment is POSITIVE reflecting product expansion. Importance is MEDIUM as it underscores broader enterprise AI trends.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "publishedAtSgt": "2026-12-10T01:40:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 54,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-10T12:18:56+08:00"
+    },
+    {
+      "articleId": "21ceb1a563c59df81332a9d5993d60c263e9398544dd3dd063f23348bdcc71d0",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Institutional investors and large funds are increasingly directing a portion of their dry powder toward healthcare real estate, viewing it as a safe harbor investment opportunity.",
+      "assetClasses": [
+        "Real Estate",
+        "Private Equity"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Real Estate"
+      ],
+      "investorImpact": "Highlights healthcare real estate as an attractive defensive allocation for institutional investors and family offices deploying dry powder.",
+      "reasoning": "The article discusses asset allocation trends among large institutional investors towards healthcare real estate, providing useful market intelligence for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Why this investment could be a 'safe harbor'",
+      "publishedAtSgt": "2026-12-09T21:11:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-10T12:18:59+08:00"
+    },
     {
       "articleId": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
       "relevant": true,
@@ -4159,746 +4515,6 @@
       "collectorRelevanceScore": 71,
       "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
       "collectedAtSgt": "2026-11-27T03:42:58+08:00"
-    },
-    {
-      "articleId": "d36673b4a2a328c6c3d40ff499a34590bb1722c65cd8f4df3bfc1728454119f2",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Spain's Pablo Hernández de Cos is set to lead the European Central Bank, with analysts viewing him as a moderately dovish pragmatist who favors lower interest rates to support economic growth, while navigating a higher-inflation regime.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "Spain",
-        "Eurozone",
-        "Europe"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "The leadership change at the ECB directly influences Eurozone monetary policy, interest rate expectations, and currency valuations, impacting European equities and fixed income markets.",
-      "reasoning": "The appointment of a new ECB president is a major macroeconomic and monetary policy development affecting Eurozone financial markets and interest rate outlooks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-      "publishedAtSgt": "2026-11-26T23:28:26+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-27T03:43:01+08:00"
-    },
-    {
-      "articleId": "5ad7238d11d28810cf0ad0290fa3f940daf1f85ef059e5575a8774295e4357f8",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Geopolitical disruption from the Iran war has caused available aluminum stocks in London Metal Exchange warehouses to plunge by 51%, while over 99% of the remaining inventory consists of Russian metal that many Western traders avoid.",
-      "assetClasses": [
-        "Commodities"
-      ],
-      "geographies": [
-        "Global",
-        "United Kingdom",
-        "Russia",
-        "Iran"
-      ],
-      "sectors": [
-        "Metals and Mining",
-        "Materials"
-      ],
-      "investorImpact": "The severe supply squeeze and heavy reliance on untouchable Russian metal in LME warehouses drive upward price volatility for aluminum, impacting input costs for manufacturing, construction, and automotive sectors.",
-      "reasoning": "Classified as MARKET due to direct impacts on exchange inventories and metal pricing driven by geopolitical conflicts affecting commodity supply chains.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "The great aluminum squeeze: London supply crunch deepens as warehouse stocks slide",
-      "publishedAtSgt": "2026-11-26T22:09:10+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/lme-aluminum-squeeze-supply.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-27T22:00:41+08:00"
-    },
-    {
-      "articleId": "ad238784b20c8a198aca29f1a0f9da9deda18b0675a1b4e46593aabefc76e4ed",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Switzerland's biggest bank faces a major political fight over sweeping regulatory plans that could force it to hold significantly more capital against its foreign subsidiaries, even as the Swiss regulator FINMA notes progress in the bank's post-Credit Suisse integration and crisis resolvability.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "Switzerland",
-        "Europe"
-      ],
-      "sectors": [
-        "Financials",
-        "Banking"
-      ],
-      "investorImpact": "Investors in major European financial institutions should monitor potential stricter capital adequacy requirements, which can affect bank profitability, dividend payout capacities, and overall equity valuations.",
-      "reasoning": "The article discusses high-stakes regulatory and capital requirement battles for Switzerland's largest bank, carrying significant implications for the banking sector and market stability.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
-      "publishedAtSgt": "2026-11-26T19:17:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-27T03:43:01+08:00"
-    },
-    {
-      "articleId": "9d80dce9a103548250f4299847cd18bc393a5319ad4e225168030c5a218e9fcb",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Norse Atlantic suspended all flights and warned of potential bankruptcy following an 85% collapse in its share price due to a critical financial situation.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Norway"
-      ],
-      "sectors": [
-        "Airlines",
-        "Transportation"
-      ],
-      "investorImpact": "Investors with exposure to Norse Atlantic face a total loss of equity value due to the bankruptcy risk and suspension of operations. The news also highlights broader pressures in the aviation sector such as fuel costs and currency pressures.",
-      "reasoning": "Classified as MARKET due to the severe share price collapse and bankruptcy warning of a publicly traded airline. Important for fund monitoring to track distressed equity assets and sector-specific contagion risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Norse Atlantic suspends all flights, warns it may file for bankruptcy after share price collapse",
-      "publishedAtSgt": "2026-11-26T17:02:30+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T17:40:26+08:00"
-    },
-    {
-      "articleId": "18c55efb104bb702d505541c7a6c1b097cb39b9af9ca62071579aa44a7ee2358",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Latin America possesses the copper and energy resources required for the artificial intelligence infrastructure build-out, but faces challenges regarding infrastructure, restricted fiscal space, sticky inflation, and high borrowing costs as projected by the World Bank.",
-      "assetClasses": [
-        "Commodities",
-        "Equities"
-      ],
-      "geographies": [
-        "Latin America",
-        "Caribbean"
-      ],
-      "sectors": [
-        "Technology",
-        "Mining",
-        "Energy"
-      ],
-      "investorImpact": "Investors should monitor Latin America's capacity to supply crucial copper and energy for AI infrastructure, balancing potential growth opportunities against regional fiscal constraints and high borrowing costs.",
-      "reasoning": "The article discusses the intersection of AI infrastructure needs and Latin American commodity and energy resources, combined with macroeconomic hurdles, making it relevant for technology and commodity investment monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-      "publishedAtSgt": "2026-11-26T16:59:11+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 80,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "620ae6b61d70bcf8e3e6f323e5a17bcce51f38108fa6f399643ffc5b0a32b464",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "The U.S. administration has proposed new tariff hikes on more than a dozen trading partners, including China, Vietnam, and India, increasing pressure on these nations to finalize trade agreements with Washington while potentially incentivizing accelerated talks to secure lower rates.",
-      "assetClasses": [
-        "Equities",
-        "Commodities",
-        "Foreign Exchange"
-      ],
-      "geographies": [
-        "United States",
-        "China",
-        "Vietnam",
-        "India"
-      ],
-      "sectors": [
-        "International Trade",
-        "Manufacturing",
-        "Import/Export"
-      ],
-      "investorImpact": "Investors should monitor international trade dynamics and supply chain vulnerabilities, as aggressive U.S. tariff policies could increase cost pressures for multinational corporations, impact profit margins, and drive currency fluctuations in affected emerging markets.",
-      "reasoning": "The article is classified as GEOPOLITICAL due to its focus on U.S. tariff threats and trade negotiations. Sentiment is NEGATIVE because tariff hikes introduce trade tensions and potential cost burdens for global partners, though it presents mixed incentives for trade deals. It is highly important for fund monitoring as trade policies directly influence macroeconomic stability, sector performance, and global supply chains.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-      "publishedAtSgt": "2026-11-26T16:09:39+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-26T17:40:26+08:00"
-    },
-    {
-      "articleId": "14b76e206af465ae82987c1a0887c8e43d7623e80a74f9bfac8d6fb406507664",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "According to a Goldman Sachs Alternatives survey, wealthy European investors are turning to alternative asset classes instead of public stocks to gain exposure to artificial intelligence and future technology themes amid recent market turbulence.",
-      "assetClasses": [
-        "Alternative Investments",
-        "Equities"
-      ],
-      "geographies": [
-        "Europe",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence",
-        "Wealth Management"
-      ],
-      "investorImpact": "Highlights a shifting asset allocation trend among high-net-worth individuals in Europe toward alternatives for tech and AI exposure, potentially signaling capital flows away from public equities.",
-      "reasoning": "The article is classified under MARKET because it deals with investor behavior and asset allocation shifts in response to market turbulence. It is relevant to fund monitoring as it tracks macro trends in alternative investments.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Wealthy Europeans look beyond stocks amid AI selloff. Here’s where they’re investing",
-      "publishedAtSgt": "2026-11-26T15:23:42+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/wealthy-europeans-alternative-investments-ai.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "42c28e82e7b437d966c5f8c133f9e201173256118ad09b1732b6fe567e40dfee",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Fund managers at the iConnections Global Alts Asia conference warn of potential recession risks stemming from the artificial intelligence boom, driven either by a collapse in AI investment or widespread unemployment. At the same time, they advise investors to capture high U.S. credit yields while remaining aware of higher asset correlations.",
-      "assetClasses": [
-        "Credit",
-        "Equities",
-        "Alternatives"
-      ],
-      "geographies": [
-        "United States",
-        "Asia"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors should weigh the attractive yields in U.S. credit against the rising risks of higher portfolio correlation and potential macroeconomic downturns linked to AI investment cycles or labor displacement.",
-      "reasoning": "Classified as MARKET due to direct commentary from fund managers on asset yields, correlations, and macro risks. Sentiment is negative because of warnings regarding AI-led or unemployment-led recessions, and it is important for monitoring portfolio risk and credit allocation.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "publishedAtSgt": "2026-11-26T13:36:01+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "a42e1a5402c6f72c3a9848a1dc57c61c3de834919122fcb1af336129283f3699",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Hedge funds are increasingly targeting everyday retail investors as traditional asset allocation models face challenges from geopolitical uncertainty, market volatility, inflation, and high correlation between equities and bonds.",
-      "assetClasses": [
-        "Alternatives",
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Asset Management"
-      ],
-      "investorImpact": "The democratization of hedge funds provides retail investors with new diversification tools amid challenging traditional market environments, potentially expanding capital inflows for alternative asset managers.",
-      "reasoning": "Classified as MARKET because it discusses shifting trends in hedge fund product availability and investor access, reflecting broader adjustments in portfolio diversification strategies.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Hedge funds are no longer just for the rich. They’re wooing everyday investors",
-      "publishedAtSgt": "2026-11-26T12:20:18+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/hedge-funds-retail-investors.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "9ed4d191dc637fc0270d4121fd55fb21764fc107777326bb14003a5da58d78d2",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Recent tariff moves by the U.S. suggest that Washington is willing to offer India a competitive advantage over rival Asian exporters if New Delhi agrees to finalize a long-pending trade deal, with the USTR proposing a 17% tariff on Indian exports conditional on a reciprocal trade agreement.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "India",
-        "Asia"
-      ],
-      "sectors": [
-        "International Trade",
-        "Exports"
-      ],
-      "investorImpact": "Investors with exposure to Indian equities and Asian export markets should monitor developments, as a potential U.S.-India trade deal could benefit Indian exporters at the expense of regional competitors.",
-      "reasoning": "Classified as GEOPOLITICAL due to its focus on trade policy and bilateral negotiations between the U.S. and India, with relevant economic implications for Asian exporters.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "How Trump’s latest tariff moves hand India an edge over rival Asian exporters",
-      "publishedAtSgt": "2026-11-26T12:12:18+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/trump-us-tariff-india-trade.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "254ed86608b8cc5247f380f5adbb0eadc37f7c104f6a14b7fbd2a8e9d7a7ef3a",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "South Korea's central bank raised benchmark lending rates to a two-year high and upgraded its growth forecast, citing persistent inflation above target and a resilient economy supporting monetary tightening.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "South Korea"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Higher benchmark interest rates impact borrowing costs, bond yields, currency valuations, and equity valuations within South Korea, signaling tighter financial conditions.",
-      "reasoning": "The article details a major central bank policy shift involving interest rate hikes and economic forecast upgrades, which is crucial for economic and market fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "South Korea upgrades growth forecast, raises benchmark rates to highest in two years",
-      "publishedAtSgt": "2026-11-26T11:32:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/bok-rate-decision-korea-gdp-inflation.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "b70e6ac695c84776d6f1d9b8a676920c21fad9cca1c909434ac0ed1b2db45258",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "South Korean beauty stocks surged as skincare brands dominated Amazon bestseller lists ahead of Black Friday, with companies like APR, Kolmar Korea, and Cosmax posting strong gains despite a broader market downturn in Seoul.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "South Korea",
-        "Global"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Beauty",
-        "Retail"
-      ],
-      "investorImpact": "Highlights robust seasonal demand and global e-commerce traction for South Korean beauty brands, presenting tactical opportunities in K-beauty equities despite broader macroeconomic headwinds in the local market.",
-      "reasoning": "Classified as MARKET due to direct stock price movements and sector performance driven by global retail sales trends. It is relevant for fund monitoring as it highlights sector-specific resilience and cross-border e-commerce strength.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "K-beauty stocks rally as Korean brands top Amazon bestseller lists globally ahead of Black Friday",
-      "publishedAtSgt": "2026-11-26T11:09:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/k-beauty-firms-amazon-sales-black-friday.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T17:40:27+08:00"
-    },
-    {
-      "articleId": "cfdfcabb5ee3dec59233d00b7ac6a9ebc114c5fff5e04c9062e51790765b3a2a",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Asia-Pacific markets edged higher, following Wall Street's gains, with South Korean and Japanese indices advancing as investors assess fresh U.S. tariffs and await the Bank of Korea's expected rate decision.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Asia-Pacific",
-        "South Korea",
-        "Japan",
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors are weighing broader market gains against trade and macroeconomic factors such as upcoming central bank rate decisions and U.S. tariffs.",
-      "reasoning": "The article provides a regular market roundup for the Asia-Pacific region, detailing performance metrics across major indices and upcoming economic events like interest rate decisions, which is relevant for portfolio monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Asia markets edge higher as investors assess fresh U.S. tariffs; South Korea rate decision in focus",
-      "publishedAtSgt": "2026-11-26T08:20:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "articleId": "3b271d4f51bcc1fc984352102f42ad6804a83fa2320fb5b2e4465fa7e5f7f21f",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "India's economy expanded at 7.8% in the June quarter, beating expectations amidst global challenges, with strong performance supported by record auto sales and the return of foreign investors.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "India"
-      ],
-      "sectors": [
-        "Automotive",
-        "Manufacturing"
-      ],
-      "investorImpact": "The strong economic expansion and robust auto sector sales indicate healthy domestic demand and returning foreign investor interest, presenting positive opportunities for equity investors focused on emerging markets and the Indian subcontinent.",
-      "reasoning": "The article details macroeconomic strength and sectoral performance in India, making it relevant for economic monitoring and emerging market investment strategies.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Inside India newsletter: Roaring economy, foreign investors’ return and now record auto sales",
-      "publishedAtSgt": "2026-11-26T08:12:16+08:00",
-      "url": "https://www.cnbc.com/2026/11/26/india-auto-slaes-economy-suzuki-hyundai-toyota.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "articleId": "934f4316730631ee1ee16db25b4dea1332fa152cd938549f0e0a770cc6fd0998",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Analyst Steve Liesman contrasts former Fed Chair Alan Greenspan's 1995-1996 productivity-based rate decisions during the internet boom with the current economic challenges facing potential Fed figures like Kevin Warsh, highlighting differing inflation conditions, capital-investment booms, and stimulus factors.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors must evaluate whether current productivity gains from technological revolutions like AI can mirror past internet-era trends to justify holding interest rates steady, or if persistent fiscal and monetary stimulus will force aggressive rate hikes.",
-      "reasoning": "The article discusses macroeconomic monetary policy, productivity, and inflation comparisons relevant to Federal Reserve interest rate expectations, making it important for economic and market strategy monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-      "publishedAtSgt": "2026-11-26T05:56:43+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "articleId": "4474c9c76289b699e58479474bce812023873e4b9cc52c65b14202e386b79619",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Technology stocks declined as waning excitement over Nvidia CEO Jensen Huang's return exacerbated ongoing concerns about the sustainability of the artificial intelligence trade, leading to worries about potential macroeconomic shocks.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors should note the growing concerns surrounding the sustainability of the artificial intelligence growth narrative, which could lead to broader macroeconomic anxiety and downward pressure on tech-heavy equity portfolios.",
-      "reasoning": "The article is classified as MARKET and negatively sentimented due to a broader tech stock selloff tied to AI growth sustainability concerns. It is highly important as it addresses systemic risks in a dominant market theme.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price",
-      "publishedAtSgt": "2026-11-26T05:04:57+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "articleId": "2acd4124a5a64cccbb2061c65dff577bfdf10a610f682dc152d0bf764ce64df8",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Treasury yields fell as investors bought bonds for protection despite sticky inflation data from the October PCE price index, while third-quarter economic growth came in much stronger.",
-      "assetClasses": [
-        "Fixed Income",
-        "Bonds"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Government",
-        "Financials"
-      ],
-      "investorImpact": "Investors are seeking safety in bonds despite persistent inflation pressures and strong Q3 economic growth, affecting yield curves and indicating caution among market participants.",
-      "reasoning": "Classified as ECONOMIC because it deals with core macroeconomic indicators like PCE inflation, Treasury yields, and Q3 GDP growth. Sentiment is MIXED as strong economic growth contrasts with sticky inflation and bond market safety plays. High importance given its impact on fixed income portfolios.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "10-year Treasury yield slides despite sticky inflation data as investors buy bonds for protection",
-      "publishedAtSgt": "2026-11-26T05:02:05+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "articleId": "dfb49d5b293906f1813eccf39e35c3ecc81d61a36335cae39257348e473c8328",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "The FCC has authorized SpaceX to deploy 1 million artificial intelligence computing satellites in orbit as part of its Starmind constellation.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Telecommunications",
-        "Aerospace"
-      ],
-      "investorImpact": "The massive approval for orbital AI data centers highlights growth opportunities in space technology, satellite manufacturing, and AI infrastructure, potentially benefiting suppliers and related tech equities.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on orbital AI infrastructure and regulatory approval. It is HIGH importance because deploying 1 million satellites represents a major scaling of space-based computing capabilities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
-      "publishedAtSgt": "2026-11-26T03:52:47+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-26T08:31:50+08:00"
-    },
-    {
-      "articleId": "b7eac61e022c37ef2153d9d7a9a36225d720e7ad7b159b99d570516faf9f7aea",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "A Saudi national involved in an OpenAI bugging and trade secrets case has been released on a $1 million bond after a federal judge in San Francisco ruled in favor of release, despite Department of Justice objections regarding flight risk.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Saudi Arabia"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The legal proceedings involving OpenAI and a foreign national present minimal direct financial impact on broad market sectors, though it highlights security and compliance considerations for artificial intelligence firms.",
-      "reasoning": "The article details a criminal proceeding and bond release related to alleged trade secret theft at OpenAI. While it touches on a leading artificial intelligence company, the event is primarily a legal and geopolitical matter rather than a direct driver of financial markets or fund performance.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Saudi national in OpenAI bugging case is out on bond after DOJ tries to block release",
-      "publishedAtSgt": "2026-11-26T03:11:53+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "articleId": "9b94db4a55bd679a2023578b803c138bd355fd6a0ab776da488761e577d30fcb",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Kalshi traders indicate that state-level data center moratoriums are increasingly likely, while industry experts discuss whether the broader artificial intelligence sell-off is driven by psychological unease rather than fundamental data.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Utilities"
-      ],
-      "investorImpact": "Regulatory friction such as state-level data center moratoriums could create headwinds for technology infrastructure investments and sentiment surrounding the artificial intelligence trade.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on data centers and artificial intelligence infrastructure. Sentiment is negative reflecting market unease and potential regulatory headwinds, though importance is medium as it highlights speculative and sentiment-driven market reactions.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Kalshi traders say state data center moratoriums are more likely than not",
-      "publishedAtSgt": "2026-11-26T01:36:54+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/kalshi-traders-say-the-odds-of-states-imposing-data-center-moratoriums-is-more-likely-than-not.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "articleId": "a848414acb0ee56a6eb4f305de6faae3df4649647485596aebef5adf91a317cf",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Nvidia chip sellers are seeking new buyers for their hardware after the Trump administration tightened rules to curb Chinese companies' remote access to advanced AI systems, leading to a surge in GPUs available for resale.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The tightening of U.S. restrictions on Chinese access to advanced AI chips poses demand challenges and supply reallocation issues for Nvidia and related semiconductor hardware providers, potentially impacting tech sector valuations.",
-      "reasoning": "The article is classified under TECHNOLOGY and is highly relevant due to its direct impact on semiconductor supply chains and regulatory friction between the US and China affecting major tech hardware markets.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia sellers seek new buyers as U.S. curbs China AI chip access, sources tell CNBC",
-      "publishedAtSgt": "2026-11-26T01:28:24+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 82,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-11-26T08:31:51+08:00"
-    },
-    {
-      "articleId": "c35038ceab7471532ca282267d29a453250ab2420da3a7322ba3f235ec4ce22f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Prediction markets indicate that odds are only 50-50 for OpenAI to hold an IPO by October 2027, as CEO Sam Altman ruled out a 2026 debut amid growing AI safety questions following a confidential IPO filing in June and a $1.25 trillion valuation funding round.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors monitoring the technology sector and private market valuations should note the delayed timeline for OpenAI's public debut, which impacts liquidity expectations for large private tech holdings and broader AI market sentiment.",
-      "reasoning": "The article is classified as MARKET due to its focus on IPO timelines and valuation expectations for a major private firm. Sentiment is NEUTRAL as it reflects shifting timeline odds without an inherently positive or negative structural market shock. Importance is MEDIUM given OpenAI's massive valuation and market significance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-      "publishedAtSgt": "2026-11-26T01:08:03+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:53+08:00"
-    },
-    {
-      "articleId": "af4cc59315ff7aedf75af4ef085243333ea0f7c5a66ea04e4cd6c4b3c12930a1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Anthropic's stock has struggled post-IPO, failing to rally even alongside a broader surge in AI stocks following Jensen Huang's return to Nvidia as CEO. This raises concerns among investors about the resilience and future trajectory of the wider AI trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The post-IPO underperformance of a major AI player like Anthropic signals potential fragility in the broader AI investment theme, prompting investors to reassess valuations and sentiment across AI-related equities.",
-      "reasoning": "Classified under MARKET because it discusses stock price performance and investor sentiment surrounding the AI sector. Sentiment is NEGATIVE due to post-IPO struggles. Importance is MEDIUM as it addresses key sector sentiment concerns without signaling a systemic market crash.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade",
-      "publishedAtSgt": "2026-11-26T00:05:25+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:52+08:00"
-    },
-    {
-      "articleId": "a014a1be731e26caa160cc8923f6c5ee6d494881fe9256c8731ed34e57df6678",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "A group of investors led by U.S. billionaire Todd Boehly's Eldridge, alongside the International Development Finance Corporation and UAE-based Catena Investments, has agreed to acquire Lukoil's oil and gas assets outside Russia, including international refineries and production assets in Bulgaria, Romania, Africa, and the Middle East.",
-      "assetClasses": [
-        "Private Equity",
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "United States",
-        "Russia",
-        "Bulgaria",
-        "Romania",
-        "Middle East",
-        "Africa",
-        "United Arab Emirates"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "This major cross-border M&A transaction shifts significant international energy assets away from Russian ownership to a U.S.-led consortium, carrying implications for sanctions compliance, international energy supply chains, and private equity investments in the energy sector.",
-      "reasoning": "Classified as MARKET due to the significant multi-jurisdictional M&A transaction involving international energy assets. It is highly important for investors tracking energy sector restructuring and cross-border transactions involving sanctioned entities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say",
-      "publishedAtSgt": "2026-11-26T00:00:45+08:00",
-      "url": "https://www.cnbc.com/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-26T08:31:52+08:00"
     }
   ]
 }
