@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "213f04356ffdc6c30c32942171a583ca1c33733f53ebd7e6e6f5e13c444d0ea5",
+      "source": "CNBC",
+      "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+      "publishedAtSgt": "2026-12-11T03:35:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "A wave of reported artificial intelligence-assisted cyberattacks has disrupted state unemployment systems across the country, making it harder for consumers to access jobless benefits. \"It's critical that people who lose work get a benefit as soon as possible,\" said Michele Evermore, senior director of economic security and worker transitions at the National Employment Law Project, an advocacy group for worker rights.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "id": "39652156af97bacece8fa71c790ef5162bd8675b34ab448ed6d349c3e44d0d31",
+      "source": "CNBC",
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "publishedAtSgt": "2026-12-11T03:09:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "A day earlier, Cboe Global Markets said it's exploring bringing its listed ETFs and stocks on chain, in collaboration with tokenization specialist Ondo Finance, to expand international investor access to ETFs and stocks. It could give companies an opportunity to expand their investor base and another avenue for distribution of their shares. equities, particularly among offshore investors, through products that don't require issuer sponsorship.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "id": "f19edc61ea0c28244a2530f5868577cec092d788bf9b76badd89f07ed235b3f8",
+      "source": "CNBC",
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "publishedAtSgt": "2026-12-11T03:05:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Inflation fell in November on the back of declining energy and gasoline prices. However, consumers saw prices rise quickly in categories like food and economists said factors like artificial intelligence will continue to put upward pressure on inflation for the foreseeable future.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "id": "7b988eb9af27d47dc753a64de417e6640f009ec100c7ba9d604979194df9dea9",
+      "source": "CNBC",
+      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+      "publishedAtSgt": "2026-12-11T02:59:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Huang is appearing before the committee Thursday afternoon as lawmakers hope to get more answers in a classified setting about his relationship with suspected Chinese spy Alice Huang and the alleged diversion of his company's advanced artificial intelligence chips to China. In his testimony, Huang also introduced a new program in which Nvidia would retain the ownership of AI systems used by smaller cloud providers that may have been allowing Chinese companies to rent access in violation of U.S.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:37+08:00"
+    },
+    {
+      "id": "c94dfd87773eb6b1aedf01d9f891b1750527743946db82170c8a5888aec12df5",
+      "source": "CNBC",
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "publishedAtSgt": "2026-12-11T02:22:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "Affirm currently works with bank partners and roughly 200 capital markets investors to fund its lending business through a combination of warehouse credit facilities, securitizations and agreements to sell loans to outside investors. \"Affirm Bank is a long-term investment in making honest credit the expectation, not the exception,\" Affirm CEO Max Levchin said in a statement. Affirm said its existing bank partners and capital markets investors will remain central to its business.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "id": "99880773f7d3d23de62d8b5a23ba3c76338cc215678ca785970bd5e5894b00e0",
+      "source": "CNBC",
+      "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "publishedAtSgt": "2026-12-11T01:43:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Morgan also agrees, to a point, saying that \"substantial new oil supply should more than offset geopolitical disruptions, allowing global oil balances to normalize even as both conflicts persist.\" My take → It's important to note that, as of this writing, the Yemeni terror group Houthis continue to attack both civilian targets and energy facilities in Saudi Arabia.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "id": "3acec6658acb09a06ae46226b77a3f6f272bda466f163e69d2ac2d546bb50601",
+      "source": "CNBC",
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "publishedAtSgt": "2026-12-11T01:31:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "id": "1074d90ea97233b506cc65fb5fd154854fcd765522ffd2f8e289e5b19e31d055",
+      "source": "CNBC",
+      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+      "publishedAtSgt": "2026-12-11T01:01:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"We believe this puts IBM in a unique position to capture the enormous economic opportunity ahead.\" The projection comes as IBM lays out its roadmap for investors on the progress toward fault-tolerant quantum computing at its \"Quantum Day\" event in New York. The company has been a key collaborator in the development of post-quantum cryptography, helping to develop some of the National Institute of Standards and Technology's post-quantum cryptography standards guiding organizations on the...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:35+08:00"
+    },
+    {
+      "id": "e8e24b1592f70417a383ecc6e99b7bb133a258fbf5a39bbc36b92b7c22ba0c93",
+      "source": "CNBC",
+      "title": "Congress tries to squeeze chip export controls through year-end logjam",
+      "publishedAtSgt": "2026-12-11T00:53:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Congress is trying to muscle a set of closely watched chip export controls through an end-of-year logjam, as the body also scrambles to avoid yet another government shutdown. The annual defense authorization bill includes language from three export control bills intended to stop advanced artificial intelligence chips from falling into the hands of China.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "id": "8d7496a4fd9ab2a6c24ad1d10c7e2ec3dbe867278fdff7cafc49e30bdbdfabd1",
+      "source": "CNBC",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "publishedAtSgt": "2026-12-11T00:34:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 62,
+      "relevanceReason": "supporting_economic_description",
+      "summary": "The report comes a day after the Federal Reserve approved a quarter percentage point increase in benchmark interest rates, citing a need to get inflation back down to the central bank's 2% target. Fed policymakers use the personal consumption expenditures price index as their main inflation forecasting tool, though the CPI is part of the central bank dashboard when evaluating conditions.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "id": "277cccf79e2b64d96a5d3a21e259e9eb9415c27c6499a9aaae3dd84ebfa6fd62",
+      "source": "CNBC",
+      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "publishedAtSgt": "2026-12-11T00:11:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "On Thursday morning, the Swiss National Bank announced it was holding its key interest rate at 0%, despite rising inflation. \"We should pay the lowest Interest Rate in the World.\" Switzerland's hold at 0% means its central bank has the lowest benchmark interest rate in the world, with its key rate remaining notably lower than those of the European Central Bank, the Fed and the Bank of England at 2.5%, 4% to 4.25%, and 4%, respectively.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    }
+  ],
+  "articleCount": 11,
+  "updatedAtSgt": "2026-12-11T03:54:37+08:00"
+}

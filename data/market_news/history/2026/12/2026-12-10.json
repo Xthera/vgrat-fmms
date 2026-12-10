@@ -5,6 +5,70 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "fdd7875d23deef6c24f8cbcb2395c71fff7af6c0c3d75f4b4ecc85b58f9ed2f6",
+      "source": "CNBC",
+      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+      "publishedAtSgt": "2026-12-10T22:47:26+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Crypto investors like to talk in terms of cycles, referencing a four-year cycle related to halving events which the recent selling tracked. \"Outflows, where we see it, generally it seems to be that the largest contributor to those outflows is a reversal in a subset of the ETF investor base that is comprised of hedge funds,\" said BlackRock's head of digital assets Robert Mitchnick on CNBC's \"ETF Edge\" last week, referring to funds that trade on price arbitrage in bitcoin and saw the...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:41+08:00"
+    },
+    {
+      "id": "6e4a10f92cb7d2ccae98995cb8febe08cc3af2933123f7d21f52bcf922e38f92",
+      "source": "CNBC",
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "publishedAtSgt": "2026-12-10T20:52:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "retail spending remained subdued in November but shoppers came out in force as the all-important holiday shopping season kicked off, according to the latest CNBC/NRF Retail Monitor. Seasonally adjusted sales rose 3.4% in November from the same month a year ago, marking the weakest 12-month growth rate since June 2025.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:41+08:00"
+    },
+    {
+      "id": "3d03e2a19725923edddbef7305d68097e86675eed92d1f6eb07bf9307600711d",
+      "source": "CNBC",
+      "title": "The Fed hiked — now all eyes are on CPI",
+      "publishedAtSgt": "2026-12-10T19:43:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Today, a key inflation reading provides the next test for the rate path. While the Federal Reserve's rate hike may have come as no surprise to the market, signals that further tightening is still to come, gave investors more to digest. - Counterpoint: RBC's Frances Donald told CNBC the extra half-point of tightening implied by the Fed's new projections won't break the economy, but it will \"hurt the areas that are already hurting\" and probably won't have a significant impact on inflation.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:42+08:00"
+    },
+    {
+      "id": "c3895fa2af9456f1f6156ed044a74a666b27c2c94fb8f8a6f8a40748ec4bc308",
+      "source": "CNBC",
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "publishedAtSgt": "2026-12-10T15:18:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Brown alleges that Supermicro circulated a memo to sales staff in July 2023 touting a deal involving Nvidia hardware that the memo said had been delivered to the University of Science and Technology of China. Charu Chanana, chief investment strategist at Saxo Singapore, said the lawsuit's timing was \"particularly unfortunate\" given that investors are already questioning artificial intelligence spending sustainability.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T03:54:42+08:00"
+    },
+    {
       "id": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
       "source": "CNBC",
       "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
@@ -178,6 +242,6 @@
       "collectedAtSgt": "2026-12-10T12:18:56+08:00"
     }
   ],
-  "articleCount": 11,
-  "updatedAtSgt": "2026-12-10T12:18:56+08:00"
+  "articleCount": 15,
+  "updatedAtSgt": "2026-12-11T03:54:42+08:00"
 }
