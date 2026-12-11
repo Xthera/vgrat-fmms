@@ -69,6 +69,21 @@
       "collectedAtSgt": "2026-12-11T03:54:42+08:00"
     },
     {
+      "id": "0bc5c173c9558456d0e7b1c37899173e174b0f9495302ac2f6ae09bd1b8dd5ea",
+      "source": "CNBC",
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "publishedAtSgt": "2026-12-10T14:34:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Hedge fund returns fell for the third straight month in November, racking up their longest losing streak since April 2025, as the artificial intelligence-related sell-off rattled technology bets. Macro funds, which trade geopolitical and macroeconomic themes such as central bank policy and elections, using rates, currencies, equities, commodities and more, fell 2.98%.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:11+08:00"
+    },
+    {
       "id": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
       "source": "CNBC",
       "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
@@ -242,6 +257,6 @@
       "collectedAtSgt": "2026-12-10T12:18:56+08:00"
     }
   ],
-  "articleCount": 15,
-  "updatedAtSgt": "2026-12-11T03:54:42+08:00"
+  "articleCount": 16,
+  "updatedAtSgt": "2026-12-11T19:38:11+08:00"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-11T03:54:42+08:00",
+  "generatedAtSgt": "2026-12-11T19:38:11+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,86 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "f3a66bd010694248f23a55890f1dee8ae1ce69ccac0547f1a9a53a4cb3457500",
+      "source": "CNBC",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "publishedAtSgt": "2026-12-11T19:34:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Bill Gates foresees cyberattacks on a weekly basis in the next year as hackers tap increasingly sophisticated artificial intelligence models, the Microsoft co-founder told Andrew Ross Sorkin on CNBC's \"Squawk Box.\" In an interview that aired on Friday, Gates said he recently told people in Washington, D.C., that security incidents might lead to businesses losing data or even shutting down. government to regulate AI, while also describing ways the technology can help.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:09+08:00"
+    },
+    {
+      "id": "a47a3a45602f3a3212f2bf7bbd5b478879a1291a8e16535339150f4ddfd3c1a4",
+      "source": "CNBC",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "publishedAtSgt": "2026-12-11T18:58:42+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "researcher has discovered security flaws that appear to have exposed passport scans, biometric data and travel records of dozens of high-profile people, including OpenAI's Sam Altman, Microsoft co-founder Bill Gates, and European royals. The published findings, presented at the Black Hat cybersecurity conference in London on Thursday, come amid what experts have called an unprecedented number of cyberattacks, accelerated by AI.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:09+08:00"
+    },
+    {
+      "id": "b3b211bdcfb495e8b90a6c793f68a7b6a301b7a9c48be99caa97d32707ffe213",
+      "source": "CNBC",
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "publishedAtSgt": "2026-12-11T18:43:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. The investment bank played down the likelihood of a global tanker shortage constraining oil production, citing improving shipping efficiency and an expected expansion in global tanker capacity of 6% to 8% annually in 2027 and 2028. A peace deal, however, could bring shipping costs down faster than the bank currently anticipates.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:08+08:00"
+    },
+    {
+      "id": "257e1f789ff202fe03d14787ef8bdbea8ec4092682bea449417ea8962bd72a2e",
+      "source": "CNBC",
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "publishedAtSgt": "2026-12-11T18:32:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "It reflects a marked shift in tone from the global energy watchdog, which projected just last month that the oil market would return to surplus in the fourth quarter as Gulf exports recovered faster than demand. The Paris-based energy agency revised down its global oil supply forecast for 2027 by 1.3 million bpd to 106.9 million bpd, citing the rising security risks and the absence of production targets from OPEC and non-OPEC allies.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:10+08:00"
+    },
+    {
+      "id": "84410866f78c90d056aabdfc974d7b5a463c8b645f700520228efcbb774a8751",
+      "source": "CNBC",
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "publishedAtSgt": "2026-12-11T15:02:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Indian institutional and retail investors sold more than $10 billion in stocks last month, in striking contrast with record foreign capital flows that helped lift the beaten-down market. During the same period, foreign portfolio investors poured in more than $16.6 billion in direct Indian equities — its highest monthly investment ever, National Securities Depository data showed.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:11+08:00"
+    },
     {
       "id": "213f04356ffdc6c30c32942171a583ca1c33733f53ebd7e6e6f5e13c444d0ea5",
       "source": "CNBC",
@@ -249,6 +329,21 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-11T03:54:42+08:00"
+    },
+    {
+      "id": "0bc5c173c9558456d0e7b1c37899173e174b0f9495302ac2f6ae09bd1b8dd5ea",
+      "source": "CNBC",
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "publishedAtSgt": "2026-12-10T14:34:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Hedge fund returns fell for the third straight month in November, racking up their longest losing streak since April 2025, as the artificial intelligence-related sell-off rattled technology bets. Macro funds, which trade geopolitical and macroeconomic themes such as central bank policy and elections, using rates, currencies, equities, commodities and more, fell 2.98%.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-11T19:38:11+08:00"
     },
     {
       "id": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
@@ -1494,102 +1589,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-12-04T15:11:52+08:00"
-    },
-    {
-      "id": "b8232345a601a6be35b8655e6e2a29f33254224db7630e7688de51343621b808",
-      "source": "CNBC",
-      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "publishedAtSgt": "2026-12-04T05:37:14+08:00",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Tesla Board Chair Robyn Denholm said on Thursday that the automaker hasn't yet come to terms on a merger agreement with SpaceX, and told investors at the annual shareholders meeting that she's leading the company's special committee in the negotiations. Musk, the world's wealthiest person, currently holds about 80% of SpaceX and 20% of Tesla shares.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
-    },
-    {
-      "id": "963d8d9bf880c8345c8b6a561e78e5aef7f43e69365cfac81149a4ab92d45024",
-      "source": "CNBC",
-      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-      "publishedAtSgt": "2026-12-04T04:59:41+08:00",
-      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "It was backed by the renewable energy and oil industries which have long complained that projects get bogged down in too much red tape. \"We brought together Republicans and Democrats, unions, business leaders, renewable energy, oil and gas producers, and Americans from all across the political spectrum,\" Trump said. Opponents believe the Trump administration will use the law to quickly advance oil and gas projects while continuing to obstruct renewable energy.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-04T15:11:53+08:00"
-    },
-    {
-      "id": "091bdbca76f56e01f2eabd23abf4b3d0f7ffbe2c7a9aa5fab66ae8944fdecd9f",
-      "source": "CNBC",
-      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-      "publishedAtSgt": "2026-12-04T04:31:42+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks after an urgent warning from big technology companies and the government about digital system vulnerabilities due to AI. The Club stocks surged at open and ran higher following circulation Wednesday night of a joint statement from Amazon , Anthropic, Apple , Cloudflare, Alphabet's Google, Microsoft , OpenAI, and Oracle in support of what the National Security Agency said earlier in the day about the immediate need for businesses to...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
-    },
-    {
-      "id": "8fad06c4c3ae82f2eb50cc87ec50badf933f273382587b240a24d3509e69986b",
-      "source": "CNBC",
-      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "publishedAtSgt": "2026-12-04T03:55:57+08:00",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Tesla will hold its annual shareholder meeting Thursday in Austin, Texas, as investors seek more details on a potential merger. Shares of SpaceX have dropped about 6% since Oct. A major focus for investors will be the exchange ratio in the stock swap.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-04T15:11:52+08:00"
-    },
-    {
-      "id": "d86ee93b17f1649162e5008b6388bef04f4465c02c0762d9c676d04076f85494",
-      "source": "CNBC",
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "publishedAtSgt": "2026-12-04T02:01:31+08:00",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Nvidia artificial intelligence chips were used to train an Iranian-owned Chinese satellite's AI that targeted U.S. placed export restrictions on the A800 and other AI chips to prevent the most powerful artificial intelligence technology from falling into the hands of its enemies.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-04T15:11:51+08:00"
-    },
-    {
-      "id": "8f5aa701916ad28110fad3246e387a79bfd987d95d76780e159e616cfa59df6f",
-      "source": "CNBC",
-      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "publishedAtSgt": "2026-12-03T23:00:11+08:00",
-      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "The National Security Agency said Wednesday that businesses urgently need to upgrade their digital systems to protect against artificial intelligence security risks that \"present a significant threat to cryptographic systems protecting sensitive information.\" Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement in response to the NSA warning.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-04T15:11:58+08:00"
     }
   ]
 }
