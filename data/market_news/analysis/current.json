@@ -1,10 +1,189 @@
 {
-  "generatedAtSgt": "2026-12-12T14:53:51.653892+08:00",
+  "generatedAtSgt": "2026-12-13T07:29:38.732219+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 163,
+  "articleCount": 166,
   "analyses": [
+    {
+      "articleId": "4c70cdfb1d126ceb2428f97b6bb557531bcd2f00e5f7d8ee938269ef2d3960e6",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "President Trump signed a funding bill providing full-year fiscal 2027 funding for the legislative branch, military construction, and Veterans Affairs, along with temporary funding for other federal agencies through March 19, thus avoiding a government shutdown.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Government",
+        "Defense"
+      ],
+      "investorImpact": "Averting a government shutdown removes immediate near-term fiscal uncertainty, supporting market stability, though temporary funding implies another budget deadline in March 2027.",
+      "reasoning": "The avoidance of a government shutdown is a significant macro and geopolitical news event affecting federal operations and market sentiment. It is classified as GEOPOLITICAL and MEDIUM importance as it averts a shutdown while deferring deeper fiscal battles to March.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "publishedAtSgt": "2026-12-13T06:01:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
+    },
+    {
+      "articleId": "9c7a323b962ef4a22c766f80adf26b4500fc1e149c7999bb7528f70b7a7185c1",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam and meet with Chinese President Xi Jinping during the upcoming G20 Leaders' Summit in Florida, amid ongoing trade tensions, export controls, and congressional scrutiny regarding advanced AI chips.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "Vietnam",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "International Trade"
+      ],
+      "investorImpact": "The meeting between US and Chinese leadership alongside trade developments with Vietnam could impact sentiment and supply chains in global technology, semiconductor, and international trade sectors.",
+      "reasoning": "Classified as GEOPOLITICAL due to high-level diplomatic meetings and trade discussions between major world economies at the G20 summit, which carries potential implications for global market stability and tech sector regulations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "publishedAtSgt": "2026-12-13T04:28:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
+    },
+    {
+      "articleId": "49ed60bd2df18d3964351a297527e0c5ebc8e83f961d703f5e27482337aa0188",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Janus Henderson Investors warns of late-cycle bull market behavior and growth scare concerns, drawing parallels to prior tightening cycles amid upgraded inflation and growth forecasts by the Fed.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors should note late-cycle warning signs and potential tightening pressures, prompting risk management adjustments in equity portfolios.",
+      "reasoning": "The article is classified as MARKET and HIGH importance because it provides significant warning commentary from institutional investors regarding late-cycle market behavior and tightening cycles.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "publishedAtSgt": "2026-12-13T02:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
+    },
+    {
+      "articleId": "74e96addc41a5e7aa8ee8734f2ae963b9e1056cef4b096fed2e5a4281c4ecdbd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Pimco's head of short-term portfolio management highlights high-yield and actively managed fixed income exchange-traded funds, such as the Pimco Enhanced Short Maturity Active Exchange-Traded Fund (MINT), as strategic tools for investors to navigate market volatility beyond equities.",
+      "assetClasses": [
+        "Fixed Income",
+        "ETFs"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Asset Management"
+      ],
+      "investorImpact": "Investors can consider actively managed fixed income ETFs as an alternative tool to mitigate portfolio volatility and discover yield opportunities outside of traditional equity markets.",
+      "reasoning": "Classified as MARKET because it discusses fixed income ETF strategies for managing market volatility. The sentiment is POSITIVE regarding bond ETFs as a tool, and importance is MEDIUM as it offers tactical asset allocation advice from a major firm.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "publishedAtSgt": "2026-12-13T00:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 58,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
+    },
+    {
+      "articleId": "05c4c2f1fc3fd5eed1a4f6502da2d60968b7281920d5a3f40922797b920772fa",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Stocks declined last week due to increasing concerns regarding artificial intelligence financing and a hawkish Federal Reserve, while commentary highlighted that lower tariffs and ending geopolitical conflicts could ease inflation and reduce aggressive Fed tightening.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Global"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors face headwinds from growth concerns in AI infrastructure financing and monetary policy tightening, requiring tactical adjustments in portfolio holdings.",
+      "reasoning": "The article discusses direct market sell-offs driven by macro and sectoral concerns, making it highly relevant for portfolio risk management and asset allocation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "publishedAtSgt": "2026-12-12T23:33:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-13T07:13:40+08:00"
+    },
+    {
+      "articleId": "d1eaa2eb664884acc4b18232a06c3e87422fca9bae3c47e97cd5c2f2a14f0420",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "According to a WSJ report cited by CNBC, Warren Buffett's eventual passing could leave Berkshire Hathaway more vulnerable to activist investors and shareholder pressure as his dominant voting bloc dilutes and incoming leadership faces harsher scrutiny.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Conglomerates"
+      ],
+      "investorImpact": "Investors in Berkshire Hathaway should monitor potential shifts in corporate governance and increased vulnerability to activist campaigns following leadership transitions.",
+      "reasoning": "The article discusses long-term corporate governance risks for a major market constituent, making it relevant for market and equity monitoring despite being speculative.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "publishedAtSgt": "2026-12-12T22:07:16+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-13T07:13:39+08:00"
+    },
     {
       "articleId": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
       "relevant": true,
@@ -4821,89 +5000,6 @@
       "collectorRelevanceScore": 101,
       "collectorRelevanceReason": "strong_economic_title",
       "collectedAtSgt": "2026-11-30T23:45:59+08:00"
-    },
-    {
-      "articleId": "3befef5584b47ba2bb191ee77ebd6a7aafb8daa4172a6eda52ef989ead9b608c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "An upcoming week in the stock market featuring key economic data releases such as ISM Manufacturing and JOLTS, alongside company earnings updates from firms like Chagee Holdings, Rubik, Nio, Marvell Technology, Trip.com, NetApp, and a focus on Amazon's AI infrastructure monetization.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Consumer Discretionary",
-        "Industrials"
-      ],
-      "investorImpact": "Investors should monitor the upcoming economic data releases and corporate earnings updates to gauge market direction and assess sentiment around AI infrastructure spending and economic health.",
-      "reasoning": "The article outlines key market events, economic releases, and earnings for the upcoming week, providing valuable forward-looking context for portfolio and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "4 big things we're watching in the stock market in the week ahead",
-      "publishedAtSgt": "2026-11-29T23:49:19+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
-    },
-    {
-      "articleId": "c3adf412f04830a369ad6f0d89aabb17942608f0952311ad704d581132708a77",
-      "relevant": false,
-      "category": "REJECT",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "An article discussing advice from a psychiatrist on how to limit smartphone use among children at home to improve health and well-being outcomes.",
-      "assetClasses": [],
-      "geographies": [],
-      "sectors": [],
-      "investorImpact": "The article focuses on parenting and child psychiatry advice regarding smartphone usage, offering no material financial, market, or macroeconomic impact for investors.",
-      "reasoning": "Although classified under a lifestyle/consumer domain, the content is purely advice-oriented regarding parenting and child health, making it irrelevant for financial fund monitoring.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
-      "publishedAtSgt": "2026-11-29T21:00:01+08:00",
-      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
-    },
-    {
-      "articleId": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "K-beauty is experiencing a global boom driven by social media popularity, but investors are questioning its long-term growth potential due to potential tariff swings and fast-moving consumer trends.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "South Korea",
-        "Global"
-      ],
-      "sectors": [
-        "Consumer Goods",
-        "Retail",
-        "Beauty"
-      ],
-      "investorImpact": "Investors must weigh the high short-term growth and viral popularity of K-beauty against structural headwinds such as changing consumer trends and tariff volatility.",
-      "reasoning": "The article discusses investor sentiment and potential market headwinds for the K-beauty sector, making it relevant for market analysis and consumer sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "K-beauty’s global boom draws investors — but can the growth last?",
-      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
-      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-11-29T16:53:09+08:00"
     }
   ]
 }

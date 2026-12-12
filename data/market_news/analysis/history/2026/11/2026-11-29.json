@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 3,
+  "analyses": [
+    {
+      "articleId": "3befef5584b47ba2bb191ee77ebd6a7aafb8daa4172a6eda52ef989ead9b608c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "An upcoming week in the stock market featuring key economic data releases such as ISM Manufacturing and JOLTS, alongside company earnings updates from firms like Chagee Holdings, Rubik, Nio, Marvell Technology, Trip.com, NetApp, and a focus on Amazon's AI infrastructure monetization.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Consumer Discretionary",
+        "Industrials"
+      ],
+      "investorImpact": "Investors should monitor the upcoming economic data releases and corporate earnings updates to gauge market direction and assess sentiment around AI infrastructure spending and economic health.",
+      "reasoning": "The article outlines key market events, economic releases, and earnings for the upcoming week, providing valuable forward-looking context for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "4 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-11-29T23:49:19+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
+    },
+    {
+      "articleId": "c3adf412f04830a369ad6f0d89aabb17942608f0952311ad704d581132708a77",
+      "relevant": false,
+      "category": "REJECT",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "An article discussing advice from a psychiatrist on how to limit smartphone use among children at home to improve health and well-being outcomes.",
+      "assetClasses": [],
+      "geographies": [],
+      "sectors": [],
+      "investorImpact": "The article focuses on parenting and child psychiatry advice regarding smartphone usage, offering no material financial, market, or macroeconomic impact for investors.",
+      "reasoning": "Although classified under a lifestyle/consumer domain, the content is purely advice-oriented regarding parenting and child health, making it irrelevant for financial fund monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "publishedAtSgt": "2026-11-29T21:00:01+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-30T02:45:55+08:00"
+    },
+    {
+      "articleId": "ea8a58b124605934a682eecf5198acaac090f109c3d5c4af3663c6709f3d9eb5",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "K-beauty is experiencing a global boom driven by social media popularity, but investors are questioning its long-term growth potential due to potential tariff swings and fast-moving consumer trends.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "South Korea",
+        "Global"
+      ],
+      "sectors": [
+        "Consumer Goods",
+        "Retail",
+        "Beauty"
+      ],
+      "investorImpact": "Investors must weigh the high short-term growth and viral popularity of K-beauty against structural headwinds such as changing consumer trends and tariff volatility.",
+      "reasoning": "The article discusses investor sentiment and potential market headwinds for the K-beauty sector, making it relevant for market analysis and consumer sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "publishedAtSgt": "2026-11-29T14:00:02+08:00",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-29T16:53:09+08:00"
+    }
+  ]
+}
