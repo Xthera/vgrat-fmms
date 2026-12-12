@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-12T14:37:52+08:00",
+  "generatedAtSgt": "2026-12-13T07:13:40+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,101 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "4c70cdfb1d126ceb2428f97b6bb557531bcd2f00e5f7d8ee938269ef2d3960e6",
+      "source": "CNBC",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "publishedAtSgt": "2026-12-13T06:01:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The law provides full-year fiscal 2027 funding for the legislative branch, military construction and Veterans Affairs. It also includes temporary funding for most other federal agencies through March 19. The bill didn't include an amendment Democrats have called for, known as a continuing resolution, that would end funding for offensive military operations in Iran.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
+    },
+    {
+      "id": "9c7a323b962ef4a22c766f80adf26b4500fc1e149c7999bb7528f70b7a7185c1",
+      "source": "CNBC",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "publishedAtSgt": "2026-12-13T04:28:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam and meet with global leaders, including Chinese President Xi Jinping, during the 2026 G20 Leaders' Summit next week in Florida. and China over trade, tariffs, export controls, and other issues, including congressional hearings and investigations into chip giant Nvidia, its CEO Jensen Huang, and revelations that the Communist country has obtained advanced artificial intelligence chips made by the company.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
+    },
+    {
+      "id": "49ed60bd2df18d3964351a297527e0c5ebc8e83f961d703f5e27482337aa0188",
+      "source": "CNBC",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "publishedAtSgt": "2026-12-13T02:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The bull market may be showing signs of late-cycle behavior, according to Janus Henderson Investors' Michael Contopoulos. \"Yet, they upgraded their inflation forecast and their growth forecast. 'We're at a point now where there are no easy solutions.\" \"Fast Money\" trader Tim Seymour, founder and chief investment officer of Seymour Asset Management, is also concerned — suggesting the market backdrop shares similarities to prior tightening cycles.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
+    },
+    {
+      "id": "74e96addc41a5e7aa8ee8734f2ae963b9e1056cef4b096fed2e5a4281c4ecdbd",
+      "source": "CNBC",
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "publishedAtSgt": "2026-12-13T00:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "category": "MARKET",
+      "relevanceScore": 58,
+      "relevanceReason": "supporting_market_description",
+      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's head of short-term portfolio management. \"Investors just need to … find the opportunities that are out there for an environment which is not simply dictated by opportunities in the equity market.\" Schneider, who's behind the Pimco Enhanced Short Maturity Active Exchange-Traded Fund (MINT), said actively managed fixed income ETFs can help investors earn...",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
+    },
+    {
+      "id": "05c4c2f1fc3fd5eed1a4f6502da2d60968b7281920d5a3f40922797b920772fa",
+      "source": "CNBC",
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "publishedAtSgt": "2026-12-12T23:33:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stocks stumbled last week as mounting concerns about the financing of the artificial intelligence buildout and a more aggressive Federal Reserve rattled Wall Street. Jim stressed that lower tariffs and an end to the war with Iran would help address the underlying drivers of inflation, reducing the need for the Fed to curb demand at the expense of economic growth and employment.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-13T07:13:40+08:00"
+    },
+    {
+      "id": "d1eaa2eb664884acc4b18232a06c3e87422fca9bae3c47e97cd5c2f2a14f0420",
+      "source": "CNBC",
+      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "publishedAtSgt": "2026-12-12T22:07:16+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "CFRA Research's Cathy Seifert told the Journal, \"As that voting bloc dilutes, I think you're going to have shareholders' voices perhaps grow louder, and Berkshire is not going to be able to turn a blind eye to investor requests.\" In addition, the Journal said insiders worry investors will be tougher on Abel because Buffett's \"glittering returns and folksy meditations on investing and American business insulated the man and his company.\" The University of Delaware's Lawrence Cunningham told the...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-13T07:13:39+08:00"
+    },
     {
       "id": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
       "source": "CNBC",
@@ -1492,101 +1587,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "id": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
-      "source": "CNBC",
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Shares of activist investor Carl Icahn's company, Icahn Enterprises, cratered on Friday after a news report said creditors are meeting to discuss the firm's increasingly distressed debt. The stock dropped more than 30% at one point Friday and was last down almost 20%. Its 10% bond due in November 2029 had a yield to maturity of 27.56% on Thursday, according to FactSet.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "id": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
-      "source": "CNBC",
-      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Huang's clearance allowed him to access Department of Energy facilities, said Meeks, the ranking member of the House Foreign Affairs Committee. Huang is under fire over his relationship with a tech executive who is suspected of being a Chinese spy and whose company is under investigation for possibly diverting Nvidia's advanced artificial intelligence chips to China.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "id": "e08a573704263891fec003fc68875cc980b687251db5a19e661357768ea2026e",
-      "source": "CNBC",
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "publishedAtSgt": "2026-12-04T23:52:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 63,
-      "relevanceReason": "supporting_economic_description",
-      "summary": "economy unexpectedly shed jobs in November, countering signs of labor market stability ahead of a Federal Reserve meeting where the central bank is widely expected to raise interest rates, though the unemployment rate edged lower. A generally stable labor market has allowed the Fed to focus on inflation, which has run above the central bank's 2% target for some 5½ years.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
-    },
-    {
-      "id": "9b676768273dba6adce8adb6b86b0ea2513adb8371f67a3be7dbe257c9d44bfd",
-      "source": "CNBC",
-      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-      "publishedAtSgt": "2026-12-04T23:35:21+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Wealthy investors are feeling whiplash with the top custodians piling on restrictions, and the changes have left their financial advisors scrambling, waiting for the next boom to fall in the form of increased minimums, caps on leverage and potentially higher fees. AQR and Quantinno, prominent investment management firms in long-short strategies, are also creating commingled vehicles similar to hedge funds for investors, said Haley Schaffer, founder and managing partner at Waypoint West in San...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
-    },
-    {
-      "id": "b7fee35aa1c665b45ecc9b671864cf4fc7a26105d2385f019b9332402d4041a5",
-      "source": "CNBC",
-      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-      "publishedAtSgt": "2026-12-04T23:19:13+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The encryption scare is keeping assets from bitcoin to exposed stocks in the red, while Nvidia looks set to lead chipmakers lower after Jensen Huang's hearing created more uncertainty for the stock. The WSJ reports that, \"The November figure is nearly 20% lower than its internal outlook for the quarter, one of the people said.\" Chips stocks and neocloud group shares are falling in premarket trading on the report. Shares rallied on Thursday to close at $121.04, well above the IPO opening price.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
-    },
-    {
-      "id": "70fd24a528be1f6346ea57c972c8c96ba6bb746a051268ce05a532547ef42c94",
-      "source": "CNBC",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "publishedAtSgt": "2026-12-04T18:35:14+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Neoclouds and semiconductor stocks fell sharply in premarket trading on Friday after The Wall Street Journal reported that OpenAI is falling behind internal revenue targets for its fourth quarter. Markets have grown more concerned about financial metrics and revenues across the artificial intelligence trade, with OpenAI under pressure to justify its valuation to investors ahead of the possible 2027 market debut.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-05T00:06:48+08:00"
     }
   ]
 }
