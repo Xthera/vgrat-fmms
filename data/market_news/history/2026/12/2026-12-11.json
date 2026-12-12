@@ -5,6 +5,37 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "38cbc7c7b27e0893b0ae8352e19fc44bed8b0d1d2f17e1364730e547a70a1b2e",
+      "source": "CNBC",
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "publishedAtSgt": "2026-12-11T20:03:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"For private credit investors, higher rates are a double-edged sword,\" said Anant Kumar, global investment strategist at Benefit Street Partners. \"The floating-rate nature of the asset class means investors benefit from higher yields, but borrowers are facing the twin pressures of rising operating costs and higher interest bills.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:52+08:00"
+    },
+    {
+      "id": "b8ec3c3cd7e6e94f2a653c22e462a5a2c5c9835a838689c2da80fd1d1bb0c39a",
+      "source": "CNBC",
+      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+      "publishedAtSgt": "2026-12-11T19:51:30+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The tug of war between the AI trade and a hawkish Fed has investors spooked and is keeping any hopes of a Santa rally on the shelf for now. A series of catalysts is spurring on the selling pressure: - Tech trouble: The AI trade lies once again at the heart of the declines. - Analysis: Morgan Stanley's Martijn Rats says the investment bank's baseline forecast for oil in 2027 is that the market will return to surplus.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:52+08:00"
+    },
+    {
       "id": "f3a66bd010694248f23a55890f1dee8ae1ce69ccac0547f1a9a53a4cb3457500",
       "source": "CNBC",
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -264,6 +295,6 @@
       "collectedAtSgt": "2026-12-11T03:54:33+08:00"
     }
   ],
-  "articleCount": 16,
-  "updatedAtSgt": "2026-12-11T19:38:11+08:00"
+  "articleCount": 18,
+  "updatedAtSgt": "2026-12-12T14:37:52+08:00"
 }

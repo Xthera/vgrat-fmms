@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
+      "source": "CNBC",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "publishedAtSgt": "2026-12-12T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "One investor backing the clean energy tech sector is London-based early-stage venture capital firm Plural, whose partners include Taavet Hinrikus, co-founder of fintech company Wise, and Ian Hogarth, chair of the U.K. In November, Plural raised 1 billion euros for a fund backing frontier technology, with energy startups in four areas — storage, batteries, fuels and fusion — earmarked for investment.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:47+08:00"
+    },
+    {
+      "id": "bf873a581b915bfaa11dbadcaefbb41ebbea5bd7961933b72b2a1c8f2d72f0dd",
+      "source": "CNBC",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "publishedAtSgt": "2026-12-12T10:05:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The Senate late Friday passed a government funding bill, sending the legislation to President Donald Trump's desk and averting a shutdown with just a week to go in the 119th Congress. Scott eventually withdrew his hold, allowing the bill, which will extend most funding at current levels through March 19, to advance with just a few hours to go before the 11:59 p.m. Scott's move came after the Senate cleared a procedural hurdle earlier Friday on the government funding measure.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:44+08:00"
+    },
+    {
+      "id": "7905bb3dc0aba5d198c740a56465b32312a147fbbf8eca8de6a62162598f629b",
+      "source": "CNBC",
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "publishedAtSgt": "2026-12-12T04:23:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"We have actually adjusted our equipments, our weapons.\" Economic pressure Oil exports including products and petrochemicals represent about 40% of the Iranian state's revenues in normal times, Falakshahi said. Inflation in Iran has surged to nearly 80% and its economy is forecast to shrink by 7.6% this year, according to the International Monetary Fund.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:44+08:00"
+    },
+    {
+      "id": "191d058bbf0ef3f657e501c2a0847edbadaa20e5bcfdf73f78da7d2cfb859bb3",
+      "source": "CNBC",
+      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+      "publishedAtSgt": "2026-12-12T04:15:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "By recent standards, Friday's session was a calm one. The trade appears to be a hedge against a super spike in the VIX. \"It's an opening VIX trade that looks like a calendar long February, short March,\" Kochuba said in a call.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:48+08:00"
+    },
+    {
+      "id": "6fab978243e79433ac5b4519a5e91bbad0763a19f6ddd2f7aec0b4bd8e70571f",
+      "source": "CNBC",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "publishedAtSgt": "2026-12-12T03:52:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "\"At best inflation progress has stalled out,\" Goolsbee said in a question-and-answer session at the Chicago Fed's 40th Annual Economic Outlook Symposium. \"In an environment like that, the Fed's job by law is to bring and restore price stability, and that's why I supported the rate increase.\" Specifically, Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:44+08:00"
+    },
+    {
+      "id": "a5a35ed1f56e0ff391d2288f3d1f2c2d15efdd88305d5e949a62176cfb4665e5",
+      "source": "CNBC",
+      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "publishedAtSgt": "2026-12-12T03:21:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "But with the market now on edge about AI valuations, and with interest rates rising and a 10-year Treasury near 5%, it's not surprising that investors are more skeptical about growth stocks and value is more in vogue. The magnitude of the reversal between the two approaches to stock investing has been so sharp that value stocks are now trading at a P/E premium to growth stocks, as measured by the one-year forward price-to-earnings ratio.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:47+08:00"
+    },
+    {
+      "id": "63fba972adf7b6e334a67eefc3446492ff11c0b1a608c502d0373139b267b0f4",
+      "source": "CNBC",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "publishedAtSgt": "2026-12-12T01:05:55+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Anthropic co-founder Tom Brown on Friday announced he would donate company shares to Trump Accounts, joining the list of billionaires who have pledged support of the investment accounts for kids. \"My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country,\" Brown said in an X post. Shares of donated stock must be held for at least five years.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-12T14:37:46+08:00"
+    }
+  ],
+  "articleCount": 7,
+  "updatedAtSgt": "2026-12-12T14:37:48+08:00"
+}
