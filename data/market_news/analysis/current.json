@@ -1,10 +1,104 @@
 {
-  "generatedAtSgt": "2026-12-13T07:29:38.732219+08:00",
+  "generatedAtSgt": "2026-12-13T22:48:33.804191+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 166,
+  "articleCount": 170,
   "analyses": [
+    {
+      "articleId": "30df53ce35c266a421e7dd373fecf6359c78a6a7ffb38eb863cef4de661b8d6b",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Three oil tankers struck naval mines and caught fire in the Strait of Hormuz according to Iran's Islamic Revolutionary Guard Corps Navy, contradicting previous expectations of a market surplus and posing a severe threat to global energy supplies.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Iran",
+        "Middle East",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Transportation"
+      ],
+      "investorImpact": "Investors in energy, oil and gas, and shipping sectors should expect immediate volatility and potential upward spikes in oil prices due to supply disruption risks in a critical global chokepoint.",
+      "reasoning": "Classified as GEOPOLITICAL due to military-related incidents in the Strait of Hormuz directly impacting oil shipping lanes and global energy market fundamentals.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "publishedAtSgt": "2026-12-13T21:40:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
+    {
+      "articleId": "f9c650d4fad43f8b583149aa39c1a39282f868e288191e6f6dfbf7d8ae0d2f9f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Multi-strategy hedge funds provided early signals regarding the rapid repricing of risk and the unwinding of crowded positions, particularly in technology and AI-related stocks in the 2026 stock market.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors should note that multi-strategy hedge fund repositioning and the unwinding of crowded trades indicate heightened volatility and risk repricing in technology and AI sectors, requiring careful portfolio risk management.",
+      "reasoning": "The article details significant market shifts involving hedge funds unwinding crowded positions in tech and AI, providing valuable insights into risk repricing that directly impacts institutional portfolio management.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "publishedAtSgt": "2026-12-13T21:37:55+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
+    {
+      "articleId": "cd4302168a7d22dc691410b666c48dc7c0a25885d2e4bd21027a6ebd3436b1c8",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "BP is preparing for a major strategy day and investor event led by CEO Meg O'Neill, where the company is expected to outline its capital allocation plans and long-term vision following an industry windfall tied to the Iran war and a recent shift back toward its core oil and gas business.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global",
+        "United Kingdom",
+        "Middle East"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Investors in BP and the broader energy sector will gain insight into capital allocation strategies, potential buybacks, and how the company plans to utilize windfall profits resulting from the Iran war.",
+      "reasoning": "The article discusses major strategic shifts and capital allocation updates for a primary global energy company, making it highly relevant for market and fund monitoring within the energy sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "publishedAtSgt": "2026-12-13T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
     {
       "articleId": "4c70cdfb1d126ceb2428f97b6bb557531bcd2f00e5f7d8ee938269ef2d3960e6",
       "relevant": true,
@@ -183,6 +277,36 @@
       "collectorRelevanceScore": 57,
       "collectorRelevanceReason": "supporting_market_description",
       "collectedAtSgt": "2026-12-13T07:13:39+08:00"
+    },
+    {
+      "articleId": "82574e5c239d5543deb4f4bd3e087828f683871da2cebdc2469b967499a1f1c8",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "According to the latest CNBC All-America Economic Survey, seventy-three percent of participants disapproved of Trump's handling of inflation and the cost of living, while only 24% approved. This reflects ongoing public dissatisfaction amid persistent price growth above targets set by monetary policymakers.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Consumer Staples"
+      ],
+      "investorImpact": "High public dissatisfaction regarding inflation can influence consumer sentiment, spending behaviors, and political pressure on economic policy, which ultimately affects broader equity and fixed income market trends.",
+      "reasoning": "The article is classified under ECONOMIC as it discusses inflation, cost of living, and public sentiment metrics tracked via a major economic survey. Sentiment is NEGATIVE due to high disapproval ratings on inflation handling, and it is relevant for fund monitoring as consumer price trends and public sentiment drive monetary policy expectations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "publishedAtSgt": "2026-12-12T21:01:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
     },
     {
       "articleId": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
