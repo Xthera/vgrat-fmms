@@ -35,6 +35,21 @@
       "collectedAtSgt": "2026-12-13T07:13:39+08:00"
     },
     {
+      "id": "82574e5c239d5543deb4f4bd3e087828f683871da2cebdc2469b967499a1f1c8",
+      "source": "CNBC",
+      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "publishedAtSgt": "2026-12-12T21:01:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Seventy-three perfent of the participants in the latest CNBC All-America Economic Survey said they disapproved of Trump's handling of inflation and the cost of living, compared with 24% who said they approved. The survey comes on the heels of Trump's recent efforts to downplay inflation — and data showing that the annual pace of price growth remains well above what monetary policymakers deem healthy for the economy.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
+    {
       "id": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
       "source": "CNBC",
       "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
@@ -145,6 +160,6 @@
       "collectedAtSgt": "2026-12-12T14:37:46+08:00"
     }
   ],
-  "articleCount": 9,
-  "updatedAtSgt": "2026-12-13T07:13:40+08:00"
+  "articleCount": 10,
+  "updatedAtSgt": "2026-12-13T22:32:45+08:00"
 }

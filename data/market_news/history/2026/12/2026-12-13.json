@@ -5,6 +5,54 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "30df53ce35c266a421e7dd373fecf6359c78a6a7ffb38eb863cef4de661b8d6b",
+      "source": "CNBC",
+      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "publishedAtSgt": "2026-12-13T21:40:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Three oil tankers struck naval mines and caught fire in the Strait of Hormuz, Iran's Islamic Revolutionary Guard Corps Navy said Sunday, adding that the U.S. It reflects a marked shift in tone from the global energy watchdog, which projected just last month that the oil market would return to surplus in the fourth quarter as Gulf exports recovered faster than demand.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
+    {
+      "id": "f9c650d4fad43f8b583149aa39c1a39282f868e288191e6f6dfbf7d8ae0d2f9f",
+      "source": "CNBC",
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "publishedAtSgt": "2026-12-13T21:37:55+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Known as multi-strategy hedge funds, these managers bring together multiple investment teams under one large platform, allowing different groups to pursue different strategies while sharing capital, technology, trading infrastructure and risk management. \"That's what crowded positions being unwound looks like,\" Caplis said, particularly in technology and AI-related stocks.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
+    {
+      "id": "cd4302168a7d22dc691410b666c48dc7c0a25885d2e4bd21027a6ebd3436b1c8",
+      "source": "CNBC",
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "publishedAtSgt": "2026-12-13T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "British oil major BP is poised to lay out its longer-term strategy next week, with analysts and investors closely monitoring the firm's capital allocation plans following a 2026 industry windfall amid the Iran war. The investor event will also mark CEO Meg O'Neill's first major opportunity to outline her long-term vision for the company, having taken the reins at a time when BP is pivoting back toward its core business of oil and gas.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
+    },
+    {
       "id": "4c70cdfb1d126ceb2428f97b6bb557531bcd2f00e5f7d8ee938269ef2d3960e6",
       "source": "CNBC",
       "title": "Trump signs funding bill to avoid government shutdown",
@@ -70,6 +118,6 @@
       "collectedAtSgt": "2026-12-13T07:13:35+08:00"
     }
   ],
-  "articleCount": 4,
-  "updatedAtSgt": "2026-12-13T07:13:35+08:00"
+  "articleCount": 7,
+  "updatedAtSgt": "2026-12-13T22:32:45+08:00"
 }
