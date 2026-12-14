@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
+      "source": "CNBC",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+      "publishedAtSgt": "2026-12-14T14:28:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC. The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak. Still, if Nvidia's revenue growth slows to between 55% and 60% in 2027 and holds at 20% to 25% in 2028, he said the stock could offer an opportunity for investors with a two-year horizon.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "3b3f051d82f1ec89baaf0fdfda48e215a7c68af99466afdcd7707234ac0e0657",
+      "source": "CNBC",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "publishedAtSgt": "2026-12-14T14:27:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "On Saturday, Canada and India finalized a trade deal that will \"eliminate or reduce tariff and non-tariff barriers on over 95% of trade\" and would double bilateral trade between the two countries to 70 billion Canadian dollars ($48.6 billion) by 2030, the office of the Prime Minister of Canada said in a statement.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "ef28d94dd0a969c177b5879e4ce3355e9ae7280f9e32bfd8e88fefcba756292f",
+      "source": "CNBC",
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "publishedAtSgt": "2026-12-14T11:13:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "and Vietnam are due to sign a trade agreement. President Donald Trump and Vietnamese President To Lam are expected to sign a trade agreement on Monday at the Group of 20 summit in Doral, Florida. Trade Representative Jamieson Greer told Fox News Sunday, saying the deal would create a \"great new market for the United States.\" In November, Greer's office proposed tariffs of up to 35% on Vietnamese imports, with some exemptions, and said it would consider a lower rate of 20% if a trade agreement...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "c9ebe8732d59100dbf7e885a7c1b07c40c9c66b8de77881ade03f78266bcd3bf",
+      "source": "CNBC",
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "publishedAtSgt": "2026-12-14T07:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Lee made a direct appeal to investors that South Korea could overcome its longstanding valuation discount and build a capital market that surpasses those of other advanced economies. Lee's appeal to investors also comes as the country gains ever more importance in the ongoing AI boom, mainly due to its two chip heavyweights, Samsung Electronics and SK Hynix. South Korea's economy has also posted outsized growth in 2026, powered by exports of semiconductor chips and equipment.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "850d8720409ff212e34ce641adddb61556c103aa8a5c0e1b8bc32658ec9b14ae",
+      "source": "CNBC",
+      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "publishedAtSgt": "2026-12-14T01:35:20+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "central bank will step in to save the day with easier monetary policy in the event of a severe market downturn — even if it means temporarily turning away from its war on inflation. Federal Reserve Chair Kevin Warsh got rid of it elegantly and decisively on Wednesday, after the central bank announced a quarter-percentage point interest rate hike. He was priding himself on spreading the pain coming to the economy and the stock market to include the wealthy, too.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:40+08:00"
+    }
+  ],
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-14T14:33:40+08:00"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-13T22:32:45+08:00",
+  "generatedAtSgt": "2026-12-14T14:33:44+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,101 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
+      "source": "CNBC",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+      "publishedAtSgt": "2026-12-14T14:28:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Nvidia could help the Philadelphia Semiconductor Index find a bottom by cutting its revenue forecast, Aadil Ebrahim, head of equities at Klay Group, told CNBC. The SOX index, a barometer for chip stocks, closed Friday about 37% below its June 22 peak. Still, if Nvidia's revenue growth slows to between 55% and 60% in 2027 and holds at 20% to 25% in 2028, he said the stock could offer an opportunity for investors with a two-year horizon.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "3b3f051d82f1ec89baaf0fdfda48e215a7c68af99466afdcd7707234ac0e0657",
+      "source": "CNBC",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "publishedAtSgt": "2026-12-14T14:27:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "On Saturday, Canada and India finalized a trade deal that will \"eliminate or reduce tariff and non-tariff barriers on over 95% of trade\" and would double bilateral trade between the two countries to 70 billion Canadian dollars ($48.6 billion) by 2030, the office of the Prime Minister of Canada said in a statement.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "ef28d94dd0a969c177b5879e4ce3355e9ae7280f9e32bfd8e88fefcba756292f",
+      "source": "CNBC",
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "publishedAtSgt": "2026-12-14T11:13:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "and Vietnam are due to sign a trade agreement. President Donald Trump and Vietnamese President To Lam are expected to sign a trade agreement on Monday at the Group of 20 summit in Doral, Florida. Trade Representative Jamieson Greer told Fox News Sunday, saying the deal would create a \"great new market for the United States.\" In November, Greer's office proposed tariffs of up to 35% on Vietnamese imports, with some exemptions, and said it would consider a lower rate of 20% if a trade agreement...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "c9ebe8732d59100dbf7e885a7c1b07c40c9c66b8de77881ade03f78266bcd3bf",
+      "source": "CNBC",
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "publishedAtSgt": "2026-12-14T07:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Lee made a direct appeal to investors that South Korea could overcome its longstanding valuation discount and build a capital market that surpasses those of other advanced economies. Lee's appeal to investors also comes as the country gains ever more importance in the ongoing AI boom, mainly due to its two chip heavyweights, Samsung Electronics and SK Hynix. South Korea's economy has also posted outsized growth in 2026, powered by exports of semiconductor chips and equipment.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "id": "850d8720409ff212e34ce641adddb61556c103aa8a5c0e1b8bc32658ec9b14ae",
+      "source": "CNBC",
+      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "publishedAtSgt": "2026-12-14T01:35:20+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "central bank will step in to save the day with easier monetary policy in the event of a severe market downturn — even if it means temporarily turning away from its war on inflation. Federal Reserve Chair Kevin Warsh got rid of it elegantly and decisively on Wednesday, after the central bank announced a quarter-percentage point interest rate hike. He was priding himself on spreading the pain coming to the economy and the stock market to include the wealthy, too.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:40+08:00"
+    },
+    {
+      "id": "43c4de7fa47cb40856cad45d1168f3bb65ada804adc02891895e5fec2524b255",
+      "source": "CNBC",
+      "title": "4 big things we're watching in the stock market this week",
+      "publishedAtSgt": "2026-12-13T23:40:54+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Wall Street's already shaken confidence in the AI trade will face two more tests next week. That's key to our understanding of whether Micron shares are as cheap as they appear, or whether the stock's low valuation reflects earnings taking a hit following the AI spending boom we expect to see in 2027.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:44+08:00"
+    },
     {
       "id": "30df53ce35c266a421e7dd373fecf6359c78a6a7ffb38eb863cef4de661b8d6b",
       "source": "CNBC",
@@ -1497,99 +1592,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-07T02:47:05+08:00"
-    },
-    {
-      "id": "da8eecd665c90b9ceadf4e15ebd0ed2d17f24dd0b1f7830b61ec256ccc737e0a",
-      "source": "CNBC",
-      "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-      "publishedAtSgt": "2026-12-06T21:50:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "A temporary tax break that had the lofty goal of unleashing investment into economically distressed communities gets a permanent successor on Jan. That credit gives investors a tax credit worth 39% of their investment over seven years for backing businesses in low-income communities.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
-    },
-    {
-      "id": "687165f4181950f15793f2fd8f86622264f955a81812a47f6941db05ef8393b9",
-      "source": "CNBC",
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "publishedAtSgt": "2026-12-06T05:18:36+08:00",
-      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "With CEO Jensen Huang recently reinstated after resigning over reports of an affair with a suspected Chinese spy, and multiple contentious hearings that drew bipartisan reproach in Congress, the missed 10-Q deadline added to investors' increasingly critical view of the once-celebrated technology company. Nvidia has long been regarded as a pillar of the global artificial intelligence trade, which has faltered over the past few months but has been showing early signs of a rebound.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-06T09:02:38+08:00"
-    },
-    {
-      "id": "c1ff3c2c3f632b1dc99c205d8017fd2e291e70b100f4c26930d5c5a454b7d4cd",
-      "source": "CNBC",
-      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "publishedAtSgt": "2026-12-06T03:16:29+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "It was also the latest test for the AI trade, with big tech companies and the government warning that AI is getting so sophisticated that businesses need to update their encryption standards immediately. Throw in Salesforce on Wednesday evening giving \"Saaspocolypse\" AI-eating-software bears the ammunition needed to regain control of the stock and Friday's shockingly weaker-than-expected report on the health of the nation's labor market — 6,000 nonfarm payrolls lost in November vs.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-06T09:02:38+08:00"
-    },
-    {
-      "id": "1b684c194c4beb325a886cc7bdc17e1d51803351d2e77636d9eb3a24d059fcc6",
-      "source": "CNBC",
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "publishedAtSgt": "2026-12-06T00:58:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "These are just three examples of projects that have been delayed — and in some cases canceled — because of what many in the energy industry say was a permitting landscape with too much red tape, uncertain timelines and ballooning expenses. Building a 'modern energy economy' \"BAAJA in many ways is the most transformative piece of pro-energy legislation that we've seen in a generation, and it is poised to unleash investment across the entire value chain to meet the demands of the future,\" said...",
-      "feeds": [
-        "latest",
-        "finance",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-06T02:49:51+08:00"
-    },
-    {
-      "id": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
-      "source": "CNBC",
-      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
-      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar \"billions and billions\" of dollars, Energy Minister Saad Sherida Al Kaabi told CNBC on Saturday, as the Gulf state's liquefied natural gas industry continues to recover from missile strikes on key energy infrastructure amid the Iran war.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-06T02:49:54+08:00"
-    },
-    {
-      "id": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
-      "source": "CNBC",
-      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "publishedAtSgt": "2026-12-05T05:42:58+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-      "category": "MARKET",
-      "relevanceScore": 94,
-      "relevanceReason": "strong_market_title",
-      "summary": "Yields have jumped from about 6% to 8% this year, according to the ICE BofA US High Yield Index. About 8% of the iShares Broad USD High Yield Corporate Bond ETF sits in CCC, lower rated and unrated debt issues. For instance, the Angel Oak High Yield Opportunities ETF has generated a 1.29% total return so far this year compared to the iShares Broad USD High Yield Corporate Bond ETF total return of 0.33%.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
     }
   ]
 }

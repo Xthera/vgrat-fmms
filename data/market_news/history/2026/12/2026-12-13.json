@@ -5,6 +5,21 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "43c4de7fa47cb40856cad45d1168f3bb65ada804adc02891895e5fec2524b255",
+      "source": "CNBC",
+      "title": "4 big things we're watching in the stock market this week",
+      "publishedAtSgt": "2026-12-13T23:40:54+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Wall Street's already shaken confidence in the AI trade will face two more tests next week. That's key to our understanding of whether Micron shares are as cheap as they appear, or whether the stock's low valuation reflects earnings taking a hit following the AI spending boom we expect to see in 2027.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-14T14:33:44+08:00"
+    },
+    {
       "id": "30df53ce35c266a421e7dd373fecf6359c78a6a7ffb38eb863cef4de661b8d6b",
       "source": "CNBC",
       "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
@@ -118,6 +133,6 @@
       "collectedAtSgt": "2026-12-13T07:13:35+08:00"
     }
   ],
-  "articleCount": 7,
-  "updatedAtSgt": "2026-12-13T22:32:45+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-14T14:33:44+08:00"
 }
