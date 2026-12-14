@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 7,
+  "analyses": [
+    {
+      "articleId": "a4af091e3b8e2d675de1bf64c8fbd690b0a1bc3ec6d298933ff78250524269be",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Anthropic CEO Dario Amodei announced a delay in the pretraining of their next AI model until January in a safety post outlining five principles for potential AI legislation as Democrats prepare to take control of Congress.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "The delay in model pretraining and proposed safety standards reflect ongoing regulatory and development considerations in the AI sector, which could impact tech investments and development timelines.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on artificial intelligence development timelines and regulatory safety principles proposed by Anthropic's CEO. It is relevant for fund monitoring as regulatory and development shifts affect AI sector valuations and strategies.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "publishedAtSgt": "2026-11-30T23:32:44+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "articleId": "53df87a44b46bff26fc6e772ff0b37906fcdf1f4e8ce5ee3fb5c3d23a95f3c89",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields rose on the final trading day of November as investors returned from the holiday-shortened weekend and prepared for a heavy slate of upcoming U.S. economic data, including the ISM Manufacturing PMI and Friday's nonfarm payrolls and unemployment report.",
+      "assetClasses": [
+        "Fixed Income",
+        "Treasuries"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Government",
+        "Macroeconomics"
+      ],
+      "investorImpact": "Investors are positioning themselves ahead of critical U.S. labor market and manufacturing data releases, which will likely drive near-term fixed income yields and broader market volatility.",
+      "reasoning": "The article is classified as ECONOMIC because it focuses on Treasury yield movements and anticipation of key macroeconomic indicators like nonfarm payrolls and ISM Manufacturing PMI. It is important for monitoring market conditions ahead of major data releases.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields rise on final November trading day as markets await jobs data",
+      "publishedAtSgt": "2026-11-30T23:07:49+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-11-30T23:46:00+08:00"
+    },
+    {
+      "articleId": "9d5a177f8a9f4405cba291aaf9246b57eb6e41b62cc6a301992cb62904cc8662",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Oil prices are heading for their first monthly decline since June following disagreements at the OPEC+ meeting over the weekend, despite ongoing geopolitical disruptions in the Middle East.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The decline in oil prices affects energy sector profitability and broad commodity allocations, while signaling potential supply shifts as OPEC+ rifts emerge.",
+      "reasoning": "Classified as MARKET due to direct focus on oil price movements and commodity performance driven by OPEC+ dynamics, impacting energy asset classes and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "publishedAtSgt": "2026-11-30T22:40:45+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "articleId": "846e4642a5bfa881e102133c9fba307c6dfcc674bd3c7d3fb667edc3566c23f2",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Technology stocks are driving gains in global equity markets, but upcoming congressional testimony by Nvidia CEO Jensen Huang introduces uncertainty and potential volatility into the broader artificial intelligence trade.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors in technology and AI-related stocks face potential volatility as regulatory scrutiny and congressional hearings for key industry leaders could impact market sentiment and valuations.",
+      "reasoning": "The article is classified under TECHNOLOGY and MIXED sentiment because while current tech stocks are performing well, the impending regulatory testimony creates uncertainty for the AI trade. It is highly important for monitoring tech sector exposure and fund risk management.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "publishedAtSgt": "2026-11-30T19:54:51+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-30T23:46:00+08:00"
+    },
+    {
+      "articleId": "caa21330134c20c15a085ce48b6fb38811b915ceed3f51041d79548eadedd473",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "India's economy expanded by 7.9% in the second quarter, driven by higher export growth despite subdued government consumption. This strong growth provides room for the central bank to hike interest rates to address persistent inflation.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "India"
+      ],
+      "sectors": [
+        "Macroeconomy",
+        "Exports"
+      ],
+      "investorImpact": "Strong GDP growth signals a robust economy, but expectations of a central bank rate hike to combat inflation could impact domestic equities and raise borrowing costs, while also influencing currency stability.",
+      "reasoning": "Classified as ECONOMIC because it details national GDP growth figures, inflation pressures, and potential monetary policy changes. It is important for investors with exposure to emerging markets and India specifically.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "publishedAtSgt": "2026-11-30T19:06:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "articleId": "87c786216f91f215836ea80ae2f07c3a2db644d176cf30c400e2d8d3fad275cd",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Iran's Revolutionary Guard Corps claims a third tanker has struck a naval mine in the Strait of Hormuz, following previous tanker incidents and Houthi attacks that damaged Saudi Arabia's Public Investment Fund headquarters.",
+      "assetClasses": [
+        "Commodities",
+        "Energy",
+        "Equities"
+      ],
+      "geographies": [
+        "Middle East",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Shipping"
+      ],
+      "investorImpact": "The ongoing incidents in the Strait of Hormuz and attacks affecting Saudi infrastructure threaten critical global energy supply routes, likely driving up oil prices and increasing volatility in energy and shipping sectors.",
+      "reasoning": "Classified as GEOPOLITICAL and HIGH importance because threats to shipping in the Strait of Hormuz directly impact global energy markets, oil supply security, and regional stability.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "publishedAtSgt": "2026-11-30T18:58:32+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    },
+    {
+      "articleId": "1c200dc5cdc2785529d655e1035e411512b27e3d104807cf82f9c783ba5441d5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Bank of Japan Governor Kazuo Ueda stated that monthly core inflation in Japan could exceed 3% toward the end of the financial year ending March 2027, driven by high producer price index levels, AI-related demand, oil prices, and yen depreciation. This commentary raises expectations for future interest rate hikes.",
+      "assetClasses": [
+        "Currencies",
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "Japan"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Rising rate expectations from the Bank of Japan could lead to further yen appreciation and shifts in Japanese fixed income and equity markets, impacting global carry trades and international portfolios exposed to Japan.",
+      "reasoning": "The article discusses critical monetary policy shifts and inflation projections from the Bank of Japan governor, making it highly significant for macroeconomic monitoring and currency/interest rate positioning.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "publishedAtSgt": "2026-11-30T14:43:14+08:00",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-11-30T23:45:59+08:00"
+    }
+  ]
+}
