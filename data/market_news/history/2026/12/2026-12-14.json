@@ -5,6 +5,119 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "c9217352e31aa6141730a967dc83e97c8908a1c62810a9f7780692a6729b69d0",
+      "source": "CNBC",
+      "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+      "publishedAtSgt": "2026-12-14T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The British government has sanctioned Russia's FSB domestic intelligence service, saying it \"almost certainly\" carried out a cyberattack against the country's energy sector in June. The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" U.K. It added that it believed the same unit is responsible for an attack on Poland's energy grid in Dec.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:02+08:00"
+    },
+    {
+      "id": "64735baf4ba8eeb18e3606d257d864cd2620565622321d151ec90a7ea57000a1",
+      "source": "CNBC",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "publishedAtSgt": "2026-12-14T22:35:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert, JPMorgan Chase global head of mergers and acquisitions, told CNBC. Steep growth assumptions baked into AI company valuations mean that a moderation in expected growth can spark stock routs, Bouckaert said. \"But the second- and third-order effects could be very positive for economic growth.\" Just as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.",
+      "feeds": [
+        "latest",
+        "business",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "id": "b9a1eb9e17e00d6d66812307498c67f0ce8e0222bf9b4b44360574b9a7614b3b",
+      "source": "CNBC",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "publishedAtSgt": "2026-12-14T22:32:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "legislation called the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, which is intended to slow China's development of AI chips. Those machines are crucial to TSMC's manufacturing of Nvidia's AI chips. \"The MATCH Act would stop the flow of advanced semiconductor manufacturing equipment that China desperately needs to build up their own chip industry,\" Democratic Leader Chuck Schumer, co-sponsor of the legislation, said in April.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "id": "88af9587b1d3baab60bf9e687a49c73557f6323a0b909a057a44ca6529187850",
+      "source": "CNBC",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "publishedAtSgt": "2026-12-14T22:31:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Louis Fed President Alberto Musalem said Monday he expects additional interest rate hikes will be necessary to get inflation back down to the central bank's goal. It was the second such move since September for a central bank that has missed its 2% inflation target for more than 5½ years running.",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "id": "64e1fa9d1828f016291472a70efef568de29b8fb2d24b50134204a5d74ce90a8",
+      "source": "CNBC",
+      "title": "Oracle and Anthropic divide the tech trade",
+      "publishedAtSgt": "2026-12-14T19:49:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Here are the latest developments: - On the agenda: The White House said the summit will see President Trump urge G20 leaders to adopt \"pro-growth principles and spark economic prosperity in their own countries.\" - China: The Mar-a-Lago event will mark the fourth meeting this year between President Trump and Xi Jinping.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "id": "d4e1b2ee53ce07c8737f3e13e4f45f51faa981f3225a36fd9c5cbf38950f81d5",
+      "source": "CNBC",
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "publishedAtSgt": "2026-12-14T19:07:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "India's retail inflation rose to 6.17% in November from 6.09% in October, just days after the country's central bank raised benchmark interest rates by a higher-than-expected 50 basis points to curb inflation. The central bank earlier this month revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\" It expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter.",
+      "feeds": [
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "id": "e09b9bafdaf3a42f5f0a62ee2eeaf3cd157c2b07bc16a33ca72c72479927ac9e",
+      "source": "CNBC",
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+      "publishedAtSgt": "2026-12-14T18:45:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "But three major risks that could topple the model — falling loan values, slower annuity sales, and tighter rules requiring insurers to hold larger capital cushions — are already starting to happen, according to Altana Wealth founder and Chief Investment Officer Lee Robinson. The firm has also bought put options on AI and private equity stocks, he said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:59+08:00"
+    },
+    {
       "id": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
       "source": "CNBC",
       "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
@@ -85,6 +198,6 @@
       "collectedAtSgt": "2026-12-14T14:33:40+08:00"
     }
   ],
-  "articleCount": 5,
-  "updatedAtSgt": "2026-12-14T14:33:40+08:00"
+  "articleCount": 12,
+  "updatedAtSgt": "2026-12-15T11:51:02+08:00"
 }

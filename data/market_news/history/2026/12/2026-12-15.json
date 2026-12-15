@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "d60b5cc041c6ecd3acb4441e08063fe7e7bbb47602ae22222d8404a55c3f3566",
+      "source": "CNBC",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "publishedAtSgt": "2026-12-15T11:30:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected across various portions of the world's second largest economy. Retail sales and industrial production also missed expectations, posting growth of 0.5% and 4.6% respectively.",
+      "feeds": [
+        "latest",
+        "finance",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "id": "8a949cb400e5bb68a7ac3234917084bd6d4c5fad8f9a35fe40e6bf0818540a78",
+      "source": "CNBC",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "publishedAtSgt": "2026-12-15T07:51:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Adjusted earnings per share in the quarter benefited from a $2.7 billion pre-tax gain on the sale of Oracle's stake in chip company Ampere to SoftBank Group. For the current period, Oracle called for annual revenue growth of 36% to 40%, which would equal sales of about $23.72 billion at the midpoint of the range, topping the $23.35 billion average analyst estimate, according to LSEG.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "id": "bf73716d504a19b19a72f92c902fa75ad94b61a2265608e42f402642f73710c1",
+      "source": "CNBC",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "publishedAtSgt": "2026-12-15T07:41:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "In its annual report to Congress last month, the U.S.-China Economic and Security Review Commission warned that \"China's dominance in processing and refining several critical minerals and rare earth elements creates upstream vulnerabilities throughout the AI technology stack for the United States and its allies and partners.\" \"Beijing has demonstrated its willingness to leverage this position through export restrictions, raising the risk that it could disrupt U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
+    },
+    {
+      "id": "1ea4baec4a43f177383aa8457171eb81a576c76a4734422fa77ea02e45530b3f",
+      "source": "CNBC",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "publishedAtSgt": "2026-12-15T07:41:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Just as Goldilocks rejected bowls of porridge that were too hot or too cold in the classic fairy tale, professional investors are shunning stocks at both extremes of the valuation spectrum in search of something that's just right. \"The portfolio managers of this world don't want to roll the dice on perfection.\" At the other end of the spectrum are stocks that have become too cold for investors, including memory chipmaker Micron Technology and AI chip giant Nvidia.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:53+08:00"
+    },
+    {
+      "id": "2247c67ce723be03db33ab3fb69bd3e33bf71650ac2c67b553f473115eca36cd",
+      "source": "CNBC",
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+      "publishedAtSgt": "2026-12-15T07:29:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "Trump Media & Technology Group shares closed down about 4% Monday. \"Developing new technology takes sustained investment ahead of revenue,\" TAE said in a statement to CNBC. Demand from AI data centers has helped fuel investment, with fusion companies raising a record $4.48 billion in the 12 months through July, according to the Fusion Industry Association.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "id": "51c98084b397518eca4903be2aedb748d629295e25613e5b73988c06540c786b",
+      "source": "CNBC",
+      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "publishedAtSgt": "2026-12-15T05:28:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "But not all of these projects are actually going to get built, said Joshua Rhodes, a research scientist at the University of Texas at Austin and a founding partner at the energy consulting firm IdeaSmiths. We're not going to triple that in five years or six years.\" Even if two-thirds of the project do not come to fruition, Texas will face faster electricity demand growth than it has in a long time, Rhodes said.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
+    },
+    {
+      "id": "1df5d9ea1a0037c3f9dd931f59cf3963c430ff0408f66e8b904a765c0ad42df1",
+      "source": "CNBC",
+      "title": "Treasury yields slide as equities fall again to start the week",
+      "publishedAtSgt": "2026-12-15T05:05:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "The yield on the 30-year bond was down more than 3 basis points at 5.234%. stock market was rocked by concerns about the future of the data center buildout and the prospect of more interest rate hikes by the Federal Reserve in the new year. The central bank also raised its median end-2027 projection from 4.15% to 4.6% in September as the Fed looks to bring inflation back closer to the 2% mark.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:55+08:00"
+    },
+    {
+      "id": "0b758d3805fd4eab879a99f1a7ed4b62548e6821113b1efe3c069b6c5b2d8ee1",
+      "source": "CNBC",
+      "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+      "publishedAtSgt": "2026-12-15T03:47:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "If you can't tolerate the wild swings coming out of the artificial intelligence complex, maybe it's time to look at something decidedly unsexy and maybe downright boring. But rather than chasing the stock after its recent bounce off the autumn lows, a cash-covered put write lets us harvest a ~1.6% yield over the next month, which annualizes to more than 18% relative to the stock price, and more than 19% relative to the short strike.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
+    },
+    {
+      "id": "8f6850462de2d57935633593c4b27ab21535f3bb1768cc4497b77982875881a4",
+      "source": "CNBC",
+      "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+      "publishedAtSgt": "2026-12-15T03:34:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oracle shares are catching a last-minute bid ahead of earnings, rallying 5% Monday. When traders sell calls, they are making a neutral-to-moderately bearish bet on a stock. Market-makers are pricing a 12% move for the hyperscaler attached to some of the biggest AI players, including Nvidia and OpenAI, about on par with the stock's median 11% reaction to earnings over the past two years, according to Cboe LiveVol data.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
+    },
+    {
+      "id": "5b104ef25e2c77aa52941fe797c70cf45042568e3d3794a324dcbd2bf965ec27",
+      "source": "CNBC",
+      "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "publishedAtSgt": "2026-12-15T02:18:13+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The reason that cryptography and encryption are getting all this attention at the highest levels of government and the most important technology companies in the world is that AI has become more capable of solving the kind of complex math that was believed to be achievable only when quantum computers became a thing years and years down the line.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
+    },
+    {
+      "id": "90034f37389765fe62d24d5b1da26e8037de41e39c907a6b0c5a4d86c4531ffc",
+      "source": "CNBC",
+      "title": "Jim Cramer says these are two stocks to buy for your kids",
+      "publishedAtSgt": "2026-12-15T00:57:26+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stocks rallied earlier Monday as investors moved back into technology stocks following a bruising week . (After the Morning Meeting was recorded, Wall Street turned lower.) Concerns about financing the AI data center buildout and the Federal Reserve's projection of at least two more interest rate hikes next year weighed heavily on equities last week.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
+    }
+  ],
+  "articleCount": 11,
+  "updatedAtSgt": "2026-12-15T11:50:55+08:00"
+}

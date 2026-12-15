@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-14T14:33:44+08:00",
+  "generatedAtSgt": "2026-12-15T11:51:02+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,292 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "d60b5cc041c6ecd3acb4441e08063fe7e7bbb47602ae22222d8404a55c3f3566",
+      "source": "CNBC",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "publishedAtSgt": "2026-12-15T11:30:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected across various portions of the world's second largest economy. Retail sales and industrial production also missed expectations, posting growth of 0.5% and 4.6% respectively.",
+      "feeds": [
+        "latest",
+        "finance",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "id": "8a949cb400e5bb68a7ac3234917084bd6d4c5fad8f9a35fe40e6bf0818540a78",
+      "source": "CNBC",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "publishedAtSgt": "2026-12-15T07:51:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Adjusted earnings per share in the quarter benefited from a $2.7 billion pre-tax gain on the sale of Oracle's stake in chip company Ampere to SoftBank Group. For the current period, Oracle called for annual revenue growth of 36% to 40%, which would equal sales of about $23.72 billion at the midpoint of the range, topping the $23.35 billion average analyst estimate, according to LSEG.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "id": "bf73716d504a19b19a72f92c902fa75ad94b61a2265608e42f402642f73710c1",
+      "source": "CNBC",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "publishedAtSgt": "2026-12-15T07:41:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "In its annual report to Congress last month, the U.S.-China Economic and Security Review Commission warned that \"China's dominance in processing and refining several critical minerals and rare earth elements creates upstream vulnerabilities throughout the AI technology stack for the United States and its allies and partners.\" \"Beijing has demonstrated its willingness to leverage this position through export restrictions, raising the risk that it could disrupt U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
+    },
+    {
+      "id": "1ea4baec4a43f177383aa8457171eb81a576c76a4734422fa77ea02e45530b3f",
+      "source": "CNBC",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "publishedAtSgt": "2026-12-15T07:41:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Just as Goldilocks rejected bowls of porridge that were too hot or too cold in the classic fairy tale, professional investors are shunning stocks at both extremes of the valuation spectrum in search of something that's just right. \"The portfolio managers of this world don't want to roll the dice on perfection.\" At the other end of the spectrum are stocks that have become too cold for investors, including memory chipmaker Micron Technology and AI chip giant Nvidia.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:53+08:00"
+    },
+    {
+      "id": "2247c67ce723be03db33ab3fb69bd3e33bf71650ac2c67b553f473115eca36cd",
+      "source": "CNBC",
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+      "publishedAtSgt": "2026-12-15T07:29:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "category": "MARKET",
+      "relevanceScore": 100,
+      "relevanceReason": "financial_market_legal_story",
+      "summary": "Trump Media & Technology Group shares closed down about 4% Monday. \"Developing new technology takes sustained investment ahead of revenue,\" TAE said in a statement to CNBC. Demand from AI data centers has helped fuel investment, with fusion companies raising a record $4.48 billion in the 12 months through July, according to the Fusion Industry Association.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "id": "51c98084b397518eca4903be2aedb748d629295e25613e5b73988c06540c786b",
+      "source": "CNBC",
+      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "publishedAtSgt": "2026-12-15T05:28:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "But not all of these projects are actually going to get built, said Joshua Rhodes, a research scientist at the University of Texas at Austin and a founding partner at the energy consulting firm IdeaSmiths. We're not going to triple that in five years or six years.\" Even if two-thirds of the project do not come to fruition, Texas will face faster electricity demand growth than it has in a long time, Rhodes said.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
+    },
+    {
+      "id": "1df5d9ea1a0037c3f9dd931f59cf3963c430ff0408f66e8b904a765c0ad42df1",
+      "source": "CNBC",
+      "title": "Treasury yields slide as equities fall again to start the week",
+      "publishedAtSgt": "2026-12-15T05:05:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "The yield on the 30-year bond was down more than 3 basis points at 5.234%. stock market was rocked by concerns about the future of the data center buildout and the prospect of more interest rate hikes by the Federal Reserve in the new year. The central bank also raised its median end-2027 projection from 4.15% to 4.6% in September as the Fed looks to bring inflation back closer to the 2% mark.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:55+08:00"
+    },
+    {
+      "id": "0b758d3805fd4eab879a99f1a7ed4b62548e6821113b1efe3c069b6c5b2d8ee1",
+      "source": "CNBC",
+      "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+      "publishedAtSgt": "2026-12-15T03:47:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "If you can't tolerate the wild swings coming out of the artificial intelligence complex, maybe it's time to look at something decidedly unsexy and maybe downright boring. But rather than chasing the stock after its recent bounce off the autumn lows, a cash-covered put write lets us harvest a ~1.6% yield over the next month, which annualizes to more than 18% relative to the stock price, and more than 19% relative to the short strike.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
+    },
+    {
+      "id": "8f6850462de2d57935633593c4b27ab21535f3bb1768cc4497b77982875881a4",
+      "source": "CNBC",
+      "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+      "publishedAtSgt": "2026-12-15T03:34:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oracle shares are catching a last-minute bid ahead of earnings, rallying 5% Monday. When traders sell calls, they are making a neutral-to-moderately bearish bet on a stock. Market-makers are pricing a 12% move for the hyperscaler attached to some of the biggest AI players, including Nvidia and OpenAI, about on par with the stock's median 11% reaction to earnings over the past two years, according to Cboe LiveVol data.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
+    },
+    {
+      "id": "5b104ef25e2c77aa52941fe797c70cf45042568e3d3794a324dcbd2bf965ec27",
+      "source": "CNBC",
+      "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "publishedAtSgt": "2026-12-15T02:18:13+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The reason that cryptography and encryption are getting all this attention at the highest levels of government and the most important technology companies in the world is that AI has become more capable of solving the kind of complex math that was believed to be achievable only when quantum computers became a thing years and years down the line.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
+    },
+    {
+      "id": "90034f37389765fe62d24d5b1da26e8037de41e39c907a6b0c5a4d86c4531ffc",
+      "source": "CNBC",
+      "title": "Jim Cramer says these are two stocks to buy for your kids",
+      "publishedAtSgt": "2026-12-15T00:57:26+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stocks rallied earlier Monday as investors moved back into technology stocks following a bruising week . (After the Morning Meeting was recorded, Wall Street turned lower.) Concerns about financing the AI data center buildout and the Federal Reserve's projection of at least two more interest rate hikes next year weighed heavily on equities last week.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
+    },
+    {
+      "id": "c9217352e31aa6141730a967dc83e97c8908a1c62810a9f7780692a6729b69d0",
+      "source": "CNBC",
+      "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+      "publishedAtSgt": "2026-12-14T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The British government has sanctioned Russia's FSB domestic intelligence service, saying it \"almost certainly\" carried out a cyberattack against the country's energy sector in June. The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" U.K. It added that it believed the same unit is responsible for an attack on Poland's energy grid in Dec.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:02+08:00"
+    },
+    {
+      "id": "64735baf4ba8eeb18e3606d257d864cd2620565622321d151ec90a7ea57000a1",
+      "source": "CNBC",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "publishedAtSgt": "2026-12-14T22:35:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert, JPMorgan Chase global head of mergers and acquisitions, told CNBC. Steep growth assumptions baked into AI company valuations mean that a moderation in expected growth can spark stock routs, Bouckaert said. \"But the second- and third-order effects could be very positive for economic growth.\" Just as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.",
+      "feeds": [
+        "latest",
+        "business",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "id": "b9a1eb9e17e00d6d66812307498c67f0ce8e0222bf9b4b44360574b9a7614b3b",
+      "source": "CNBC",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "publishedAtSgt": "2026-12-14T22:32:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "legislation called the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, which is intended to slow China's development of AI chips. Those machines are crucial to TSMC's manufacturing of Nvidia's AI chips. \"The MATCH Act would stop the flow of advanced semiconductor manufacturing equipment that China desperately needs to build up their own chip industry,\" Democratic Leader Chuck Schumer, co-sponsor of the legislation, said in April.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "id": "88af9587b1d3baab60bf9e687a49c73557f6323a0b909a057a44ca6529187850",
+      "source": "CNBC",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "publishedAtSgt": "2026-12-14T22:31:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Louis Fed President Alberto Musalem said Monday he expects additional interest rate hikes will be necessary to get inflation back down to the central bank's goal. It was the second such move since September for a central bank that has missed its 2% inflation target for more than 5½ years running.",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "id": "64e1fa9d1828f016291472a70efef568de29b8fb2d24b50134204a5d74ce90a8",
+      "source": "CNBC",
+      "title": "Oracle and Anthropic divide the tech trade",
+      "publishedAtSgt": "2026-12-14T19:49:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Here are the latest developments: - On the agenda: The White House said the summit will see President Trump urge G20 leaders to adopt \"pro-growth principles and spark economic prosperity in their own countries.\" - China: The Mar-a-Lago event will mark the fourth meeting this year between President Trump and Xi Jinping.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "id": "d4e1b2ee53ce07c8737f3e13e4f45f51faa981f3225a36fd9c5cbf38950f81d5",
+      "source": "CNBC",
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "publishedAtSgt": "2026-12-14T19:07:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "India's retail inflation rose to 6.17% in November from 6.09% in October, just days after the country's central bank raised benchmark interest rates by a higher-than-expected 50 basis points to curb inflation. The central bank earlier this month revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\" It expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter.",
+      "feeds": [
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "id": "e09b9bafdaf3a42f5f0a62ee2eeaf3cd157c2b07bc16a33ca72c72479927ac9e",
+      "source": "CNBC",
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+      "publishedAtSgt": "2026-12-14T18:45:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "But three major risks that could topple the model — falling loan values, slower annuity sales, and tighter rules requiring insurers to hold larger capital cushions — are already starting to happen, according to Altana Wealth founder and Chief Investment Officer Lee Robinson. The firm has also bought put options on AI and private equity stocks, he said.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-15T11:50:59+08:00"
+    },
     {
       "id": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
       "source": "CNBC",
@@ -1305,293 +1591,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-08T19:55:59+08:00"
-    },
-    {
-      "id": "74cf31a94eb3553310a6f2cbc938340057129ea2f794edaf86ba909f72167347",
-      "source": "CNBC",
-      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-      "publishedAtSgt": "2026-12-08T07:36:15+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "With Tesla and SpaceX announcing an end to merger talks on Monday, investors need other reasons to buy into Elon Musk's autos business, which has seen its stock flatline for about five years as growth has slowed. Tesla shares rallied after Musk said in October, on SpaceX's earnings call, that his two companies had each formed special committees to explore a possible tie-up.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
-    },
-    {
-      "id": "970699f0e863a591d177bacb3d61d34429153e7104dc40d0be29e5c8f8a1382c",
-      "source": "CNBC",
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "publishedAtSgt": "2026-12-08T07:29:43+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Vance issued that call after defending Huang, who is at the center of a churning scandal that has drawn intense bipartisan scrutiny about the diversion of Nvidia's advanced artificial intelligence chips to China. \"That's why we've been pushing export controls in this year's NDAA and are working around the clock to get it done.\" Lawmakers are trying to tack a suite of chip export control bills, including the MATCH Act, AI Overwatch Act and Chip Security Act, to the NDAA.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
-    },
-    {
-      "id": "b4e97b2172c71e6744ae6146a1df98bd2f66640720b3b38050e757b1db549681",
-      "source": "CNBC",
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "publishedAtSgt": "2026-12-08T05:44:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "SpaceX and Tesla said Monday they have terminated discussions regarding a potential merger of Elon Musk's companies after failing to reach an agreement on terms, including valuation. Tesla shares fell 10.36% in regular trading on Monday after the announcement. \"The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation,\" Tesla said in a...",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
-    },
-    {
-      "id": "d6cb0b5ac3394e3cdcd3347ee0456355fdb5e67765e4df1243939400370e3add",
-      "source": "CNBC",
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "publishedAtSgt": "2026-12-08T04:42:19+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "With inflation still well above the central bank's 2% target, markets expect further hikes next year as well. \"It's growth without jobs.\" Kelly also questioned how much influence the Fed has over an economy increasingly powered by technology investment, with the impact of higher borrowing costs largely concentrated in housing.",
-      "feeds": [
-        "latest",
-        "finance",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:30+08:00"
-    },
-    {
-      "id": "836f55df5ce4cbf234b73339f865faea90121d52f76b9864119cda4bf3bb6303",
-      "source": "CNBC",
-      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-      "publishedAtSgt": "2026-12-08T03:47:37+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The hourslong presentation covered a ton of topics and themes, but an overarching message was clear: Lilly sees plenty of runway for growth in obesity, but it's vigorously pursuing compelling science in other disease categories to deliver benefits for patients — and continue delivering returns for investors.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
-    },
-    {
-      "id": "7346c0b6dd84d550cdafe87c2b64751cd15fa8ea1d3d2e36d4bfe479e25b132e",
-      "source": "CNBC",
-      "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-      "publishedAtSgt": "2026-12-08T03:34:54+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Elon Musk's SpaceX and Tesla on Monday said they ended talks of a potential merger after failing to reach an agreement, sending prediction market odds of a deal before 2028 sharply lower. \"But I do think there's a lot of merit to combining the companies, as we are pretty much in the super intelligence singularity and there's a lot to be gained from cooperating on developing super intelligent software, chip design, the Terafab, obviously robotics, mass to orbit with the Starmind constellation,\"...",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
-    },
-    {
-      "id": "8c3b719aa2869b5eb4e620855e96412d6faea6e9e9e863bfa88b480e7ad085e5",
-      "source": "CNBC",
-      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-      "publishedAtSgt": "2026-12-08T02:39:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate this week and again in early 2027 as policymakers work to bring inflation under control. 25, the personal consumption expenditures price index, the Fed's preferred inflation gauge, showed that core inflation — a metric that excludes food and energy prices, which can be volatile — accelerated at its fastest pace in three years.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
-    },
-    {
-      "id": "66c41431b7e07ca361f580f7d1d5339524232f9b2c34f33b8d296dbd28cdb97a",
-      "source": "CNBC",
-      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-      "publishedAtSgt": "2026-12-08T01:25:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "category": "MARKET",
-      "relevanceScore": 95,
-      "relevanceReason": "business_market_event",
-      "summary": "Jeff Bezos' Blue Origin closed a more than $10 billion funding round, its first raised from external investors, valuing the space company at roughly $140 billion. Blue Origin said Monday the new funding round will \"further accelerate\" its \"momentum toward high-cadence New Glenn launches.\" It will also go toward manufacturing and deploying its planned TeraWave satellite internet service, along with \"Project Sunrise,\" a proposed orbital data center system.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:31+08:00"
-    },
-    {
-      "id": "dd73caba46be68611047cfeb5b559785ca93aa2df610ae42e24bc5ebbefbdc4e",
-      "source": "CNBC",
-      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "publishedAtSgt": "2026-12-07T22:51:53+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "midterm election results or the Nvidia scandal — all of which came to light outside of regular trading hours — expanding trading hours could be an asset to investors looking to trade at a moment's notice. \"Domestically, people want to trade when there's news,\" the senior vice president and head of retail expansion and alternative investment products said in an interview.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
-    },
-    {
-      "id": "21d3bfca186e032016f054d7bcffc79921262e4fdf57098d378692091f231a4c",
-      "source": "CNBC",
-      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-      "publishedAtSgt": "2026-12-07T19:38:17+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Stock futures are mixed, with Nasdaq futures lagging as Friday's pullback in AI-related stocks continues to keep investors on edge. CNBC has been monitoring the overnight volumes, with stocks like Nvidia trading over 3.9 million shares, Anthropic around 1.3 million and Strategy at 1.8 million.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
-    },
-    {
-      "id": "6ab859e3559bf27b20c99519a7b277ac7c4ee90b1e556164bcc25418f5dbc1b8",
-      "source": "CNBC",
-      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "publishedAtSgt": "2026-12-07T19:01:00+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "payrolls now tests a key assumption underpinning the trade: that the Federal Reserve will press on with further interest rate rises after its expected Wednesday hike. economy shed 6,000 jobs in November, against expectations of an 86,000 rise, according to Friday's nonfarm payrolls report.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
-    },
-    {
-      "id": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
-      "source": "CNBC",
-      "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-      "publishedAtSgt": "2026-12-07T17:54:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday and $119 billion in note and bond auctions this week. The 10-year Treasury note yield — the main benchmark for mortgages, auto loans and credit card debt — was broadly flat at 5.038%. Oil rebounded on Monday, with Brent crude at $93.05 and WTI at $84.42, as renewed hostilities in the Middle East raised concerns about further disruptions to Gulf exports.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
-    },
-    {
-      "id": "8e90d5a098c97a108201d6855828e1cf2dc79bb7cd7aa47646e8ba01db349a78",
-      "source": "CNBC",
-      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-      "publishedAtSgt": "2026-12-07T12:36:05+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "stock exchanges extend their trading day to reach investors across time zones. equities could also put pressure on rival exchanges, particularly in Asia, where investors could increasingly start choosing between domestic and American stocks during the same trading hours. And as traditional stock markets increasingly emulate the accessibility of cryptocurrency markets, the temptation for retail investors to trade more frequently could grow.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-07T17:57:20+08:00"
-    },
-    {
-      "id": "c71d30353583308aa47ca15450fdffa09bdfb1b7bd047a55bbf625ee991e244c",
-      "source": "CNBC",
-      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-      "publishedAtSgt": "2026-12-07T10:47:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The conflict over the crucial energy chokepoint between warring powers have escalated to its highest intensity since the summer, The New York Times reported last week. military's naval blockade has prevented Iran from exporting more than $35 billion worth of crude oil during the blockade enforcement this year, CENTCOM said, adding that the curtailed revenue from oil shipment by sea has constrained Iranian leadership from funding \"terrorist activities\" against the U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
-    },
-    {
-      "id": "ec970f2950eeb265a2f54496422009672c605a4dac689718d13869d563b72556",
-      "source": "CNBC",
-      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-      "publishedAtSgt": "2026-12-07T10:20:00+08:00",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The first SpaceX shares could be distributed to Trump Accounts within about a week, Elon Musk said Sunday, offering the clearest timeline yet for the company's pledged stock donations to American children. \"Hoping to be able to distribute the first SpaceX shares within a week or so,\" Musk wrote on X, adding, \"Be sure to claim your child's account!\" This comes ahead of the expiration of SpaceX's 180-day initial public offering lock-up period on Tuesday, with up to 797.6 million shares...",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
-    },
-    {
-      "id": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
-      "source": "CNBC",
-      "title": "5 big things we're watching in the stock market in the week ahead",
-      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Investor days, earnings, a Fed decision, inflation data, conference presentations. Both our drugmakers are, coincidentally, slated to hold investor days this week, offering the market a detailed look at their long-term strategies and growth plans. For investors to be willing to up even more for J & J shares, they need to be more confident about that double-digit growth target.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-07T02:47:01+08:00"
-    },
-    {
-      "id": "8bdd936d0af341e6ba6fed539def220f355afb30ba860b06d11c28006d7833ce",
-      "source": "CNBC",
-      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-      "publishedAtSgt": "2026-12-06T22:59:59+08:00",
-      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "We all want our children to succeed in school. But in trying so hard to set them up for success, we can unknowingly become part of what makes school so stressful. Rest is part of what makes learning and growth possible.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
-    },
-    {
-      "id": "276e6bf6d750d8da8a09234a317bf521ef77b51c79f52d4d47cf67dc19fc6a2d",
-      "source": "CNBC",
-      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-      "publishedAtSgt": "2026-12-06T22:19:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access,\" Cyprys said. hours increasingly looks dated for an asset class with a global investor base.\" The new schedule should give investors more opportunity to respond to market-moving events like breaking news, corporate earnings and geopolitical developments...",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-07T02:47:05+08:00"
     }
   ]
 }
