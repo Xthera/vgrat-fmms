@@ -1,10 +1,462 @@
 {
-  "generatedAtSgt": "2026-12-14T14:49:26.859198+08:00",
+  "generatedAtSgt": "2026-12-15T12:07:03.613157+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 169,
+  "articleCount": 170,
   "analyses": [
+    {
+      "articleId": "d60b5cc041c6ecd3acb4441e08063fe7e7bbb47602ae22222d8404a55c3f3566",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China's economy showed continued weakness in November with investment, retail sales, and industrial production missing expectations, pointing to ongoing economic challenges in the world's second largest economy.",
+      "assetClasses": [
+        "Equities",
+        "Commodities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Industrial"
+      ],
+      "investorImpact": "The continued economic weakness in China may negatively impact global growth expectations, commodity demand, and equities with heavy exposure to the Chinese market.",
+      "reasoning": "The article reports critical macroeconomic data misses for China, directly impacting economic outlooks and investor sentiment for emerging markets and global trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "publishedAtSgt": "2026-12-15T11:30:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "articleId": "8a949cb400e5bb68a7ac3234917084bd6d4c5fad8f9a35fe40e6bf0818540a78",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Oracle beat earnings and guidance expectations as cloud revenue jumped 80%, bolstered by a pre-tax gain on the sale of its stake in Ampere to SoftBank Group, with forward guidance also topping analyst estimates.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Cloud Computing"
+      ],
+      "investorImpact": "Strong cloud revenue growth and robust forward guidance indicate continued high demand for enterprise cloud and AI infrastructure, positively impacting Oracle shares and sentiment across the technology and cloud sectors.",
+      "reasoning": "The article details significant positive earnings and strong forward guidance from a major technology company, which directly impacts market sentiment and sector performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "publishedAtSgt": "2026-12-15T07:51:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "articleId": "bf73716d504a19b19a72f92c902fa75ad94b61a2265608e42f402642f73710c1",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "A report by the U.S.-China Economic and Security Review Commission highlights that China's dominance in processing critical minerals and rare earth elements creates vulnerabilities in the AI technology stack, with risks of export restrictions disrupting the U.S. and its allies.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Mining",
+        "Materials"
+      ],
+      "investorImpact": "Investors with exposure to the AI technology stack and manufacturing sectors face ongoing risks related to supply chain disruptions and export restrictions on critical minerals and rare earths by China.",
+      "reasoning": "The article discusses critical geopolitical risks regarding rare earths and critical minerals that directly impact technology supply chains and international trade relations, making it important for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "publishedAtSgt": "2026-12-15T07:41:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
+    },
+    {
+      "articleId": "1ea4baec4a43f177383aa8457171eb81a576c76a4734422fa77ea02e45530b3f",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Jim Cramer discusses how Wall Street is adopting a Goldilocks approach to stock selection, avoiding both extremely high-valuation stocks and those deemed too cold, such as certain memory and AI chipmakers.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should note a cautious shift in market sentiment towards valuation extremes, which may impact growth and momentum strategies in the technology sector.",
+      "reasoning": "Classified as MARKET because it covers Wall Street stock-picking trends and sentiment regarding valuation extremes. Sentiment is NEUTRAL as it describes a behavioral trend without a directional market forecast. Importance is LOW as it provides general commentary rather than actionable macroeconomic data.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "publishedAtSgt": "2026-12-15T07:41:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:53+08:00"
+    },
+    {
+      "articleId": "2247c67ce723be03db33ab3fb69bd3e33bf71650ac2c67b553f473115eca36cd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Trump Media shareholders approved a merger with cash-strapped nuclear fusion company TAE Technologies. Trump Media shares closed down about 4% following the development, amidst broader trends of fusion companies raising record capital driven by AI data center demand.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy",
+        "Media"
+      ],
+      "investorImpact": "Investors in Trump Media face potential dilution and exposure to a capital-intensive nuclear fusion sector with long horizons to revenue, reflected in the initial 4% share price decline.",
+      "reasoning": "The article is classified as MARKET because it details a significant corporate merger involving a publicly traded company and its immediate stock price reaction, alongside sector-wide financing trends for nuclear fusion.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+      "publishedAtSgt": "2026-12-15T07:29:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 100,
+      "collectorRelevanceReason": "financial_market_legal_story",
+      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
+    },
+    {
+      "articleId": "51c98084b397518eca4903be2aedb748d629295e25613e5b73988c06540c786b",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Data center projects in Texas have the potential to significantly increase electric grid demand and land usage, though experts note that not all proposed projects will ultimately be built.",
+      "assetClasses": [
+        "Equities",
+        "Infrastructure"
+      ],
+      "geographies": [
+        "United States",
+        "Texas"
+      ],
+      "sectors": [
+        "Technology",
+        "Utilities",
+        "Energy"
+      ],
+      "investorImpact": "Investors should monitor utility and energy infrastructure providers in Texas as growing data center demand strains the grid, creating both capacity challenges and investment opportunities in power generation.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on data center expansion and its infrastructural implications for the Texas power grid, providing medium-level importance for energy and tech sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "publishedAtSgt": "2026-12-15T05:28:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
+    },
+    {
+      "articleId": "1df5d9ea1a0037c3f9dd931f59cf3963c430ff0408f66e8b904a765c0ad42df1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Treasury yields slid and equities fell as markets faced concerns over the future of data center buildouts and potential interest rate hikes by the Federal Reserve, with the Fed raising its median end-2027 projection to 4.6%.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Falling equity markets and sliding Treasury yields reflect growing investor anxiety over monetary policy tightening and shifting expectations for long-term interest rates.",
+      "reasoning": "The article is classified as MARKET due to the discussion of Treasury yields and equity performance, with NEGATIVE sentiment driven by falling stocks and rate hike concerns.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields slide as equities fall again to start the week",
+      "publishedAtSgt": "2026-12-15T05:05:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:55+08:00"
+    },
+    {
+      "articleId": "0b758d3805fd4eab879a99f1a7ed4b62548e6821113b1efe3c069b6c5b2d8ee1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Analyst Mike Khouw suggests mitigating artificial intelligence portfolio volatility by turning to industrial stocks and utilizing cash-covered put writes to generate annualized yields.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Industrials",
+        "Technology"
+      ],
+      "investorImpact": "Investors seeking refuge from AI sector volatility can consider defensive options strategies on industrial equities to generate income, though the actionable impact is stock-specific and niche.",
+      "reasoning": "The article discusses portfolio strategy and options trading tactics during market volatility, making it relevant for market monitoring, but it lacks macroeconomic or systemic significance.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+      "publishedAtSgt": "2026-12-15T03:47:54+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
+    },
+    {
+      "articleId": "8f6850462de2d57935633593c4b27ab21535f3bb1768cc4497b77982875881a4",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Oracle shares rallied 5% ahead of earnings, with options traders and market-makers pricing a 12% move. Some traders selling calls are making neutral-to-moderately bearish bets, highlighting high volatility expectations for the AI-linked hyperscaler.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Options traders are pricing significant volatility for Oracle around its upcoming earnings release, providing potential opportunities and risks for equity and derivatives holders exposed to AI-related mega-caps.",
+      "reasoning": "The article is classified under MARKET as it details options activity, implied volatility, and stock price movements ahead of Oracle's earnings. Sentiment is MIXED due to the combination of a pre-earnings stock rally and neutral-to-bearish call-selling strategies. It is relevant for fund monitoring given Oracle's ties to major AI players like Nvidia and OpenAI.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+      "publishedAtSgt": "2026-12-15T03:34:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
+    },
+    {
+      "articleId": "5b104ef25e2c77aa52941fe797c70cf45042568e3d3794a324dcbd2bf965ec27",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Banks, governments, and Big Tech are on high alert regarding the P-256 cryptographic standard as advancements in artificial intelligence accelerate the capability to solve complex mathematical problems previously thought to require future quantum computing power.",
+      "assetClasses": [
+        "Equities",
+        "Technology"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Highlights potential systemic risks to encryption and cybersecurity infrastructure across the financial and technology sectors as AI developments outpace previous security assumptions, potentially necessitating massive security infrastructure upgrades.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on cryptography, AI, and cybersecurity standards impacting major institutions like banks and governments. Sentiment is negative due to high alert security implications, and importance is high given the systemic nature of encryption vulnerabilities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "publishedAtSgt": "2026-12-15T02:18:13+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
+    },
+    {
+      "articleId": "90034f37389765fe62d24d5b1da26e8037de41e39c907a6b0c5a4d86c4531ffc",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stocks experienced a volatile session, initially rallying as investors returned to technology shares following a difficult week, though Wall Street later turned lower amid ongoing concerns over AI data center financing and Federal Reserve interest rate projections.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Investors face continued market volatility driven by sector rotation into technology, monetary policy concerns regarding future interest rate hikes, and capital expenditure worries related to AI infrastructure.",
+      "reasoning": "The article discusses broader market movements, sector sentiment shifts, and macroeconomic pressures from the Federal Reserve, which are relevant for tracking overall equity market conditions.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer says these are two stocks to buy for your kids",
+      "publishedAtSgt": "2026-12-15T00:57:26+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
+    },
+    {
+      "articleId": "c9217352e31aa6141730a967dc83e97c8908a1c62810a9f7780692a6729b69d0",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The British government has sanctioned Russia's FSB domestic intelligence service, stating it almost certainly carried out a cyberattack against the UK's energy sector in June and was responsible for an attack on Poland's energy grid in December.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "Russia",
+        "Poland"
+      ],
+      "sectors": [
+        "Energy",
+        "Technology"
+      ],
+      "investorImpact": "Heightened geopolitical tensions and state-sponsored cyberattacks targeting critical energy infrastructure in Europe may increase operational risk and compliance burdens for energy sector participants.",
+      "reasoning": "The article details state-level geopolitical friction and cyberattacks on European energy grids resulting in UK sanctions on Russia, which carries medium importance for monitoring European energy security and geopolitical risk.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+      "publishedAtSgt": "2026-12-14T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-15T11:51:02+08:00"
+    },
+    {
+      "articleId": "64735baf4ba8eeb18e3606d257d864cd2620565622321d151ec90a7ea57000a1",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "JPMorgan Chase global head of M&A Charlie Bouckaert warns that AI infrastructure spending and valuations could hit a ceiling next year, potentially triggering stock volatility, though second- and third-order effects may ultimately benefit broader economic growth.",
+      "assetClasses": [
+        "Equities",
+        "Debt"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors should note potential near-term valuation pressures and stock routs in AI-related equities if growth expectations moderate, alongside broader macroeconomic implications.",
+      "reasoning": "The article discusses critical market dynamics regarding AI infrastructure spending and valuations from a major financial institution executive, making it highly relevant for tech and market sentiment monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "publishedAtSgt": "2026-12-14T22:35:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "articleId": "b9a1eb9e17e00d6d66812307498c67f0ce8e0222bf9b4b44360574b9a7614b3b",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "ASML and advanced semiconductor manufacturing equipment crucial for producing Nvidia's AI chips are caught in an export controls dispute regarding the MATCH Act, which aims to restrict China's chip industry development.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Potential new export restrictions under the MATCH Act could disrupt semiconductor supply chains and weigh on the share prices of major chipmakers and equipment suppliers tied to Chinese markets.",
+      "reasoning": "The article highlights ongoing geopolitical tensions and regulatory actions targeting critical AI semiconductor supply chains, directly impacting market leaders like ASML and Nvidia.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "publishedAtSgt": "2026-12-14T22:32:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "articleId": "88af9587b1d3baab60bf9e687a49c73557f6323a0b909a057a44ca6529187850",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "St. Louis Fed President Alberto Musalem stated that he expects additional interest rate hikes will be necessary to bring inflation down to the central bank's goal, noting persistent challenges in reaching the 2% target.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Expectations of further interest rate hikes can pressure equity valuations, particularly in growth sectors, while impacting fixed income yields and borrowing costs across the broader economy.",
+      "reasoning": "The article discusses critical monetary policy shifts by a Federal Reserve official regarding interest rates and inflation, which directly impacts macroeconomic conditions and financial markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "publishedAtSgt": "2026-12-14T22:31:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
     {
       "articleId": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
       "relevant": true,
@@ -4667,426 +5119,6 @@
       "collectorRelevanceScore": 101,
       "collectorRelevanceReason": "strong_economic_title",
       "collectedAtSgt": "2026-12-02T12:42:33+08:00"
-    },
-    {
-      "articleId": "e2944037a170712ef9cd4ba5fe858be7ec67577b6e4602d3aef76c1c906707b8",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Italian luxury fashion group Prada is renaming itself 1913 Group following its acquisition of Versace, reflecting its expansion beyond its namesake brand and boosting its Frankfurt-listed shares by 1.72% in early afternoon trade.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Europe",
-        "Italy",
-        "Germany"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Luxury Goods"
-      ],
-      "investorImpact": "The rebranding and expansion strategy signals successful portfolio diversification through M&A activity, leading to positive short-term stock price momentum for Frankfurt-listed shares.",
-      "reasoning": "Classified as MARKET because it details corporate rebranding and M&A developments impacting a listed company's stock performance. Sentiment is POSITIVE due to the share price increase and expansion ambitions.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Prada rebrands as 1913 Group after Versace acquisition",
-      "publishedAtSgt": "2026-12-01T22:14:37+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "articleId": "39edbcc4f0857b9e8e73149982c3f525b21c57a412f59ac9c5a4690b6d158e3d",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "The article discusses the durability of recent market bounces, highlighting that strength in AI infrastructure and Magnificent 7 stocks has often coincided with broader market weakness, as reflected by hedge fund holding trends.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors should note that narrow leadership by mega-cap technology and AI-related stocks may limit the sustainability of broad market rallies, posing concentration risks.",
-      "reasoning": "The article addresses overall equity market dynamics, leadership concentration, and momentum challenges, making it relevant for portfolio risk assessment and market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "publishedAtSgt": "2026-12-01T21:19:09+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
-    },
-    {
-      "articleId": "709f6a4e363353a998325e02e2a5351143229042c79d96d5ad8d12e094078ff1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Stock futures traded cautiously higher as investors anticipated a hearing involving Huang on Capitol Hill. Meanwhile, commentary highlighted Anthropic's rebound impacting the AI trade, and reports indicated OpenAI is facing difficulties closing a $20 billion funding round due to growing valuation and capital concerns.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors are closely watching regulatory developments and sentiment shifts within the artificial intelligence sector, particularly regarding funding challenges for major AI firms and shifting dynamics among key industry players.",
-      "reasoning": "The article directly impacts market sentiment and the technology sector by highlighting key regulatory hearings, shifting AI stock dynamics, and high-stakes startup funding challenges, making it highly relevant for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Investors await Huang's hearing with stock futures cautiously higher",
-      "publishedAtSgt": "2026-12-01T20:22:21+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "articleId": "58b1dcc6d9c0a21f033121f5011e9b6ca5cc24d360bca6333c9b725cc0e67c76",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Euro zone inflation has eased from a three-year high, yet the European Central Bank continues to face prospects of further rate hikes due to soaring energy costs, having already raised rates to 2.5% this year.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "Europe",
-        "Euro Zone"
-      ],
-      "sectors": [
-        "Energy",
-        "Financials"
-      ],
-      "investorImpact": "Investors in European assets must navigate ongoing rate hike expectations and energy cost pressures, which impact valuations across equities and fixed income.",
-      "reasoning": "The article discusses core macroeconomic developments regarding euro zone inflation and ECB monetary policy, directly impacting regional market sentiment and asset pricing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "publishedAtSgt": "2026-12-01T19:23:18+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "articleId": "4e48179bffb40af630569425b869eed8d590dffc1346dc3d6587a1d9b25d6684",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Tata Sons' board has approved the submission of the listing implementation plan to the Reserve Bank of India, paving the way for a major upcoming IPO following a decisive vote by Executive Chairman Chandrasekaran.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "India"
-      ],
-      "sectors": [
-        "Automotive",
-        "Conglomerates"
-      ],
-      "investorImpact": "The potential IPO of Tata Sons represents a significant event for Indian equity markets, offering potential investment opportunities in a major conglomerate, though internal board friction warrants monitoring.",
-      "reasoning": "Classified as MARKET because it details a major corporate IPO process for Tata Sons. Significance is MEDIUM due to the scale of the company and potential market impact in India.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-      "publishedAtSgt": "2026-12-01T16:33:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 100,
-      "collectorRelevanceReason": "financial_market_legal_story",
-      "collectedAtSgt": "2026-12-02T12:42:37+08:00"
-    },
-    {
-      "articleId": "4832c6d5c3348ca01cf113a558404f4c2b53baa5152fbb1b9e2aba1467307a02",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "South Korea's exports more than doubled in November, hitting a monthly record driven by a 265% surge in semiconductor shipments. Cumulative annual exports surpassed $1 trillion for the first time.",
-      "assetClasses": [
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "South Korea"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors",
-        "Manufacturing"
-      ],
-      "investorImpact": "The massive surge in South Korean semiconductor exports highlights robust global demand for tech hardware, signaling strength for the technology sector and broader Asian equities.",
-      "reasoning": "The article reports major macroeconomic data reflecting historic export growth and semiconductor demand, making it highly relevant for economic and sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "publishedAtSgt": "2026-12-01T16:27:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-02T12:42:38+08:00"
-    },
-    {
-      "articleId": "aad12fac6efbe7bfbd6024e3be9805f46d88cff77c86366329f50e607fe86eb9",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "China has enforced tougher rules on outbound investment, granting Beijing broader oversight over capital, technology, and talent leaving the country, particularly affecting strategic sectors like artificial intelligence, semiconductors, electric vehicles, and solar manufacturing.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity",
-        "Venture Capital"
-      ],
-      "geographies": [
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors",
-        "Automotive",
-        "Clean Energy"
-      ],
-      "investorImpact": "Investors with exposure to Chinese firms expanding internationally or operating in strategic sectors such as AI and EVs should expect slower outbound investment flows and heightened regulatory hurdles, impacting global expansion strategies.",
-      "reasoning": "The article details significant regulatory tightening by Beijing on outbound investments in high-tech and manufacturing sectors, creating geostrategic and market impacts that are crucial for fund monitoring and cross-border investment analysis.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "publishedAtSgt": "2026-12-01T13:07:54+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
-    },
-    {
-      "articleId": "1a79465540d9d57db8330b9346b5b9fc98ae72bb914497985b97bb58941ad9f0",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "China has announced restrictions on the export of very large and powerful humanoid robots and underlying specialized technology, leading to declines in related stock prices and broader Chinese market indexes.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Robotics"
-      ],
-      "investorImpact": "Investors in Chinese robotics and technology firms face regulatory headwinds and export limitations, which negatively impact stock valuations and supply chain dynamics.",
-      "reasoning": "Classified as GEOPOLITICAL due to state-enacted export restrictions, and NEGATIVE sentiment given the immediate drop in stock prices for companies like UBTech Robotics and broader market declines.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "publishedAtSgt": "2026-12-01T10:56:04+08:00",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-01T15:03:45+08:00"
-    },
-    {
-      "articleId": "f3db98edb757f03e13ea51753cd618f87297312f63866e78e47bbcd724ecc293",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "U.S. departments have warned that new Chinese rules pose heightened risks for businesses, creating potential legal and financial consequences, interfering with supply chain diversification, and restricting technology and capital transfers.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors should account for heightened regulatory and legal risks when evaluating multinational corporations operating in China or with complex supply chains linked to the region.",
-      "reasoning": "Classified as GEOPOLITICAL due to the regulatory warnings issued by the U.S. government regarding doing business in China, impacting cross-border technology and capital flows.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "publishedAtSgt": "2026-12-01T06:02:52+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 52,
-      "collectorRelevanceReason": "supporting_technology_description",
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "articleId": "4f7b3943a73f903ca7112b229aea1c0e5ede8d3cb9cde1b432bba5917fa64676",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "The Liberty Justice Center is considering a legal challenge against new proposed tariffs that the Trump administration plans to impose using Section 301 of the Trade Act of 1974, following previous tariff actions and legal disputes.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Industrials",
-        "Consumer Goods"
-      ],
-      "investorImpact": "Potential legal challenges to trade tariffs introduce regulatory and policy uncertainty for importers, manufacturers, and broader equity markets, though the ultimate market impact depends on the litigation's progress.",
-      "reasoning": "Classified as GEOPOLITICAL because it covers prospective legal battles over international trade tariffs and government trade powers. It is relevant for fund monitoring as trade policies directly influence corporate costs and sector performance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "publishedAtSgt": "2026-12-01T06:00:35+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "articleId": "54b3b8e022137d2fc8d118f0b24d01a3ad3f6d4cef176fab2fde9834ab01dbf1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Black Friday sales indicate a strong holiday season ahead, potentially benefiting favorite retail stocks and aligning with a broader market rotation toward defensive sectors.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Retail"
-      ],
-      "investorImpact": "Investors may see positive momentum in retail stocks due to strong Black Friday sales and potential sectoral rotation toward defensive equities.",
-      "reasoning": "The article discusses strong Black Friday retail sales indicating a positive holiday outlook and sector rotation trends, which are relevant for market monitoring in retail and consumer sectors.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-      "publishedAtSgt": "2026-12-01T04:53:28+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "articleId": "3520c6e5589442df32bf7e43671ee6e76bbd28a8d1d8dd1adeca7f520fcccbc4",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Saudi Arabia's Energy Minister denied reports that OPEC is facing a breakup after speculation that Iraq might leave the group, clarifying that Iraq merely requested an extension to review capacity levels.",
-      "assetClasses": [
-        "Commodities"
-      ],
-      "geographies": [
-        "Saudi Arabia",
-        "Iraq",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil & Gas"
-      ],
-      "investorImpact": "Reassures energy markets that OPEC cohesion remains intact, helping to prevent short-term volatility in oil prices driven by breakup rumors.",
-      "reasoning": "The article addresses geopolitical stability within OPEC and potential impacts on global oil supply cohesion. It is classified as GEOPOLITICAL and NEUTRAL because the rumors of a breakup were officially denied, maintaining the status quo.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-      "publishedAtSgt": "2026-12-01T03:55:38+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-01T15:03:46+08:00"
-    },
-    {
-      "articleId": "a8093fa7100044c53960f72d60384a2d0fc061dc42e3b6e49255b324ce1df5bf",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "LOW",
-      "summary": "Analyst Mike Khouw highlights Costco's strong 10-year historical performance and suggests a risk-defined options strategy using January call options ahead of the upcoming earnings report.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Staples",
-        "Retail"
-      ],
-      "investorImpact": "Investors looking at Costco ahead of earnings can evaluate capital-efficient, risk-defined options strategies like buying out-of-the-money call options instead of full share lots.",
-      "reasoning": "The article discusses trading strategies and sentiment for a specific major retail stock ahead of earnings, which makes it relevant for market monitoring but of low broad macro importance.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-      "publishedAtSgt": "2026-12-01T01:37:30+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
-    },
-    {
-      "articleId": "b60ea5a29183c157ece3dbd5b58bed4b64e5c2b89163a121ac4c1f3e359ca9a3",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Nvidia has expanded its export control and national security measures, introducing chip-tracking tools to prevent smuggling and diversion as CEO Jensen Huang prepares to meet with lawmakers in Washington. The technology, which helps track and verify GPU identity, is already deployed across at least 100,000 data center units.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors should monitor regulatory developments involving semiconductor export controls, as compliance measures and engagement with lawmakers can impact Nvidia's operational reach and market access, though proactive tracking tools may help mitigate regulatory risks.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on Nvidia's hardware tracking systems and export controls, with MEDIUM importance given the regulatory angle and involvement of the CEO meeting lawmakers.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-      "publishedAtSgt": "2026-12-01T00:01:13+08:00",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 82,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-01T15:03:47+08:00"
     }
   ]
 }
