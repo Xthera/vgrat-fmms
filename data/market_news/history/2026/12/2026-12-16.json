@@ -5,6 +5,23 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "d460a71979c7083c755d450c0fe8913519f0585f3edac17e2c56a7e1b48303e9",
+      "source": "CNBC",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "publishedAtSgt": "2026-12-16T23:57:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Samsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday. Samsung is one of only three companies in the world capable of making the most advanced chips, and its Texas fabs could offer a much-needed alternative to Taiwan Semiconductor Manufacturing Company, where AI giants like Nvidia and Advanced Micro Devices are locked in a fierce battle for capacity.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T05:51:07+08:00"
+    },
+    {
       "id": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
       "source": "CNBC",
       "title": "Four state attorneys general sue leading AI companies over safety concerns",
@@ -287,6 +304,6 @@
       "collectedAtSgt": "2026-12-16T08:32:52+08:00"
     }
   ],
-  "articleCount": 18,
-  "updatedAtSgt": "2026-12-16T20:33:28+08:00"
+  "articleCount": 19,
+  "updatedAtSgt": "2026-12-17T05:51:07+08:00"
 }
