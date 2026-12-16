@@ -1,10 +1,162 @@
 {
-  "generatedAtSgt": "2026-12-16T08:51:35.970468+08:00",
+  "generatedAtSgt": "2026-12-16T20:50:53.649143+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 181,
+  "articleCount": 186,
   "analyses": [
+    {
+      "articleId": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "A coalition of four state attorneys general filed a lawsuit against leading AI companies including Anthropic, OpenAI, Meta, SpaceX, and Alphabet, alleging they are rushing advanced models to market without adequate safety measures.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Increased regulatory and legal scrutiny on major AI developers could lead to higher compliance costs, delayed product rollouts, or potential operational restrictions, posing regulatory risks for tech sector investments.",
+      "reasoning": "The article highlights an escalating legal challenge from state regulators against major AI firms over safety concerns, which falls under technology regulation and poses governance and operational risks for relevant tech equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Four state attorneys general sue leading AI companies over safety concerns",
+      "publishedAtSgt": "2026-12-16T20:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 80,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "articleId": "29e69d4a54eab2115a01384b4c17ea063edabaeb663f341d4621c11a7a5a0aea",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Democratic lawmakers are introducing a bill to pause new federal funding, FAA licenses, and FCC licenses for SpaceX until federal investigations regarding Starlink and Starshield restrictions in Ukraine are complete.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Ukraine"
+      ],
+      "sectors": [
+        "Aerospace & Defense",
+        "Telecommunications",
+        "Technology"
+      ],
+      "investorImpact": "Potential legislative action could disrupt SpaceX operations, federal contracts, and licensing schedules, posing a regulatory and funding risk to the company and potentially impacting defense supply chains.",
+      "reasoning": "Classified as GEOPOLITICAL due to the intersection of federal legislation, national security investigations involving Ukraine, and government contracting. It is important for monitoring regulatory and political risks facing major private aerospace contractors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "publishedAtSgt": "2026-12-16T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "articleId": "2f2d263cb1b91a6767598bbd76f8b261f614480bbe23225346299222eeed5a6e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The G20 summit concluded with a declaration emphasizing economic growth, energy security, and innovation while omitting mentions of climate change and the Russia-Ukraine war, reflecting tensions between the U.S. and allies.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global",
+        "United States",
+        "Ukraine",
+        "Russia"
+      ],
+      "sectors": [
+        "Energy",
+        "Technology"
+      ],
+      "investorImpact": "The shift in G20 priorities away from climate change and the exclusion of the Ukraine war highlights changing international policy dynamics under the U.S. administration, which could impact energy sectors, defense, and cross-border trade relations.",
+      "reasoning": "Classified as GEOPOLITICAL because it covers international summit declarations, diplomatic tensions, and policy shifts at the G20 level, which carry medium importance for macro fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "publishedAtSgt": "2026-12-16T18:21:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_geopolitical_economic_description",
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "articleId": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Investor fears related to inflation, hawkish monetary policy, and artificial intelligence have caused volatility, erasing 2026 gains for the Dow and Nasdaq, while other markets like Japan equities continue to navigate higher-for-longer interest rates and AI growth outlooks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Japan"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors face heightened market volatility and the erosion of annual gains in major U.S. indexes, prompting a reevaluation of growth and interest rate sensitivities, particularly regarding AI and monetary policy.",
+      "reasoning": "The article discusses broader market performance, equity index trajectories, and macroeconomic factors like interest rates and inflation, making it relevant for market monitoring under the MARKET category with a negative sentiment due to erased gains.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "articleId": "3d684c0e689b3373fb3ffd8efdeb9be61e45d5cc84b1b29ce4240f57a821b2d9",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields held steady after two straight sessions of declines as investors sought safety in government bonds amid an ongoing equities sell-off, with the 2-year Treasury note yield holding firm at 4.6894% ahead of upcoming retail sales data.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Government"
+      ],
+      "investorImpact": "Investors are rotating out of equities and into safer government bonds, reflecting market risk aversion and setting the stage for upcoming retail sales data releases.",
+      "reasoning": "The article discusses macroeconomic fixed income movements and safe-haven flows resulting from equity market sell-offs, making it relevant for economic and market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "publishedAtSgt": "2026-12-16T15:34:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-16T20:33:28+08:00"
+    },
     {
       "articleId": "afdb411d8e16a1b7642707e29f19ead0d8423a97ac39fa9477726c372e4bf4c5",
       "relevant": true,
