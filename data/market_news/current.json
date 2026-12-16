@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-16T08:32:55+08:00",
+  "generatedAtSgt": "2026-12-16T20:33:28+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,84 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
+      "source": "CNBC",
+      "title": "Four state attorneys general sue leading AI companies over safety concerns",
+      "publishedAtSgt": "2026-12-16T20:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 80,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "A coalition of four state attorneys general filed a lawsuit against leading American and Chinese artificial intelligence companies on Wednesday, alleging that they are racing to build increasingly advanced models without properly addressing existing safety issues. AI companies, including Anthropic, OpenAI, Meta and SpaceX, as well as Google and its parent company Alphabet, as defendants.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "29e69d4a54eab2115a01384b4c17ea063edabaeb663f341d4621c11a7a5a0aea",
+      "source": "CNBC",
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "publishedAtSgt": "2026-12-16T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Sam Liccardo of California are introducing a House bill on Wednesday that would freeze new government funding and launch licenses for Elon Musk's SpaceX until a federal investigation is completed concerning Starlink and Starshield restrictions in Ukraine. If enacted, the legislation would pause new federal funding for SpaceX, as well as all new licenses from the Federal Aviation Administration and Federal Communications Commission, until the investigation is done.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "2f2d263cb1b91a6767598bbd76f8b261f614480bbe23225346299222eeed5a6e",
+      "source": "CNBC",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "publishedAtSgt": "2026-12-16T18:21:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_geopolitical_economic_description",
+      "summary": "The Trump administration wrapped up the G20 summit with a statement that prioritizes economic growth, energy security and innovation — but fails to mention climate change or the Russia-Ukraine war. President Donald Trump's golf resort in Miami, Florida, was largely overshadowed by tensions between Washington and Ukraine's allies, with Trump saying at one point that he doesn't respect some G20 world leaders \"in the slightest.\" In the Doral Declaration, most G20 leaders committed to advancing...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
+      "source": "CNBC",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Investor fears around inflation, hawkish monetary policy and artificial intelligence have driven volatility in financial markets, with turbulence in American indexes becoming more pronounced at the tail end of 2026. \"Japan equities' trajectory will likely be shaped by higher-for-longer interest rates and the market's AI growth outlook,\" Nicholas Gwee, a portfolio strategist at the Royal Bank of Canada, said in a note.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "3d684c0e689b3373fb3ffd8efdeb9be61e45d5cc84b1b29ce4240f57a821b2d9",
+      "source": "CNBC",
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "publishedAtSgt": "2026-12-16T15:34:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields held steady early Wednesday after yields fell for two straight sessions, as investors continued to seek safety in government bonds amid this week's equities sell-off. The yield on the 2-year Treasury note, which typically moves in line with short-term Federal Reserve interest rate decisions, also held firm at 4.6894%. Bond yields ended lower for the second consecutive trading session Tuesday after investors turned to fixed income for safety amid the ongoing sell-off in U.S.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:28+08:00"
+    },
     {
       "id": "afdb411d8e16a1b7642707e29f19ead0d8423a97ac39fa9477726c372e4bf4c5",
       "source": "CNBC",
@@ -1509,82 +1587,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-10T12:18:59+08:00"
-    },
-    {
-      "id": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
-      "source": "CNBC",
-      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "publishedAtSgt": "2026-12-09T20:52:46+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "Shares of auto giant Stellantis have fallen to their lowest level since the formation of the group in early 2021, as analysts cast serious doubt over its 60-billion-euro ($65 billion) turnaround plan to restore profitability. Milan-listed shares of Stellantis fell 1% on Wednesday morning, reversing earlier gains and notching fresh record lows.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "id": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
-      "source": "CNBC",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "publishedAtSgt": "2026-12-09T20:52:38+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The unusual direct email to members of the Fed's top governing body — sent days before a Fed meeting — is an escalation of Trump's efforts to push the central bank to cut interest rates, even as inflation remains well above the Fed's 2% target. The Fed's independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "id": "3feef17079283cff75c5af3c6412322a590a44d5fe6023cd0706d664469428df",
-      "source": "CNBC",
-      "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-      "publishedAtSgt": "2026-12-09T20:21:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "With Nvidia shares having nearly given back most of their gains since CEO Jensen Huang returned to the company, and with Mr. The $300 billion market-cap hyperscaler is one of the most central players in Nvidia's sprawling web of AI connectedness. \"Oracle credit spreads have widened over 200 basis points since Oracle's last earnings, taking it from investment grade to high yield,\" said Zed Francis, CIO and Co-Founder of Convexitas.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "id": "b875b2ee9fc155ea09e7ee32b8789ddbb6b38612bd388e09ddcfafa91d3112da",
-      "source": "CNBC",
-      "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
-      "publishedAtSgt": "2026-12-09T20:11:58+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Last week, Fed Chairman Kevin Warsh had called President Donald Trump to laud the strength of the American economy, saying he'd \"never seen an economy like this ever before.\" But the praise has not been enough to change the president's mind about the role of rate cuts in supporting U.S. Stock futures are slipping as investors await the Fed's decision, with markets pricing in a near-certain 25-basis-point hike to a benchmark range of 4% to 4.25%.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
-    },
-    {
-      "id": "b7f14657ba6db6576bd08752c89031c4d80c6f9a59af6b48747131b7b286bd09",
-      "source": "CNBC",
-      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "publishedAtSgt": "2026-12-09T20:00:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The average contract interest rate for 30-year fixed-rate mortgages with conforming loan balances, $832,750 or less, increased to 7.35% from 7.28%, with points increasing to 0.82 from 0.78, including the origination fee, for loans with a 20% down payment. On luxury homebuilder Toll Brothers' quarterly earnings call with analysts Tuesday, Executive Chairman Doug Yearley said, \"A rapid rise in rates, a steep decline in the stock market, consumer confidence at all time lows, the geopolitical...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
     }
   ]
 }

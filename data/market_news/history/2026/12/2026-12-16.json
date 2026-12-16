@@ -5,6 +5,84 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
+      "source": "CNBC",
+      "title": "Four state attorneys general sue leading AI companies over safety concerns",
+      "publishedAtSgt": "2026-12-16T20:25:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 80,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "A coalition of four state attorneys general filed a lawsuit against leading American and Chinese artificial intelligence companies on Wednesday, alleging that they are racing to build increasingly advanced models without properly addressing existing safety issues. AI companies, including Anthropic, OpenAI, Meta and SpaceX, as well as Google and its parent company Alphabet, as defendants.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "29e69d4a54eab2115a01384b4c17ea063edabaeb663f341d4621c11a7a5a0aea",
+      "source": "CNBC",
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "publishedAtSgt": "2026-12-16T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Sam Liccardo of California are introducing a House bill on Wednesday that would freeze new government funding and launch licenses for Elon Musk's SpaceX until a federal investigation is completed concerning Starlink and Starshield restrictions in Ukraine. If enacted, the legislation would pause new federal funding for SpaceX, as well as all new licenses from the Federal Aviation Administration and Federal Communications Commission, until the investigation is done.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "2f2d263cb1b91a6767598bbd76f8b261f614480bbe23225346299222eeed5a6e",
+      "source": "CNBC",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "publishedAtSgt": "2026-12-16T18:21:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_geopolitical_economic_description",
+      "summary": "The Trump administration wrapped up the G20 summit with a statement that prioritizes economic growth, energy security and innovation — but fails to mention climate change or the Russia-Ukraine war. President Donald Trump's golf resort in Miami, Florida, was largely overshadowed by tensions between Washington and Ukraine's allies, with Trump saying at one point that he doesn't respect some G20 world leaders \"in the slightest.\" In the Doral Declaration, most G20 leaders committed to advancing...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
+      "source": "CNBC",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Investor fears around inflation, hawkish monetary policy and artificial intelligence have driven volatility in financial markets, with turbulence in American indexes becoming more pronounced at the tail end of 2026. \"Japan equities' trajectory will likely be shaped by higher-for-longer interest rates and the market's AI growth outlook,\" Nicholas Gwee, a portfolio strategist at the Royal Bank of Canada, said in a note.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
+    },
+    {
+      "id": "3d684c0e689b3373fb3ffd8efdeb9be61e45d5cc84b1b29ce4240f57a821b2d9",
+      "source": "CNBC",
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "publishedAtSgt": "2026-12-16T15:34:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields held steady early Wednesday after yields fell for two straight sessions, as investors continued to seek safety in government bonds amid this week's equities sell-off. The yield on the 2-year Treasury note, which typically moves in line with short-term Federal Reserve interest rate decisions, also held firm at 4.6894%. Bond yields ended lower for the second consecutive trading session Tuesday after investors turned to fixed income for safety amid the ongoing sell-off in U.S.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T20:33:28+08:00"
+    },
+    {
       "id": "afdb411d8e16a1b7642707e29f19ead0d8423a97ac39fa9477726c372e4bf4c5",
       "source": "CNBC",
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -209,6 +287,6 @@
       "collectedAtSgt": "2026-12-16T08:32:52+08:00"
     }
   ],
-  "articleCount": 13,
-  "updatedAtSgt": "2026-12-16T08:32:52+08:00"
+  "articleCount": 18,
+  "updatedAtSgt": "2026-12-16T20:33:28+08:00"
 }
