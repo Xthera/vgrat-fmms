@@ -5,6 +5,99 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "b7587eaa5910ed1832110fda180be66771211484b16af2cb12deab24ad14c8ff",
+      "source": "CNBC",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "publishedAtSgt": "2026-12-15T23:45:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "A sharp drop in gasoline prices pushed wholesale inflation lower in November, though underlying price pressures were stronger than expected, according to a Bureau of Labor Statistics report Tuesday. The readings come with the Federal Reserve plotting its next monetary policy moves after the central bank last week raised its key interest rate by a quarter percentage point.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
+    },
+    {
+      "id": "8ee059ef54a19aa552387d5a5c23ea4c34f17a99a254c6880df22422c66e7c3f",
+      "source": "CNBC",
+      "title": "Trade tensions and the tech trade keep investors on the sidelines",
+      "publishedAtSgt": "2026-12-15T22:38:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Trade tensions, the tech rollercoaster, and Anthropic's lockup expiration will dominate today's headlines, with investors sitting on the sidelines as these market-moving forces collide. Highline's Ben Emons predicts another short rollover near the deadline, \"possibly with more conditions attached.\" - Analysis: HSBC's Fred Neumann told CNBC that there is a risk \"that U.S.-China trade friction resurfaces in 2027, and G20 marks one of the last opportunities to avert this.\" Nvidia shares have...",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
+    },
+    {
+      "id": "812f120a9525ee4c5cdbb7e32b37051b25c758fa36b656d0ea1f0b5246fb8ea5",
+      "source": "CNBC",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "publishedAtSgt": "2026-12-15T21:30:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "category": "MARKET",
+      "relevanceScore": 95,
+      "relevanceReason": "business_market_event",
+      "summary": "Irregular, the startup linked to rogue agent breaches from OpenAI, Anthropic and Meta, sees a major market for artificial intelligence model testing as the pace of development shows no signs of a slowdown. The startup on Tuesday announced a $200 million raise at a $1.5 billion valuation, in a funding round led by Greenoaks.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
+    },
+    {
+      "id": "80dbd2a408782a817e72be8b8a6ce4dec200156ebd9e36f1b9ae7e98025bf693",
+      "source": "CNBC",
+      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "publishedAtSgt": "2026-12-15T20:45:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Australia's central bank said Tuesday it had sold nearly half its gold holdings, converting the proceeds into foreign currency it could deploy quickly if it needed to support the Australian dollar. The central bank will keep the 7.2 billion Australian dollars ($4.65 billion) in proceeds as foreign currency. With unemployment at a five-year high, economic growth cooling and inflation at 4.9%, markets are now pricing in an easing cycle beginning in mid-2027, according to LSEG data.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
+    },
+    {
+      "id": "73ad3983db2f05e0c1d62c6033c428beeccadf3dcfa714c6466734090f5981d2",
+      "source": "CNBC",
+      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "publishedAtSgt": "2026-12-15T20:24:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Watchers of the stock market have argued repeatedly in recent weeks that professional investors have cut back their equity positions enough, semiconductor stocks got oversold enough, valuations have receded enough and longer-term uptrends were tested enough to prompt a decent recovery effort. Maybe the tape has indeed been de-risked by six months of valuation compression, a 40% collapse in semi stocks and the rise of the AI skepticism.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
+    },
+    {
+      "id": "6768d4016fc0522df7ce029cec1e8b96b62dca8f2a32b5f2477807c6f86cd3e1",
+      "source": "CNBC",
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "publishedAtSgt": "2026-12-15T16:33:48+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "He pointed out that to purchase American goods worth $500 billion, India will have to nearly double its annual merchandise imports from the U.S., which would erode its trade surplus with the U.S. Preferential tariff edge for India Washington is one of New Delhi's biggest trading partners, with the goods and services trade between the two sides standing at $250 billion in 2025, so a stable U.S.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
+    },
+    {
       "id": "d60b5cc041c6ecd3acb4441e08063fe7e7bbb47602ae22222d8404a55c3f3566",
       "source": "CNBC",
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -178,6 +271,6 @@
       "collectedAtSgt": "2026-12-15T11:50:54+08:00"
     }
   ],
-  "articleCount": 11,
-  "updatedAtSgt": "2026-12-15T11:50:55+08:00"
+  "articleCount": 17,
+  "updatedAtSgt": "2026-12-16T08:32:55+08:00"
 }

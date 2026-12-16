@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "afdb411d8e16a1b7642707e29f19ead0d8423a97ac39fa9477726c372e4bf4c5",
+      "source": "CNBC",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "publishedAtSgt": "2026-12-16T08:28:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 102,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Weighing on the country's trade deficit, Japan's imports surged 27.5%, against Reuters estimates of a 25.7% growth. Japan's import increase has mostly been due to higher oil price owed to the Iran war, with revised GDP numbers for the third quarter showing that the increase in imports weighed on Japan's economic growth, contributing a 0.5 percentage point drag to a 0.2% quarterly contraction.",
+      "feeds": [
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "af1e86e1b0681a86de1b7418341535bc614d50e9c8ab5a48e0d3ef4a8181cd80",
+      "source": "CNBC",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "publishedAtSgt": "2026-12-16T07:41:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman pitched their vision for artificial intelligence regulation during meetings with members of Congress and the Trump administration in Washington on Tuesday, CNBC has confirmed. The executives reiterated their push for mandatory safety standards and floated a potential new federal agency focused on AI, according to an OpenAI spokesperson.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "f00f7c9364a816a791cd146906029be7d2a62c627e1722f6659a92f9a0f459ed",
+      "source": "CNBC",
+      "title": "Jim Cramer shares three rules for navigating this brutal stock market",
+      "publishedAtSgt": "2026-12-16T07:28:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/jim-cramer-shares-three-rules-for-navigating-this-brutal-stock-market.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "CNBC's Jim Cramer said Tuesday that one of the biggest mistakes investors can make in this punishing stock market is being too bold. The moves mirrored Monday's losing session, with early gains evaporating as bank and tech stocks came under pressure. Concerns about the financing of artificial intelligence infrastructure and the prospect of additional Federal Reserve interest rate hikes next year have weighed on investor sentiment.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "643991a83991f511366169157bed469f7e65c8752064f80ccbe47d5b86314585",
+      "source": "CNBC",
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "publishedAtSgt": "2026-12-16T07:16:22+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Nvidia shares continued their fall this week, retreating 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded further. The stock on last Thursday's close had slipped below its Nov. Lawmakers have also pressed Nvidia on how its export-controlled artificial intelligence chips reached China.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "e86e191ed8498cf35b847c559fa2d129c84c1d650751422c75891959838f16a8",
+      "source": "CNBC",
+      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+      "publishedAtSgt": "2026-12-16T07:05:19+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The message came from an investor I met during my days as a reporter at Yahoo Finance. A venture investor and a founder who raised millions, both Black women, told me the Uncle Nearest saga should be a lesson in over-communicating with investors, even if the truth isn't always rosy. In our conversation, I realized Johnson had mastered an element of leadership I didn't have all those years ago when that investor approached me about funding Brown Ambition.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
+    },
+    {
+      "id": "bef76a76264da742d40373fbcca320d46fe6ef87fdb47b2e8264b989caf4fb2e",
+      "source": "CNBC",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "publishedAtSgt": "2026-12-16T06:12:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "WisdomTree received a no-action letter from the Securities and Exchange Commission's Division of Investment Management on Tuesday indicating that the SEC would take no enforcement action if the fund manager proceeded with tokenization of a core stock market index ETF to trade similarly to a traditional ETF share class on a major exchange.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
+    },
+    {
+      "id": "1763a55311c123927156d9247d62c4f1ffb84a8cac06e474d69be31a55c49998",
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+      "publishedAtSgt": "2026-12-16T05:02:35+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The yield on the 2-year Treasury note, which reacts most to short-term Federal Reserve interest rate policy, dropped more than 5 basis points to 4.683%. The 10-year yield was higher earlier in the day after the latest economic report showed core wholesale inflation remains elevated, even in the face of weaker energy prices. equities, which saw investors rotate into bonds as bank and tech stocks tanked.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "7554e151003d4470650ff88284248068c099edf6c2a91a0bb19e2a692a2d55d7",
+      "source": "CNBC",
+      "title": "Oracle pops 10% as analysts applaud earnings momentum",
+      "publishedAtSgt": "2026-12-16T05:01:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oracle shares rose 9.9% on Tuesday, a day after the software maker reported strong results, as analysts grew more confident about its ability to capitalize on artificial intelligence infrastructure demand. government rule restricting access to AI computing power. But Oracle pointed to business from Alphabet and Meta, a relief to investors concerned about heavy dependence on OpenAI, which said it would spend over $300 billion with Oracle.",
+      "feeds": [
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "8b34eb4a208a91790aa7684bd2125ea66be94fe8795971ecef1bdf06c6755626",
+      "source": "CNBC",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "publishedAtSgt": "2026-12-16T04:34:26+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "New York Federal Reserve President John Williams expressed confidence Tuesday that inflation will continue to drift lower, but said he also sees the central bank needing to continue to raise interest rates. Williams said he foresees a scenario where economic growth is strong and stable, unemployment continues to fall to as low as 3.75% and inflation eventually gets back to the Fed's 2% target by 2029.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
+    },
+    {
+      "id": "b8187b5ce128166aa3d0253b5a690b00869c79fdfd713029201b37371947ee14",
+      "source": "CNBC",
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "publishedAtSgt": "2026-12-16T04:10:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Apple shares have spent much of the year marching to the beat of its own drum, sitting out the AI rally as it took a more prudent approach to the AI buildout. In November, cracks in Nvidia set off an explosion of uncertainty that had been building for months over AI spending, sticky inflation and a hawkish Fed. Rather, it's that the stock stays relatively distanced from the AI trade and that its options continue to capture realized volatility, even through shifts in the market landscape.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
+    },
+    {
+      "id": "b5dc64dbe95b47ed2a43da49ca7a60e5844f68d81761e441e4770a6a394f5c49",
+      "source": "CNBC",
+      "title": "How falling oil prices can take pressure off the Fed and help stocks",
+      "publishedAtSgt": "2026-12-16T03:55:58+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "On Tuesday morning, we bought more shares of Modelo brewer Constellation Brands — a move that increases our exposure to non-AI, defensive stocks. As Jim Cramer wrote in his Sunday column , we understand that Fed Chairman Kevin Warsh seems less concerned about what happens to stocks and more concerned about hot inflation. A continued downward trajectory for oil would keep bringing gas prices down, which would ease a major source of inflation that has ripple effects throughout the economy.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
+    },
+    {
+      "id": "abb3bca3a28c02e6eb8fa7981c7a341ab1e53b0c95f742afbea22db9d3c6da02",
+      "source": "CNBC",
+      "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+      "publishedAtSgt": "2026-12-16T03:09:55+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Harvard economist Jason Furman has been a long-time investor in Vanguard's Total World Stock ETF (VT). VXUS, on the other hand, invests primarily in international stocks and generally qualifies to pass through foreign tax credits, making it potentially more tax-efficient for investors holding international equities in taxable accounts.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    },
+    {
+      "id": "7d35a912408552bde3559b0f1023500f312b0ff2243df9bd7c5825c33492166a",
+      "source": "CNBC",
+      "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "publishedAtSgt": "2026-12-16T00:17:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "category": "MARKET",
+      "relevanceScore": 95,
+      "relevanceReason": "business_market_event",
+      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. The massive data center buildout is rushing to meet ever-increasing demand, but it continues to face barriers, specifically local regulatory issues and energy capacity limitations.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
+    }
+  ],
+  "articleCount": 13,
+  "updatedAtSgt": "2026-12-16T08:32:52+08:00"
+}
