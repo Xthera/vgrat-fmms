@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 11,
+  "analyses": [
+    {
+      "articleId": "95d4bed9401cf4e3d1ddba3544c29d5cea8176f7f897a8cdc202ef8352c21d77",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Warren Buffett's past accumulation of stakes in Japanese trading houses, initiated in 2019 when sentiment was low, has resulted in a nearly $20 billion investment gain, while Berkshire Hathaway completely exited its investment in BYD by early 2025.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Japan",
+        "United States"
+      ],
+      "sectors": [
+        "Trading Companies",
+        "Automotive"
+      ],
+      "investorImpact": "Demonstrates the potential returns of contrarian value investing in international markets and highlights successful long-term capital allocation strategies in Japanese equities.",
+      "reasoning": "The article details a major historical investment success by Berkshire Hathaway in Japanese trading houses and BYD, offering valuable market insights into cross-border value investing.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "publishedAtSgt": "2026-12-02T12:21:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "articleId": "9192a627bbd05959004346671dfbe119df7ba3de3c87caa1568b685463f3b4a2",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Senate Banking Committee Chairman Tim Scott stated he is prepared to compel Commerce Secretary Howard Lutnick to testify regarding Nvidia after Lutnick backed out of a previously agreed-upon appearance.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Potential regulatory or political scrutiny involving key technology firms like Nvidia and government officials can introduce policy uncertainty for semiconductor investors.",
+      "reasoning": "The article highlights political friction between a Senate committee and a Cabinet official regarding a major tech company, introducing regulatory and policy risks relevant to technology sector investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "publishedAtSgt": "2026-12-02T12:20:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "articleId": "6f04cc8923c4b2672ed192be438cb74a063edb9f502f62184ae059f64376fc45",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Rep. Mast stated that Nvidia CEO Jensen Huang exhibited willful blindness regarding national security and chips, with another lawmaker noting Huang was naive about the Chinese Communist Party and its national security laws.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Heightened scrutiny on Nvidia and semiconductor exports to China could lead to increased regulatory headwinds, impacting compliance costs and future market access in the region.",
+      "reasoning": "Classified as TECHNOLOGY due to its focus on Nvidia and semiconductor leadership, with a NEGATIVE sentiment given the criticism from lawmakers regarding national security and China ties. It is relevant for fund monitoring as regulatory scrutiny affects semiconductor valuations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "publishedAtSgt": "2026-12-02T11:32:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "articleId": "06ab833ceaccc06225bb16aa8a5c0074a5f138de8ccd1406ea7fd496d379823e",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Australia's economic growth slowed to a more than one-year low of 1.9% in the third quarter, missing analysts' expectations of 2.1% and reducing the likelihood of further monetary tightening despite persistent inflation.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "Australia"
+      ],
+      "sectors": [
+        "Macroeconomy"
+      ],
+      "investorImpact": "The weaker-than-expected GDP growth reduces pressure on the Reserve Bank of Australia to further hike interest rates, which could impact Australian asset valuations, bond yields, and the Australian dollar.",
+      "reasoning": "Classified as ECONOMIC because it details national GDP growth figures and macroeconomic indicators. Sentiment is NEGATIVE due to missing estimates and slowing growth. Important for monitoring Australian macroeconomic conditions and monetary policy outlook.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "publishedAtSgt": "2026-12-02T09:15:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "articleId": "ebc81f2539487256a180c2c3d701bef38d46f0bddf1910f78891f914e009ec12",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "A Microsoft Outlook outage is expected to cost nearly $500 million in lost revenue, pulling down Microsoft 365 Commercial Cloud year-over-year revenue growth by 1 to 2 percentage points. The incident impacted Microsoft's stock, which ended Tuesday down 2% as the worst performer on the Dow Jones Industrial Average.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The significant revenue impact and stock decline highlight operational risks for mega-cap technology holdings, potentially affecting short-term sentiment and earnings expectations for Microsoft.",
+      "reasoning": "The article reports direct financial and market consequences of a major cloud outage for a leading technology bellwether, making it highly relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "publishedAtSgt": "2026-12-02T08:42:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "articleId": "2b816e14ab65817207e4f79c1eae9d87f61c6409e9523d036a10052678348bf7",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "The House of Representatives has passed the BAAJA permitting bill to overhaul environmental permitting laws, aiming to accelerate the construction of critical energy and technology infrastructure.",
+      "assetClasses": [
+        "Equities",
+        "Infrastructure"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Technology"
+      ],
+      "investorImpact": "The bill's passage benefits companies in the energy and technology sectors by potentially reducing regulatory bottlenecks and speeding up infrastructure buildouts linked to artificial intelligence.",
+      "reasoning": "Classified as GEOPOLITICAL due to legislative action by the House of Representatives, with significant positive implications for energy and technology sectors. It is relevant for fund monitoring as regulatory changes impact infrastructure development.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "publishedAtSgt": "2026-12-02T07:04:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-02T12:42:31+08:00"
+    },
+    {
+      "articleId": "7620aad948d7610a99279413f8ab317651d1675254b6679473e10d0dcf4dec00",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Okta shares dropped 8% after reporting fiscal third-quarter earnings that beat Wall Street expectations but providing guidance that came in light, failing to meet high expectations for cybersecurity firms amid the AI boom.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Investors should note that despite beating current quarter expectations, lower forward guidance can trigger negative near-term price corrections in high-valuation technology and cybersecurity stocks.",
+      "reasoning": "The article is classified under MARKET as it directly covers a company's earnings report and subsequent stock price movement. Sentiment is NEGATIVE due to the 8% drop and light guidance. Fund monitoring relevance is true as it impacts equity holdings in the technology/cybersecurity sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "publishedAtSgt": "2026-12-02T05:33:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "articleId": "e8d527960bd324c7a8a8d4253f0f8ed75b43e3c9c27ed7f77e9ee044427d457e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Disney shares are nearing a once-improbable milestone after a decade of flat to lower performance driven by streaming disruptions to traditional film and television units. Meanwhile, Netflix shares have declined as investors grapple with lackluster viewership.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Communication Services",
+        "Media and Entertainment"
+      ],
+      "investorImpact": "Investors in media and streaming equities should note the changing sentiment and valuation milestones for legacy media giants like Disney versus streaming competitors.",
+      "reasoning": "The article discusses significant stock performance milestones and sector dynamics for major entertainment companies, making it relevant for equity market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Disney shares are nearing a once-improbable milestone",
+      "publishedAtSgt": "2026-12-02T03:27:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "articleId": "f723b2240dfbe839089703e6cea42a78abbce427583e123c9f5d93e64cfcfa6d",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Salesforce options are showing unusual activity ahead of its earnings report. The stock closed at $193.56, significantly below its 52-week high and down 15.5% over the past 20 sessions amid broader software sector debates surrounding artificial intelligence.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Software"
+      ],
+      "investorImpact": "Investors tracking Salesforce or the broader software sector should note the unusual options positioning and recent stock pullback, which may indicate elevated volatility or potential accumulation opportunities ahead of earnings.",
+      "reasoning": "Classified as MARKET because it details stock price movement, options activity, and valuation trends for a major company ahead of earnings. Sentiment is MIXED due to the recent steep stock decline balanced against potential long-term discount opportunities. Fund monitoring relevance is true as it impacts specific equity holdings and derivatives positioning.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Salesforce options are doing something unusual ahead of earnings",
+      "publishedAtSgt": "2026-12-02T03:15:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "articleId": "77d2356ae81e8d05f011dabec2e00b4dc012c26aa9f646128576535e8c5e847a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "As AI financing ramps up, companies such as SpaceX and CoreWeave are looking outside the traditional corporate bond market to access capital, utilizing structured deals for chips, data centers, and neocloud financing.",
+      "assetClasses": [
+        "Corporate Debt",
+        "Structured Finance",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials",
+        "Telecommunications"
+      ],
+      "investorImpact": "Investors must monitor evolving alternative financing structures and capital-raising trends as companies pivot away from conventional corporate bonds to fund heavy AI capital expenditures.",
+      "reasoning": "Classified as MARKET because it discusses shifts in capital raising and corporate financing trends for AI infrastructure. It is important for fund monitoring given the structural changes in how major tech and AI-adjacent firms secure funding.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "publishedAtSgt": "2026-12-02T02:37:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-02T12:42:32+08:00"
+    },
+    {
+      "articleId": "995d82b3ded4d898283dc6c9a57f4ffeac1f00b8e3c85c691b6e005afe308cea",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Black Friday and Cyber Monday holiday sales are projected to top $1 trillion for the first time, demonstrating resilient consumer spending despite persistent inflation and macroeconomic uncertainty, with artificial intelligence also driving significant engagement.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Retail",
+        "Technology"
+      ],
+      "investorImpact": "Strong consumer spending during key holiday periods provides positive signals for retail and consumer discretionary sector earnings, though part of the growth is attributed to inflation.",
+      "reasoning": "Classified as ECONOMIC because it highlights major consumer spending trends and macroeconomic resilience during the holiday shopping season, which is relevant for retail and broader market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "publishedAtSgt": "2026-12-02T02:16:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-02T12:42:33+08:00"
+    }
+  ]
+}
