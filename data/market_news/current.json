@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-17T10:34:19+08:00",
+  "generatedAtSgt": "2026-12-17T19:05:14+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,88 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "ecc16744d9038cb8915f1b28ad643c138dde672b8bb38038cacfbf4aee9b7c6d",
+      "source": "CNBC",
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "publishedAtSgt": "2026-12-17T18:57:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "10 hearing, a reversal Scott called \"troubling and potentially telling.\" Scott demanded that the Commerce Department preserve records related to Nvidia and Megaspeed, a Singapore-based company at the center of suspected chip diversion. They also called for independent, in-person checks of end users before Commerce issues new licenses for advanced AI chips and servers.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "id": "65f87d3edef95d51c8f2358d891b62136eb8bc621b6e2ea45a11d85a6c33b74d",
+      "source": "CNBC",
+      "title": "Treasury yields rise as stocks recover and oil climbs",
+      "publishedAtSgt": "2026-12-17T17:59:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields continued to push higher on Thursday morning, as stocks rebounded and oil prices climbed. The yield on the 10-year note — the benchmark for mortgages, auto loans and credit card debt — was up 5 basis points, to 4.943%. Investors are looking ahead to next week's core Personal Consumption Expenditure price index, one of the Federal Reserve's preferred measures of underlying inflation, which is expected to show an increase of 0.3% for the month of November, according to Trading...",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T19:05:14+08:00"
+    },
+    {
+      "id": "2439056f5e140d365bc40535dc391d7eab0b38e318475f6bf9128f66cca4af9e",
+      "source": "CNBC",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "publishedAtSgt": "2026-12-17T16:56:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada over the past few days, creating an opportunity for New Delhi to catapult exports and strengthen its currency. The world's fastest-growing major economy had finalized a deal with Canada eliminating or cutting tariff and non-tariff barriers on more than 95% of bilateral trade, and on Monday it concluded a long-pending interim trade agreement with Washington that offers Indian exports to the...",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "id": "1df72f9c6f2b98eb21c9eb7f78f4e41cd7e4be417fecc27f257fb0af39be5618",
+      "source": "CNBC",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "publishedAtSgt": "2026-12-17T16:01:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Papua New Guinea aims to nearly double its liquefied natural gas output and become a \"major energy supplier\" in the region, Prime Minister James Marape told CNBC, as ExxonMobil commits $14.5 billion to the Papua LNG project. When asked how this project will benefit the country, he said the revenue could help Papua New Guinea become an upper-middle-income economy within 15 years.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "id": "e9aec5a929d6fe73bd4c48637b1f500f4a5fec6fea86ba379fbdd8e7b155b242",
+      "source": "CNBC",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "publishedAtSgt": "2026-12-17T11:52:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Singapore's non-oil domestic exports growth plunged sharply in November, missing estimates by a wide margin, government data released Thursday showed. Singapore's exports have also been powered by the AI boom, with export growth helping to support the city-state's GDP. \"The sustainability of the global AI investment cycle remains a key risk to Singapore's exports outlook, with investors increasingly scrutinizing returns on AI investment, against a backdrop of tighter financial conditions and...",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
     {
       "id": "8ce98981e3b8cf61bbcf2222864fe23a03a25d1a54dbbaa634bebc45084e524b",
       "source": "CNBC",
@@ -40,6 +122,21 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-17T10:34:19+08:00"
+    },
+    {
+      "id": "916e985eec692b4a2bf56c561450f4a2af80f4c672da83e67b7072b4302f2a87",
+      "source": "CNBC",
+      "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+      "publishedAtSgt": "2026-12-17T06:08:35+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "First, consumer discretionary stocks tend to fall out of favor when the Federal Reserve raises interest rates to cool the economy and bring down inflation. See here for a full list of the stocks.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
     },
     {
       "id": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
@@ -1497,102 +1594,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-11T19:38:11+08:00"
-    },
-    {
-      "id": "5038d27937110d1b89b8b520849a786ae1a4a256ca06b0542b2cd53bcc697e92",
-      "source": "CNBC",
-      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-      "publishedAtSgt": "2026-12-10T08:25:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "President Donald Trump's transactional trade policies and tariffs have strained diplomatic ties with several longtime American allies, pushing them to rethink diplomatic and economic reliance on Washington. It added that India is \"the fastest-growing major economy in the world and an important partner in Canada's efforts to expand our trade and attract new investment.\" Modi and his Canadian counterpart Mark Carney have been working to reset ties between the two countries, which had been...",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
-    },
-    {
-      "id": "7b48e82caa9ef1139843ab1fd87a989748df801b46061a16f88cfe34e2324062",
-      "source": "CNBC",
-      "title": "Senate stumbles on funding proposal, as shutdown looms",
-      "publishedAtSgt": "2026-12-10T08:08:43+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The Senate failed to clear a procedural hurdle on Wednesday to advance a bill to extend government funding as a government shutdown looms. The procedural stumble comes hours after the House passed its own, pared down funding patch on Wednesday. The House version, meanwhile, would largely extends funding at current levels.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
-    },
-    {
-      "id": "9dca778b03a8241f752a1b02ccf368f3b952cee7cd68fc008ba3107e4fe8c96c",
-      "source": "CNBC",
-      "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
-      "publishedAtSgt": "2026-12-10T07:17:22+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "CNBC's Jim Cramer said Wednesday that the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control and preserving the purchasing power of Americans' wealth. \"But if you want those gains to be worth something in the future, because inflation has been brought under control, then you want Warsh to do exactly what he is doing.\" While elevated oil prices and tariffs have contributed significantly to persistent inflation, Cramer argued that robust...",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
-    },
-    {
-      "id": "bf3de8478929edf92326f0e5e8da0c53ded34673ef839cd599e6e6ed292d9d9a",
-      "source": "CNBC",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "publishedAtSgt": "2026-12-10T07:12:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The chipmaker's earnings report lands as Wall Street is turning against the AI buildout trade ahead of the arrival of the new Democrat-controlled Congress in January. However, the concern is all about the future as Broadcom's current growth continues to accelerate, driven by booming demand for its artificial intelligence chips. \"The robust growth continues in Q1 2027,\" he said, adding that AI chip revenue will reach $26 billion in the period.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
-    },
-    {
-      "id": "50e4fb77c79406a00d4d7acfb8b94c5fe34b89d72caea538c6f5717b441e4f4b",
-      "source": "CNBC",
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-      "publishedAtSgt": "2026-12-10T06:59:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Many investors have long believed in what they call a \"Fed put,\" or the idea that the Fed will step in if stocks fall enough. The president had his assistant, Natalie Harp, send an email to Fed governors complaining about the prospect of a rate increase ahead of the central bank's meeting, as CNBC was the first to report.",
-      "feeds": [
-        "latest",
-        "economy"
-      ],
-      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
-    },
-    {
-      "id": "950913e6ac7ae72ccb287d5d5e5ad773409f118eebed564d0ec7ec119254d127",
-      "source": "CNBC",
-      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "publishedAtSgt": "2026-12-10T06:31:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Gundlach noticed a \"remarkable widening\" in the spread of bank loans, which is growing well over 1,000 basis points, he said in an interview with CNBC's \"Closing Bell\" on Wednesday. Gundlach's comments come after the Federal Reserve raised its benchmark interest rate by a quarter percentage point at its final meeting of 2026, which Gundlach called \"one of the most hawkish meetings I can remember in recent times.\" This was the second such hike in 2026.",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-10T12:18:55+08:00"
     }
   ]
 }
