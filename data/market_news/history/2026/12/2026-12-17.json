@@ -5,6 +5,40 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "8ce98981e3b8cf61bbcf2222864fe23a03a25d1a54dbbaa634bebc45084e524b",
+      "source": "CNBC",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "publishedAtSgt": "2026-12-17T09:22:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 84,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Amazon and Microsoft have joined a voluntary White House AI safety pact that six other tech companies signed in September after President Donald Trump said that he had given both companies the go-ahead to do so. \"The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World's most important Technology Companies in September, has been a resounding success,\" Trump said in a Truth Social post.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T10:34:19+08:00"
+    },
+    {
+      "id": "4b1ac487ea1bfbb8e0994b7764f5f20f0ed2e994c797a40cb10617fe12284702",
+      "source": "CNBC",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "publishedAtSgt": "2026-12-17T08:01:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated. Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-17T10:34:19+08:00"
+    },
+    {
       "id": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
       "source": "CNBC",
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -52,6 +86,6 @@
       "collectedAtSgt": "2026-12-17T05:51:02+08:00"
     }
   ],
-  "articleCount": 3,
-  "updatedAtSgt": "2026-12-17T05:51:02+08:00"
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-17T10:34:19+08:00"
 }
