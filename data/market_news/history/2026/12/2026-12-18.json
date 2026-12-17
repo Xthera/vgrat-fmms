@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "d2cfac21e7f08f0f96ade367e868523ff50072efd300f8b7f37ec0d318e1f5e4",
+      "source": "CNBC",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "publishedAtSgt": "2026-12-18T02:13:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "OpenAI is hiring for an investor relations role that will be dedicated to retail investors, a fresh look into how the artificial intelligence lab is thinking about its potential IPO and future life as a public company. The new hire will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy,\" according to the job posting.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "d128aeb009ce3b6f2484f3abab4120a419d87ed24ac2014194584d7e69eacf49",
+      "source": "CNBC",
+      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+      "publishedAtSgt": "2026-12-18T01:08:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "DETROIT — Stellantis on Thursday contested \"press reports and market speculation\" about a potential capital raise and deferrals of payments to suppliers amid a major decline in shares of the transatlantic automaker. The company said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\" The statement follows shares of the company trading at all-time lows this week as investor confidence wanes about the automaker's ability to execute CEO Antonio Filosa's...",
+      "feeds": [
+        "latest",
+        "business",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:46+08:00"
+    },
+    {
+      "id": "f7e5d8a1936517caddbcc274807d2f835b6db8e940152ad6b09f9b0967867a37",
+      "source": "CNBC",
+      "title": "Nike is set to report earnings after the bell. Here's what to expect",
+      "publishedAtSgt": "2026-12-18T01:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Nike is set to report its fiscal second-quarter earnings on Thursday as the sneaker retailer tries to prove to investors that it's rightsizing its business. As part of that strategy, dubbed Pace, Nike said it was opening a new global campus in India, betting big on the region as its next major growth opportunity.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "630eb07c61ba053554341bfa2fe9a28b2cdc565ebab7a1525ac367009cb9e138",
+      "source": "CNBC",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "publishedAtSgt": "2026-12-18T00:27:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Chicago Federal Reserve President Austan Goolsbee warned Thursday that inflationary pressures from artificial intelligence are becoming embedded in the U.S. In a CNBC interview, the policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane, the inflation picture is \"transitioning into something like overheating, demand-driven inflation coming from AI data center buildout.\" \"That's much more dangerous historically because once you get...",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "cc755d0b245e7c170d8f5e04929e3f1aa2351dcb0ef31cbf54b6a42a29c81b6d",
+      "source": "CNBC",
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "publishedAtSgt": "2026-12-18T00:17:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Charles Schwab's Thinkorswim trading platform remained disrupted for a second consecutive day on Thursday, leaving investors with unanswered questions about what caused the failure. The incident comes as concerns about cybersecurity and operational resilience across the financial services industry are escalating, following a spate of outages over the past month that have disrupted bank transactions, air travel and access to 401(k) accounts.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:44+08:00"
+    },
+    {
+      "id": "8d2781fb31411ce0911e96a448c2260eaa818a2f6197bd51c08473e73b5bffe3",
+      "source": "CNBC",
+      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "publishedAtSgt": "2026-12-18T00:04:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Crude oil prices jumped Thursday as Iran escalated attacks on tankers in the Middle East over the past 24 hours. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to incident reports from the United Kingdom Maritime Trade Operations Centre. Security analysts have warned that Iran is likely to escalate its attacks on shipping in the region as the regime runs out of oil revenue due to the U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    }
+  ],
+  "articleCount": 6,
+  "updatedAtSgt": "2026-12-18T02:30:46+08:00"
+}

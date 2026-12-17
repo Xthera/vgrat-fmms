@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-17T19:05:14+08:00",
+  "generatedAtSgt": "2026-12-18T02:30:53+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,198 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "d2cfac21e7f08f0f96ade367e868523ff50072efd300f8b7f37ec0d318e1f5e4",
+      "source": "CNBC",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "publishedAtSgt": "2026-12-18T02:13:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "OpenAI is hiring for an investor relations role that will be dedicated to retail investors, a fresh look into how the artificial intelligence lab is thinking about its potential IPO and future life as a public company. The new hire will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy,\" according to the job posting.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "d128aeb009ce3b6f2484f3abab4120a419d87ed24ac2014194584d7e69eacf49",
+      "source": "CNBC",
+      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+      "publishedAtSgt": "2026-12-18T01:08:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "DETROIT — Stellantis on Thursday contested \"press reports and market speculation\" about a potential capital raise and deferrals of payments to suppliers amid a major decline in shares of the transatlantic automaker. The company said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\" The statement follows shares of the company trading at all-time lows this week as investor confidence wanes about the automaker's ability to execute CEO Antonio Filosa's...",
+      "feeds": [
+        "latest",
+        "business",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:46+08:00"
+    },
+    {
+      "id": "f7e5d8a1936517caddbcc274807d2f835b6db8e940152ad6b09f9b0967867a37",
+      "source": "CNBC",
+      "title": "Nike is set to report earnings after the bell. Here's what to expect",
+      "publishedAtSgt": "2026-12-18T01:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Nike is set to report its fiscal second-quarter earnings on Thursday as the sneaker retailer tries to prove to investors that it's rightsizing its business. As part of that strategy, dubbed Pace, Nike said it was opening a new global campus in India, betting big on the region as its next major growth opportunity.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "630eb07c61ba053554341bfa2fe9a28b2cdc565ebab7a1525ac367009cb9e138",
+      "source": "CNBC",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "publishedAtSgt": "2026-12-18T00:27:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Chicago Federal Reserve President Austan Goolsbee warned Thursday that inflationary pressures from artificial intelligence are becoming embedded in the U.S. In a CNBC interview, the policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane, the inflation picture is \"transitioning into something like overheating, demand-driven inflation coming from AI data center buildout.\" \"That's much more dangerous historically because once you get...",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "cc755d0b245e7c170d8f5e04929e3f1aa2351dcb0ef31cbf54b6a42a29c81b6d",
+      "source": "CNBC",
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "publishedAtSgt": "2026-12-18T00:17:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Charles Schwab's Thinkorswim trading platform remained disrupted for a second consecutive day on Thursday, leaving investors with unanswered questions about what caused the failure. The incident comes as concerns about cybersecurity and operational resilience across the financial services industry are escalating, following a spate of outages over the past month that have disrupted bank transactions, air travel and access to 401(k) accounts.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:44+08:00"
+    },
+    {
+      "id": "8d2781fb31411ce0911e96a448c2260eaa818a2f6197bd51c08473e73b5bffe3",
+      "source": "CNBC",
+      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "publishedAtSgt": "2026-12-18T00:04:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Crude oil prices jumped Thursday as Iran escalated attacks on tankers in the Middle East over the past 24 hours. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to incident reports from the United Kingdom Maritime Trade Operations Centre. Security analysts have warned that Iran is likely to escalate its attacks on shipping in the region as the regime runs out of oil revenue due to the U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
+    },
+    {
+      "id": "4c58bb213f80519e46b9741639e2ed7edfbe0bd2c720e81304e62c4b535fe1e1",
+      "source": "CNBC",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "publishedAtSgt": "2026-12-17T23:09:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.\" The ECB's staff projections estimated economic growth at 1.1% in 2026, followed by a rate of 1.4% for each of the next three...",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "id": "f8fae701f257962fd4a9af113425803d036aacd97bac1fee002b0741db2ff9cd",
+      "source": "CNBC",
+      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+      "publishedAtSgt": "2026-12-17T22:25:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Trump Account holders are expected to start receiving SpaceX shares next week as part of a previous pledge, CEO Elon Musk said late Wednesday. \"Looks like @USTreasury will most likely distribute the shares on Tuesday,\" he wrote. This is the first widespread stock donation into the new investment accounts for kids.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "id": "28ebcc5edfc7661f14400f5c05b9954dd7d5558da3da867403be9f5670ef2873",
+      "source": "CNBC",
+      "title": "Proptech funding falls in 2026, but construction is a clear winner",
+      "publishedAtSgt": "2026-12-17T22:04:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. Venture capital investment in property technology fell sharply in 2026, but some strong themes emerged from the specific fundraising. With heavy focus on and investment in data centers this year, technology relating to energy infrastructure attracted significant capital.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "id": "29847e901e228a325edd85795ad79aa3d75189bf3c6b867fc721edad32a40895",
+      "source": "CNBC",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "publishedAtSgt": "2026-12-17T21:51:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks. \"We're going to see the new CrowdStrikes, the new Palo Altos come up down the line.\" Ramzan has more than 20 years of experience in the cybersecurity space — serving as chief technology officer at several firms including RSA Security. \"As technology proliferates, we'll see a world in which those niche areas become the more prominent critical security problems,\" Ramzan said.",
+      "feeds": [
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
+    },
+    {
+      "id": "3dc192166d343cf972b0abb0b2757958ffc73c70e5c42e6f2f536ca21cea331b",
+      "source": "CNBC",
+      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "publishedAtSgt": "2026-12-17T20:43:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Micron Technology led chip stocks higher on Wednesday, rising nearly 8% after Apple announced an $8.5 billion deal with the chipmaker to boost development of memory chips in the U.S. Global chip stocks also rallied with Be Semiconductor, ASM International, and STMicroelectronics all up over 4% in early European trade. Bank stocks ended Wednesday's trading session slightly higher after a 12-day losing streak.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
+    },
+    {
+      "id": "0c83293970ed9b426fe2c384ef36455912de7298fb284910cc972d706ef5c786",
+      "source": "CNBC",
+      "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+      "publishedAtSgt": "2026-12-17T19:40:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Auto giant Stellantis has fallen behind its French rival Renault in market value, as investors continue to question the Jeep maker's overhaul strategy to restore profitability. Shares in the company, which owns household names including Dodge, Fiat, Chrysler and Peugeot, are down more than 72% year-to-date, bringing its market value to about 7.5 billion euros ($8 billion), according to LSEG data. Renault, whose Paris-listed stock has fallen by nearly 25% in 2026, is worth around 8 billion euros.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
     {
       "id": "ecc16744d9038cb8915f1b28ad643c138dde672b8bb38038cacfbf4aee9b7c6d",
       "source": "CNBC",
@@ -1399,201 +1591,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-11T03:54:37+08:00"
-    },
-    {
-      "id": "c94dfd87773eb6b1aedf01d9f891b1750527743946db82170c8a5888aec12df5",
-      "source": "CNBC",
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "publishedAtSgt": "2026-12-11T02:22:39+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "Affirm currently works with bank partners and roughly 200 capital markets investors to fund its lending business through a combination of warehouse credit facilities, securitizations and agreements to sell loans to outside investors. \"Affirm Bank is a long-term investment in making honest credit the expectation, not the exception,\" Affirm CEO Max Levchin said in a statement. Affirm said its existing bank partners and capital markets investors will remain central to its business.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
-    },
-    {
-      "id": "99880773f7d3d23de62d8b5a23ba3c76338cc215678ca785970bd5e5894b00e0",
-      "source": "CNBC",
-      "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-      "publishedAtSgt": "2026-12-11T01:43:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Morgan also agrees, to a point, saying that \"substantial new oil supply should more than offset geopolitical disruptions, allowing global oil balances to normalize even as both conflicts persist.\" My take → It's important to note that, as of this writing, the Yemeni terror group Houthis continue to attack both civilian targets and energy facilities in Saudi Arabia.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
-    },
-    {
-      "id": "3acec6658acb09a06ae46226b77a3f6f272bda466f163e69d2ac2d546bb50601",
-      "source": "CNBC",
-      "title": "Nvidia’s China problem: A map through the indictments",
-      "publishedAtSgt": "2026-12-11T01:31:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 52,
-      "relevanceReason": "supporting_technology_description",
-      "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
-    },
-    {
-      "id": "1074d90ea97233b506cc65fb5fd154854fcd765522ffd2f8e289e5b19e31d055",
-      "source": "CNBC",
-      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-      "publishedAtSgt": "2026-12-11T01:01:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"We believe this puts IBM in a unique position to capture the enormous economic opportunity ahead.\" The projection comes as IBM lays out its roadmap for investors on the progress toward fault-tolerant quantum computing at its \"Quantum Day\" event in New York. The company has been a key collaborator in the development of post-quantum cryptography, helping to develop some of the National Institute of Standards and Technology's post-quantum cryptography standards guiding organizations on the...",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:35+08:00"
-    },
-    {
-      "id": "e8e24b1592f70417a383ecc6e99b7bb133a258fbf5a39bbc36b92b7c22ba0c93",
-      "source": "CNBC",
-      "title": "Congress tries to squeeze chip export controls through year-end logjam",
-      "publishedAtSgt": "2026-12-11T00:53:07+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Congress is trying to muscle a set of closely watched chip export controls through an end-of-year logjam, as the body also scrambles to avoid yet another government shutdown. The annual defense authorization bill includes language from three export control bills intended to stop advanced artificial intelligence chips from falling into the hands of China.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
-    },
-    {
-      "id": "8d7496a4fd9ab2a6c24ad1d10c7e2ec3dbe867278fdff7cafc49e30bdbdfabd1",
-      "source": "CNBC",
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "publishedAtSgt": "2026-12-11T00:34:49+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 62,
-      "relevanceReason": "supporting_economic_description",
-      "summary": "The report comes a day after the Federal Reserve approved a quarter percentage point increase in benchmark interest rates, citing a need to get inflation back down to the central bank's 2% target. Fed policymakers use the personal consumption expenditures price index as their main inflation forecasting tool, though the CPI is part of the central bank dashboard when evaluating conditions.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
-    },
-    {
-      "id": "277cccf79e2b64d96a5d3a21e259e9eb9415c27c6499a9aaae3dd84ebfa6fd62",
-      "source": "CNBC",
-      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-      "publishedAtSgt": "2026-12-11T00:11:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "On Thursday morning, the Swiss National Bank announced it was holding its key interest rate at 0%, despite rising inflation. \"We should pay the lowest Interest Rate in the World.\" Switzerland's hold at 0% means its central bank has the lowest benchmark interest rate in the world, with its key rate remaining notably lower than those of the European Central Bank, the Fed and the Bank of England at 2.5%, 4% to 4.25%, and 4%, respectively.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
-    },
-    {
-      "id": "fdd7875d23deef6c24f8cbcb2395c71fff7af6c0c3d75f4b4ecc85b58f9ed2f6",
-      "source": "CNBC",
-      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-      "publishedAtSgt": "2026-12-10T22:47:26+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Crypto investors like to talk in terms of cycles, referencing a four-year cycle related to halving events which the recent selling tracked. \"Outflows, where we see it, generally it seems to be that the largest contributor to those outflows is a reversal in a subset of the ETF investor base that is comprised of hedge funds,\" said BlackRock's head of digital assets Robert Mitchnick on CNBC's \"ETF Edge\" last week, referring to funds that trade on price arbitrage in bitcoin and saw the...",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:41+08:00"
-    },
-    {
-      "id": "6e4a10f92cb7d2ccae98995cb8febe08cc3af2933123f7d21f52bcf922e38f92",
-      "source": "CNBC",
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "publishedAtSgt": "2026-12-10T20:52:50+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "retail spending remained subdued in November but shoppers came out in force as the all-important holiday shopping season kicked off, according to the latest CNBC/NRF Retail Monitor. Seasonally adjusted sales rose 3.4% in November from the same month a year ago, marking the weakest 12-month growth rate since June 2025.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:41+08:00"
-    },
-    {
-      "id": "3d03e2a19725923edddbef7305d68097e86675eed92d1f6eb07bf9307600711d",
-      "source": "CNBC",
-      "title": "The Fed hiked — now all eyes are on CPI",
-      "publishedAtSgt": "2026-12-10T19:43:44+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Today, a key inflation reading provides the next test for the rate path. While the Federal Reserve's rate hike may have come as no surprise to the market, signals that further tightening is still to come, gave investors more to digest. - Counterpoint: RBC's Frances Donald told CNBC the extra half-point of tightening implied by the Fed's new projections won't break the economy, but it will \"hurt the areas that are already hurting\" and probably won't have a significant impact on inflation.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:42+08:00"
-    },
-    {
-      "id": "c3895fa2af9456f1f6156ed044a74a666b27c2c94fb8f8a6f8a40748ec4bc308",
-      "source": "CNBC",
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "publishedAtSgt": "2026-12-10T15:18:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Brown alleges that Supermicro circulated a memo to sales staff in July 2023 touting a deal involving Nvidia hardware that the memo said had been delivered to the University of Science and Technology of China. Charu Chanana, chief investment strategist at Saxo Singapore, said the lawsuit's timing was \"particularly unfortunate\" given that investors are already questioning artificial intelligence spending sustainability.",
-      "feeds": [
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T03:54:42+08:00"
-    },
-    {
-      "id": "0bc5c173c9558456d0e7b1c37899173e174b0f9495302ac2f6ae09bd1b8dd5ea",
-      "source": "CNBC",
-      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-      "publishedAtSgt": "2026-12-10T14:34:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Hedge fund returns fell for the third straight month in November, racking up their longest losing streak since April 2025, as the artificial intelligence-related sell-off rattled technology bets. Macro funds, which trade geopolitical and macroeconomic themes such as central bank policy and elections, using rates, currencies, equities, commodities and more, fell 2.98%.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T19:38:11+08:00"
     }
   ]
 }

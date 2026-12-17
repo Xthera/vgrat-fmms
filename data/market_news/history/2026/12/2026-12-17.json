@@ -5,6 +5,99 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "4c58bb213f80519e46b9741639e2ed7edfbe0bd2c720e81304e62c4b535fe1e1",
+      "source": "CNBC",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "publishedAtSgt": "2026-12-17T23:09:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.\" The ECB's staff projections estimated economic growth at 1.1% in 2026, followed by a rate of 1.4% for each of the next three...",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "id": "f8fae701f257962fd4a9af113425803d036aacd97bac1fee002b0741db2ff9cd",
+      "source": "CNBC",
+      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+      "publishedAtSgt": "2026-12-17T22:25:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Trump Account holders are expected to start receiving SpaceX shares next week as part of a previous pledge, CEO Elon Musk said late Wednesday. \"Looks like @USTreasury will most likely distribute the shares on Tuesday,\" he wrote. This is the first widespread stock donation into the new investment accounts for kids.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "id": "28ebcc5edfc7661f14400f5c05b9954dd7d5558da3da867403be9f5670ef2873",
+      "source": "CNBC",
+      "title": "Proptech funding falls in 2026, but construction is a clear winner",
+      "publishedAtSgt": "2026-12-17T22:04:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. Venture capital investment in property technology fell sharply in 2026, but some strong themes emerged from the specific fundraising. With heavy focus on and investment in data centers this year, technology relating to energy infrastructure attracted significant capital.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "id": "29847e901e228a325edd85795ad79aa3d75189bf3c6b867fc721edad32a40895",
+      "source": "CNBC",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "publishedAtSgt": "2026-12-17T21:51:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks. \"We're going to see the new CrowdStrikes, the new Palo Altos come up down the line.\" Ramzan has more than 20 years of experience in the cybersecurity space — serving as chief technology officer at several firms including RSA Security. \"As technology proliferates, we'll see a world in which those niche areas become the more prominent critical security problems,\" Ramzan said.",
+      "feeds": [
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
+    },
+    {
+      "id": "3dc192166d343cf972b0abb0b2757958ffc73c70e5c42e6f2f536ca21cea331b",
+      "source": "CNBC",
+      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "publishedAtSgt": "2026-12-17T20:43:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Micron Technology led chip stocks higher on Wednesday, rising nearly 8% after Apple announced an $8.5 billion deal with the chipmaker to boost development of memory chips in the U.S. Global chip stocks also rallied with Be Semiconductor, ASM International, and STMicroelectronics all up over 4% in early European trade. Bank stocks ended Wednesday's trading session slightly higher after a 12-day losing streak.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
+    },
+    {
+      "id": "0c83293970ed9b426fe2c384ef36455912de7298fb284910cc972d706ef5c786",
+      "source": "CNBC",
+      "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+      "publishedAtSgt": "2026-12-17T19:40:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Auto giant Stellantis has fallen behind its French rival Renault in market value, as investors continue to question the Jeep maker's overhaul strategy to restore profitability. Shares in the company, which owns household names including Dodge, Fiat, Chrysler and Peugeot, are down more than 72% year-to-date, bringing its market value to about 7.5 billion euros ($8 billion), according to LSEG data. Renault, whose Paris-listed stock has fallen by nearly 25% in 2026, is worth around 8 billion euros.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
       "id": "ecc16744d9038cb8915f1b28ad643c138dde672b8bb38038cacfbf4aee9b7c6d",
       "source": "CNBC",
       "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -183,6 +276,6 @@
       "collectedAtSgt": "2026-12-17T05:51:02+08:00"
     }
   ],
-  "articleCount": 11,
-  "updatedAtSgt": "2026-12-17T19:05:14+08:00"
+  "articleCount": 17,
+  "updatedAtSgt": "2026-12-18T02:30:53+08:00"
 }
