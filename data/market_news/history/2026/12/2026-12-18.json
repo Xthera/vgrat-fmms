@@ -5,6 +5,38 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
+      "source": "CNBC",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "publishedAtSgt": "2026-12-18T06:01:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The stock, which is up about 200% this year, slid more than 5% in extended trading. Heading into the report, Micron shares were down about 20% in the fourth calendar quarter, though they've still tripled this year as the memory maker continues to benefit from the artificial intelligence boom. Micron has also poured concrete at the first of four new memory fabs in Clay, New York, where the total $100 billion investment is bringing 9,000 direct jobs to a region that was once a manufacturing hub.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T06:54:22+08:00"
+    },
+    {
+      "id": "59b04b920a1d8574815be2505339ac2af2f51611c95677886b3f46bfc7a5e15b",
+      "source": "CNBC",
+      "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+      "publishedAtSgt": "2026-12-18T05:14:42+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Some workers are facing delays in filing for unemployment benefits or receiving payments after cyberattacks disrupted state unemployment insurance systems this month. Unemployment benefits are a temporary source of cash payments for eligible workers who lose their jobs through no fault of their own.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T06:54:22+08:00"
+    },
+    {
       "id": "d2cfac21e7f08f0f96ade367e868523ff50072efd300f8b7f37ec0d318e1f5e4",
       "source": "CNBC",
       "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
@@ -104,6 +136,6 @@
       "collectedAtSgt": "2026-12-18T02:30:45+08:00"
     }
   ],
-  "articleCount": 6,
-  "updatedAtSgt": "2026-12-18T02:30:46+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-18T06:54:22+08:00"
 }
