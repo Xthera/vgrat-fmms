@@ -1,10 +1,66 @@
 {
-  "generatedAtSgt": "2026-12-18T02:47:36.275069+08:00",
+  "generatedAtSgt": "2026-12-18T07:10:18.712327+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 178,
+  "articleCount": 180,
   "analyses": [
+    {
+      "articleId": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Micron reported earnings that beat expectations with revenue more than quadrupling, benefiting from the artificial intelligence boom, yet its stock slid more than 5% in extended trading following significant gains earlier in the year.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Despite strong fundamental performance and earnings beats driven by AI demand, profit-taking or high expectations can cause stock price drops, signaling volatility for semiconductor equities.",
+      "reasoning": "The article is classified as MARKET because it details quarterly earnings and stock price movements for a major company, with mixed sentiment due to strong financial results contrasting with a declining share price.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "publishedAtSgt": "2026-12-18T06:01:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T06:54:22+08:00"
+    },
+    {
+      "articleId": "59b04b920a1d8574815be2505339ac2af2f51611c95677886b3f46bfc7a5e15b",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "Recent cyberattacks have disrupted state unemployment insurance systems, causing delays for workers trying to file claims or receive temporary cash payments.",
+      "assetClasses": [],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Government",
+        "Technology"
+      ],
+      "investorImpact": "The disruptions are localized to state unemployment insurance systems and do not present a systemic risk to broader financial markets or major asset classes.",
+      "reasoning": "Classified as ECONOMIC because it impacts state unemployment payments and labor metrics, but rated LOW importance and false for fund monitoring as it represents localized administrative disruptions rather than actionable macroeconomic or market-moving intelligence.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+      "publishedAtSgt": "2026-12-18T05:14:42+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-18T06:54:22+08:00"
+    },
     {
       "articleId": "d2cfac21e7f08f0f96ade367e868523ff50072efd300f8b7f37ec0d318e1f5e4",
       "relevant": true,
