@@ -1,10 +1,161 @@
 {
-  "generatedAtSgt": "2026-12-18T07:10:18.712327+08:00",
+  "generatedAtSgt": "2026-12-18T15:02:24.385636+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 180,
+  "articleCount": 185,
   "analyses": [
+    {
+      "articleId": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "South Korea's central bank is facing a potential historic strike for the first time since its establishment in 1950, driven by employee backlash against a proposed relocation outside Seoul and concerns regarding central bank independence and international credibility.",
+      "assetClasses": [
+        "Currencies",
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "South Korea",
+        "Seoul"
+      ],
+      "sectors": [
+        "Banking",
+        "Financials"
+      ],
+      "investorImpact": "A strike at the Bank of Korea could create operational uncertainty, raise concerns about institutional independence, and introduce volatility into South Korean financial markets and the South Korean Won.",
+      "reasoning": "Classified as ECONOMIC because it concerns central bank operations and institutional stability. It is important for monitoring regional financial stability and governance risks in South Korea.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "publishedAtSgt": "2026-12-18T14:19:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "articleId": "5c62da6aa754165ba58d7b88a85f80b9ba64f98a38a94a5d7f227b85f4feb737",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5% due to surging core inflation. The BOJ highlighted risks including Middle East developments, AI-driven demand, and exchange rate shifts.",
+      "assetClasses": [
+        "Fixed Income",
+        "Currencies",
+        "Equities"
+      ],
+      "geographies": [
+        "Japan",
+        "Middle East"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "The ongoing monetary policy normalization and rate hikes by the Bank of Japan impact Japanese government bonds, the yen currency strength, and domestic equities, while global investors must monitor shifting interest rate differentials.",
+      "reasoning": "Classified as ECONOMIC because it details a central bank rate hike and inflation data. It is important due to the 31-year high rate level and multi-asset implications, making it relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "publishedAtSgt": "2026-12-18T11:58:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "articleId": "2878e4b726be54f551ce2447a82f83c410e868a97302fc58a9336335c1276561",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Despite a strong earnings beat and raise from Micron, the stock fell under pressure due to factors such as the trade ratio and manufacturing constraints regarding high-bandwidth memory (HBM) supply growth headwinds.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in memory chip makers and broader technology sectors should note that strong financial results can still be overshadowed by forward-looking supply and manufacturing capacity constraints.",
+      "reasoning": "The article discusses Micron's stock reaction to its earnings report and the broader market implications of HBM supply growth headwinds, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "publishedAtSgt": "2026-12-18T09:48:52+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "articleId": "7b9ffce2afd308085acc94de85d44e359d46b45745783f2b0b94352e30e1b562",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Jim Cramer warns investors to steer clear of rideshare stocks like Uber and Lyft due to intensifying robotaxi competition, particularly from Tesla's potential pricing pressure, manufacturing capabilities, and charging network advantages.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Consumer Cyclical",
+        "Transportation"
+      ],
+      "investorImpact": "Investors holding rideshare equities should exercise caution as increasing robotaxi competition and pricing pressures could weigh on valuations and margins.",
+      "reasoning": "The article discusses market trends and equity performance in the rideshare sector facing technological disruption from robotaxis, impacting investor sentiment and valuation assessments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "publishedAtSgt": "2026-12-18T07:38:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "articleId": "4dbe64d5fe306be5c186ec4466c9cfae333e4cfa1e49de5eadeb796bcb46825c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Jim Cramer noted that Wall Street's worst fears failed to materialize, leading to a surge in stocks as extreme pessimism gave way to relief, particularly regarding the artificial intelligence trade following a Senate hearing with Commerce Secretary Howard Lutnick.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The absence of negative catalysts and market relief can drive short-term rallies, particularly in heavily scrutinized sectors like artificial intelligence, reminding investors of the risks of extreme positioning.",
+      "reasoning": "The article discusses broader stock market movements, investor sentiment shifts, and sector performance commentary from a well-known market commentator, making it relevant for market trend monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+      "publishedAtSgt": "2026-12-18T07:15:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
     {
       "articleId": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
       "relevant": true,
