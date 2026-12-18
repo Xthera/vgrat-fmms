@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 8,
+  "analyses": [
+    {
+      "articleId": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar billions of dollars, according to its Energy Minister, as the Gulf state's liquefied natural gas industry recovers from missile strikes on energy infrastructure amid the Iran war.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Qatar",
+        "Middle East",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas",
+        "Shipping and Logistics"
+      ],
+      "investorImpact": "Investors in energy markets, particularly natural gas and shipping sectors, face ongoing risks and potential supply volatility due to geopolitical tensions and infrastructure disruptions in the Strait of Hormuz.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on regional conflict and Strait of Hormuz shipping disruptions affecting major energy supplies. Sentiment is NEGATIVE given the massive financial costs and infrastructure damage, with HIGH importance for energy and commodity market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-06T02:49:54+08:00"
+    },
+    {
+      "articleId": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Junk bond yields have topped 18% as stress mounts in CCC-rated debt issues, with overall high-yield yields moving higher. The article discusses performance variations among high-yield corporate bond exchange-traded funds and mutual funds amid rising distress in lower-rated credit segments.",
+      "assetClasses": [
+        "Fixed Income",
+        "Credit"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Rising yields and increasing stress in CCC-rated junk bonds signal heightened credit risk and potential default concerns for high-yield fixed income portfolios, prompting fund investors to closely scrutinize credit quality and active versus passive high-yield ETF exposures.",
+      "reasoning": "The article is classified under MARKET as it addresses high-yield bond market conditions and fund performances. Sentiment is NEGATIVE due to rising distress in CCC debt and surging yields. Importance is HIGH because credit stress in the high-yield sector directly impacts fixed income fund valuations and risk management.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAtSgt": "2026-12-05T05:42:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 94,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Treasury yields moved lower on Friday after jobs unexpectedly fell in November, ahead of the Federal Reserve's final interest rate decision of 2026. The 10-year Treasury note yield dipped 6 basis points to 5.016%.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The drop in Treasury yields following weaker-than-expected job numbers suggests shifting expectations for Federal Reserve monetary policy, which directly influences borrowing costs and fixed income valuations.",
+      "reasoning": "The article directly reports on significant movement in benchmark Treasury yields driven by key employment data ahead of a Federal Reserve meeting, making it critical for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAtSgt": "2026-12-05T05:11:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:39+08:00"
+    },
+    {
+      "articleId": "56639bd47d47bb19a3a001fa804c651ea42f75238f516eb4cdc1997dc214d2c1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "As the price of bitcoin tumbles amid cryptographic security concerns, investors have a year-end tax planning opportunity through tax-loss harvesting. The current absence of the wash sale rule for direct digital currency holdings allows investors to quickly rebuy assets after realizing losses.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Digital Assets"
+      ],
+      "geographies": [
+        "Global",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors holding bitcoin can utilize tax-loss harvesting to offset capital gains before year-end, taking advantage of the lack of wash sale rules on direct crypto holdings.",
+      "reasoning": "The article discusses a market event (falling bitcoin prices) and provides actionable tax strategies for digital asset investors, making it relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "publishedAtSgt": "2026-12-05T04:25:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Warren Buffett considers the purchase of his home one of his best investments, not primarily for financial return, but acknowledging that renting and investing the capital in stocks would have yielded more money.",
+      "assetClasses": [
+        "Real Estate",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Financials"
+      ],
+      "investorImpact": "The article offers philosophical insight into long-term personal finance and homeownership from Warren Buffett rather than actionable market-moving intelligence.",
+      "reasoning": "Classified as MARKET due to its focus on investment philosophy by Warren Buffett, but assigned LOW importance and false fund monitoring relevance as it contains no new macroeconomic data or actionable corporate insights.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "publishedAtSgt": "2026-12-05T04:11:40+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:41+08:00"
+    },
+    {
+      "articleId": "94b5310558d6a5bbf2974c98d2d8ce84374a7ae34448b2c2f3e1bbf55ce62e2e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "AI stocks declined amid growth jitters concerning OpenAI and a broader investor rotation into defensive sectors. Additionally, Nvidia's stock faced pressure following reports of a delayed quarterly 10-Q filing due to scrutiny over chip exports.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors holding AI-related equities should prepare for near-term volatility and potential valuation compression as market sentiment shifts toward defensive sectors and regulatory scrutiny increases.",
+      "reasoning": "Classified as MARKET because it details stock market movements, specifically the slide in AI stocks and sector rotation. Significance is medium due to direct impacts on high-profile technology assets and market-wide sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "publishedAtSgt": "2026-12-05T03:49:21+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Shares of Carl Icahn's Icahn Enterprises plunged nearly 20% following reports that creditors are meeting to discuss the company's distressed debt, with bonds signaling severe distress.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors holding Icahn Enterprises stock or bonds face heightened credit and equity risk as creditor negotiations over distressed debt unfold.",
+      "reasoning": "The article discusses significant market movement and credit distress for a prominent activist investor's holding company, making it relevant for market monitoring and credit risk assessment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    },
+    {
+      "articleId": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Rep. Meeks revealed that Nvidia CEO Jensen Huang held a high-level security clearance until November, granting access to Department of Energy facilities. Huang is currently facing scrutiny regarding his ties to a tech executive suspected of being a Chinese spy and whose firm is investigated for potentially diverting Nvidia's advanced AI chips to China.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The disclosures and investigations regarding chip diversion and high-level security clearances create regulatory and headline risks for Nvidia, which could impact sentiment in the semiconductor sector and broader tech equities.",
+      "reasoning": "Classified under GEOPOLITICAL due to national security concerns, trade tensions, and allegations involving advanced AI chips and foreign espionage. The impact is negative for Nvidia and relevant for fund monitoring regarding tech sector governance and regulatory risks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
+    }
+  ]
+}

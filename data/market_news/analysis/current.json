@@ -1,10 +1,214 @@
 {
-  "generatedAtSgt": "2026-12-18T22:19:14.207217+08:00",
+  "generatedAtSgt": "2026-12-19T04:55:50.589431+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 189,
+  "articleCount": 188,
   "analyses": [
+    {
+      "articleId": "98691bb18d9804ed250e8b363861778506c3cbf9b671d642cf7c8ddcd4df739f",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "New York Federal Reserve President John Williams stated that artificial intelligence-driven demand is boosting prices and may necessitate higher interest rates, contrasting with National Economic Council Director Kevin Hassett's view that Fed members are misinterpreting traditional economic relationships like the Phillips curve.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Potential higher interest rates driven by AI-related economic demand create headwinds for both equity valuations and fixed income securities, signaling increased borrowing costs.",
+      "reasoning": "The article discusses central bank monetary policy shifts and inflationary pressures linked to technological adoption, directly impacting macroeconomic conditions and interest rate expectations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "publishedAtSgt": "2026-12-19T03:54:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
+    },
+    {
+      "articleId": "670a505c7862a8cba481c79c53953ad50ed98bd246ae73e5aa795d52d47d39c7",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "An upcoming hot IPO is being fast-tracked into the Nasdaq 100 index, and Micron is progressing further up the artificial intelligence food chain, alongside additional share purchases of Bank of New York by Jim Cramer's Charitable Trust.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors monitoring index rebalancing and AI-related hardware demand should note the fast-tracking of a new IPO into the Nasdaq 100 and Micron's positioning in the AI supply chain.",
+      "reasoning": "The article discusses index inclusion events, specific stock activities by a prominent portfolio, and individual company advancements in the AI sector, making it relevant for equity market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "publishedAtSgt": "2026-12-19T03:31:31+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
+    },
+    {
+      "articleId": "097d8d4a716acf48bb1e41bd0e2ce029ec7d8630927e5ff47920fa192a9afaed",
+      "relevant": false,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "A federal lawsuit has been filed to challenge President Donald Trump's executive order changing the name of Lake Ontario to 'Lake America' during an ongoing trade dispute with Canada.",
+      "assetClasses": [],
+      "geographies": [
+        "United States",
+        "Canada"
+      ],
+      "sectors": [],
+      "investorImpact": "The article discusses a legal challenge over a geographic renaming tied to a trade dispute, but it lacks direct, material financial or operational impacts on specific asset classes, sectors, or companies.",
+      "reasoning": "While the article touches upon geopolitical tensions and a trade war context, the core subject is a domestic U.S. lawsuit regarding the renaming of a lake, which has negligible direct relevance to investment fund monitoring or financial markets.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "publishedAtSgt": "2026-12-19T03:01:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_geopolitical_economic_description",
+      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
+    },
+    {
+      "articleId": "1c14c822ae22981891d02389b904dd316522e2c437dc0bef3a807ed79f6d855a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Bank stocks are currently pricing in potential recessionary conditions due to pressures from hot inflation, rising interest rates, and heavy debt loads, which may limit incremental downside and present a potential trading opportunity.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Investors may find potential trading opportunities in bank stocks as current valuations may already reflect recession fears, thereby limiting further downside risk.",
+      "reasoning": "Classified as MARKET due to its focus on bank stock pricing and valuation compression amid macroeconomic headwinds. Sentiment is MIXED as it weighs worries of inflation and debt against the potential for muted downside and a lucrative trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "publishedAtSgt": "2026-12-19T02:15:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
+    },
+    {
+      "articleId": "dc83e3eb5473623a5e49a4948ee127e16ed31382b2bca98d19eb10fc0d73e9d4",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "The Federal Reserve is rethinking how it signals interest rates and considering replacements for the dot plot, while officials such as Warsh have declined to submit forecasts for the Summary of Economic Projections.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Changes to the Fed's signaling mechanisms and dot plot could alter how markets interpret future monetary policy, potentially increasing volatility if guidance becomes less predictable.",
+      "reasoning": "The article discusses potential structural changes to how the Federal Reserve communicates its economic outlook and interest rate projections, which is crucial for macroeconomic monitoring and market strategy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "publishedAtSgt": "2026-12-19T01:11:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
+    },
+    {
+      "articleId": "56ce3c0dd5fb92bbb788eb67cd8dfb13d6eaee4cd1308a03c5f46c960814c1b4",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "According to a Botoff Consulting report, 45% of family offices plan to add staff in 2027 and beyond, contrasting with traditional finance firms that are cutting jobs and adopting artificial intelligence.",
+      "assetClasses": [
+        "Private Equity",
+        "Private Wealth"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Asset Management"
+      ],
+      "investorImpact": "Highlights employment trends in the family office sector, indicating robust talent demand that may impact operational costs for private wealth management, though of limited direct impact on broader financial markets.",
+      "reasoning": "Classified as MARKET due to its focus on family office hiring trends and talent competition. Importance is low because it is a niche operational trend with limited macro market significance, and fund monitoring relevance is false as it does not directly impact fund performance or portfolio monitoring.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Family offices butt heads as they try to boost headcount",
+      "publishedAtSgt": "2026-12-18T23:54:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-19T04:38:19+08:00"
+    },
+    {
+      "articleId": "a344c614d57cfc3b8b54d51c66b64dec105ed502d669b55e4fd9a9530d56254d",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Copper prices face strong headwinds into 2027 due to potential AI buildout stalls and chip export controls, though many investors remain bullish on its long-term prospects. Investors gain exposure through futures, ETFs, and related equities.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Mining",
+        "Technology",
+        "Metals"
+      ],
+      "investorImpact": "Investors with exposure to copper futures, ETFs, or mining equities need to weigh short-term headwinds from AI trade sentiment swings and export controls against positive long-term structural demand.",
+      "reasoning": "The article discusses market pricing and sentiment for copper in relation to technology trends like AI buildouts, impacting commodity and equity investors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "publishedAtSgt": "2026-12-18T22:32:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-19T04:38:19+08:00"
+    },
     {
       "articleId": "1dc2ed02a757c0559b97dcca124cfb9eb0e8729672599d635c27f27d73fd9ace",
       "relevant": true,
@@ -5467,246 +5671,6 @@
       "collectorRelevanceScore": 71,
       "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
       "collectedAtSgt": "2026-12-06T02:49:51+08:00"
-    },
-    {
-      "articleId": "6584b8ad69f33673799c86d1a8bb844d98996b06ebe642184c7fb17e6eed94d5",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Disruption to shipping through the Strait of Hormuz has cost Qatar billions of dollars, according to its Energy Minister, as the Gulf state's liquefied natural gas industry recovers from missile strikes on energy infrastructure amid the Iran war.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Qatar",
-        "Middle East",
-        "Strait of Hormuz"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Shipping and Logistics"
-      ],
-      "investorImpact": "Investors in energy markets, particularly natural gas and shipping sectors, face ongoing risks and potential supply volatility due to geopolitical tensions and infrastructure disruptions in the Strait of Hormuz.",
-      "reasoning": "Classified as GEOPOLITICAL due to the focus on regional conflict and Strait of Hormuz shipping disruptions affecting major energy supplies. Sentiment is NEGATIVE given the massive financial costs and infrastructure damage, with HIGH importance for energy and commodity market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-      "publishedAtSgt": "2026-12-05T20:15:49+08:00",
-      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-06T02:49:54+08:00"
-    },
-    {
-      "articleId": "052d7c98845f1a328a2cf2f7780cef637610798f2401a0ea603da2f6bdbaf181",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Junk bond yields have topped 18% as stress mounts in CCC-rated debt issues, with overall high-yield yields moving higher. The article discusses performance variations among high-yield corporate bond exchange-traded funds and mutual funds amid rising distress in lower-rated credit segments.",
-      "assetClasses": [
-        "Fixed Income",
-        "Credit"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Rising yields and increasing stress in CCC-rated junk bonds signal heightened credit risk and potential default concerns for high-yield fixed income portfolios, prompting fund investors to closely scrutinize credit quality and active versus passive high-yield ETF exposures.",
-      "reasoning": "The article is classified under MARKET as it addresses high-yield bond market conditions and fund performances. Sentiment is NEGATIVE due to rising distress in CCC debt and surging yields. Importance is HIGH because credit stress in the high-yield sector directly impacts fixed income fund valuations and risk management.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "publishedAtSgt": "2026-12-05T05:42:58+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 94,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "articleId": "f9ed3ac985459037ef0d41f0a1bda5f7b11a628b55edd04c18c6d7561a70de63",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Treasury yields moved lower on Friday after jobs unexpectedly fell in November, ahead of the Federal Reserve's final interest rate decision of 2026. The 10-year Treasury note yield dipped 6 basis points to 5.016%.",
-      "assetClasses": [
-        "Fixed Income",
-        "Bonds"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "The drop in Treasury yields following weaker-than-expected job numbers suggests shifting expectations for Federal Reserve monetary policy, which directly influences borrowing costs and fixed income valuations.",
-      "reasoning": "The article directly reports on significant movement in benchmark Treasury yields driven by key employment data ahead of a Federal Reserve meeting, making it critical for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-      "publishedAtSgt": "2026-12-05T05:11:46+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-05T07:21:39+08:00"
-    },
-    {
-      "articleId": "56639bd47d47bb19a3a001fa804c651ea42f75238f516eb4cdc1997dc214d2c1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "As the price of bitcoin tumbles amid cryptographic security concerns, investors have a year-end tax planning opportunity through tax-loss harvesting. The current absence of the wash sale rule for direct digital currency holdings allows investors to quickly rebuy assets after realizing losses.",
-      "assetClasses": [
-        "Cryptocurrency",
-        "Digital Assets"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Investors holding bitcoin can utilize tax-loss harvesting to offset capital gains before year-end, taking advantage of the lack of wash sale rules on direct crypto holdings.",
-      "reasoning": "The article discusses a market event (falling bitcoin prices) and provides actionable tax strategies for digital asset investors, making it relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
-      "publishedAtSgt": "2026-12-05T04:25:04+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "articleId": "2202f644da94f64aa999a0ad2ca808030c371b6c239c5c37b786928252649b86",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "Warren Buffett considers the purchase of his home one of his best investments, not primarily for financial return, but acknowledging that renting and investing the capital in stocks would have yielded more money.",
-      "assetClasses": [
-        "Real Estate",
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Real Estate",
-        "Financials"
-      ],
-      "investorImpact": "The article offers philosophical insight into long-term personal finance and homeownership from Warren Buffett rather than actionable market-moving intelligence.",
-      "reasoning": "Classified as MARKET due to its focus on investment philosophy by Warren Buffett, but assigned LOW importance and false fund monitoring relevance as it contains no new macroeconomic data or actionable corporate insights.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-      "publishedAtSgt": "2026-12-05T04:11:40+08:00",
-      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-05T07:21:41+08:00"
-    },
-    {
-      "articleId": "94b5310558d6a5bbf2974c98d2d8ce84374a7ae34448b2c2f3e1bbf55ce62e2e",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "AI stocks declined amid growth jitters concerning OpenAI and a broader investor rotation into defensive sectors. Additionally, Nvidia's stock faced pressure following reports of a delayed quarterly 10-Q filing due to scrutiny over chip exports.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Investors holding AI-related equities should prepare for near-term volatility and potential valuation compression as market sentiment shifts toward defensive sectors and regulatory scrutiny increases.",
-      "reasoning": "Classified as MARKET because it details stock market movements, specifically the slide in AI stocks and sector rotation. Significance is medium due to direct impacts on high-profile technology assets and market-wide sentiment.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-      "publishedAtSgt": "2026-12-05T03:49:21+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "articleId": "bb72cfbb3b6ceff4813100b607e1572b21522e590fe6367b25d2f6905a23147c",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Shares of Carl Icahn's Icahn Enterprises plunged nearly 20% following reports that creditors are meeting to discuss the company's distressed debt, with bonds signaling severe distress.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors holding Icahn Enterprises stock or bonds face heightened credit and equity risk as creditor negotiations over distressed debt unfold.",
-      "reasoning": "The article discusses significant market movement and credit distress for a prominent activist investor's holding company, making it relevant for market monitoring and credit risk assessment.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "publishedAtSgt": "2026-12-05T03:28:52+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
-    },
-    {
-      "articleId": "6d87b997517ec23dfdac5069d6304d9d22e1c15cb5c262cdcbabc0f974faa856",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Rep. Meeks revealed that Nvidia CEO Jensen Huang held a high-level security clearance until November, granting access to Department of Energy facilities. Huang is currently facing scrutiny regarding his ties to a tech executive suspected of being a Chinese spy and whose firm is investigated for potentially diverting Nvidia's advanced AI chips to China.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "The disclosures and investigations regarding chip diversion and high-level security clearances create regulatory and headline risks for Nvidia, which could impact sentiment in the semiconductor sector and broader tech equities.",
-      "reasoning": "Classified under GEOPOLITICAL due to national security concerns, trade tensions, and allegations involving advanced AI chips and foreign espionage. The impact is negative for Nvidia and relevant for fund monitoring regarding tech sector governance and regulatory risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-      "publishedAtSgt": "2026-12-05T03:08:18+08:00",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-05T07:21:40+08:00"
     }
   ]
 }
