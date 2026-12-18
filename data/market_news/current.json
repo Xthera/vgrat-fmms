@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-18T14:46:38+08:00",
+  "generatedAtSgt": "2026-12-18T22:03:29+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,69 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "1dc2ed02a757c0559b97dcca124cfb9eb0e8729672599d635c27f27d73fd9ace",
+      "source": "CNBC",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "publishedAtSgt": "2026-12-18T21:39:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Frontier algorithm company Anthropic is slated to get the nod to join the Nasdaq-100 after the bell on Friday, marking the latest fast-tracked index inclusion for the new wave of AI mega-cap stocks. The shares have likely gotten a boost lately as investors anticipate the entry into the widely popular Invesco QQQ Trust tracking the index, but that demand may continue when it sees an estimated $18.7 billion of inflows from ETF investors, according to JPMorgan.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
+    },
+    {
+      "id": "5bfb59a660fac3c013de6409ccc9e6262673f63b559badc31d8581af2f3529cf",
+      "source": "CNBC",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "publishedAtSgt": "2026-12-18T20:56:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Oil prices were slightly lower on Friday but remained on course to notch weekly gains of more than 5%, after several attacks on tankers renewed concerns about supply disruptions in the Persian Gulf. Iran hit at least eight oil tankers in incidents across the Middle East over a 24-hour period, Reuters reported Thursday, citing maritime security sources, reflecting the largest number of strikes in a single day since the U.S.-Israeli war with Tehran began on Feb.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
+    },
+    {
+      "id": "fbaca095393c0ffe91c729b6d9a09b0a66229df0162d957d64d307ca26955f0c",
+      "source": "CNBC",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "publishedAtSgt": "2026-12-18T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "While coach has gotten smaller, airlines have grown business class and premium economy sections as more flyers are shelling out for seats that carriers used to give away through free upgrades for frequent flyers. Airlines have hiked fares nearly 30% year over year, according to the latest inflation data for November, which hasn't fully covered skyrocketing fuel prices from the Iran war and other costs. of $1,258, based on data from the Federal Reserve Bank of St.",
+      "feeds": [
+        "latest",
+        "business",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
+    },
+    {
+      "id": "1b5cdd59e723967b21fffd1fb589e2de668a955fb6c3184cb79052b7ba38421b",
+      "source": "CNBC",
+      "title": "Micron earnings test tech-fueled stock market rally",
+      "publishedAtSgt": "2026-12-18T19:14:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Renewed optimism on AI-exposed stocks has led the Philly semiconductor index 15.16% over the last two sessions — its best two-day run since 2002, according to analysts at Deutsche Bank. - The AI trade in 2027: \"Despite concerns regarding the sustainability of AI infrastructure spending, management teams have seen no changes in customer demand and remain optimistic about sustained AI-driven investment across memory, leading-edge nodes, advanced packaging, and AI PCBs, alongside continued...",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
+    },
     {
       "id": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
       "source": "CNBC",
@@ -1528,69 +1591,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-12T14:37:46+08:00"
-    },
-    {
-      "id": "38cbc7c7b27e0893b0ae8352e19fc44bed8b0d1d2f17e1364730e547a70a1b2e",
-      "source": "CNBC",
-      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-      "publishedAtSgt": "2026-12-11T20:03:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"For private credit investors, higher rates are a double-edged sword,\" said Anant Kumar, global investment strategist at Benefit Street Partners. \"The floating-rate nature of the asset class means investors benefit from higher yields, but borrowers are facing the twin pressures of rising operating costs and higher interest bills.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-12T14:37:52+08:00"
-    },
-    {
-      "id": "b8ec3c3cd7e6e94f2a653c22e462a5a2c5c9835a838689c2da80fd1d1bb0c39a",
-      "source": "CNBC",
-      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
-      "publishedAtSgt": "2026-12-11T19:51:30+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The tug of war between the AI trade and a hawkish Fed has investors spooked and is keeping any hopes of a Santa rally on the shelf for now. A series of catalysts is spurring on the selling pressure: - Tech trouble: The AI trade lies once again at the heart of the declines. - Analysis: Morgan Stanley's Martijn Rats says the investment bank's baseline forecast for oil in 2027 is that the market will return to surplus.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-12T14:37:52+08:00"
-    },
-    {
-      "id": "f3a66bd010694248f23a55890f1dee8ae1ce69ccac0547f1a9a53a4cb3457500",
-      "source": "CNBC",
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "publishedAtSgt": "2026-12-11T19:34:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 52,
-      "relevanceReason": "supporting_technology_description",
-      "summary": "Bill Gates foresees cyberattacks on a weekly basis in the next year as hackers tap increasingly sophisticated artificial intelligence models, the Microsoft co-founder told Andrew Ross Sorkin on CNBC's \"Squawk Box.\" In an interview that aired on Friday, Gates said he recently told people in Washington, D.C., that security incidents might lead to businesses losing data or even shutting down. government to regulate AI, while also describing ways the technology can help.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-11T19:38:09+08:00"
-    },
-    {
-      "id": "a47a3a45602f3a3212f2bf7bbd5b478879a1291a8e16535339150f4ddfd3c1a4",
-      "source": "CNBC",
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "publishedAtSgt": "2026-12-11T18:58:42+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "researcher has discovered security flaws that appear to have exposed passport scans, biometric data and travel records of dozens of high-profile people, including OpenAI's Sam Altman, Microsoft co-founder Bill Gates, and European royals. The published findings, presented at the Black Hat cybersecurity conference in London on Thursday, come amid what experts have called an unprecedented number of cyberattacks, accelerated by AI.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-11T19:38:09+08:00"
     }
   ]
 }
