@@ -5,6 +5,85 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
+      "source": "CNBC",
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "publishedAtSgt": "2026-12-18T14:19:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "South Korea's central bank is staring at a historic strike, as its potential relocation outside Seoul draws a sharp backlash from its staff. The Bank of Korea has never seen a strike since it was set up in 1950, with the possibility of a move drawing resistance from employees including its governor over concerns about the central bank's independence and South Korea's international credibility.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "id": "5c62da6aa754165ba58d7b88a85f80b9ba64f98a38a94a5d7f227b85f4feb737",
+      "source": "CNBC",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "publishedAtSgt": "2026-12-18T11:58:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "id": "2878e4b726be54f551ce2447a82f83c410e868a97302fc58a9336335c1276561",
+      "source": "CNBC",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "publishedAtSgt": "2026-12-18T09:48:52+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Part of what is keeping the market so tight is what's known as the \"trade ratio,\" or the number of wafers (think manufacturing capacity) required to produce a given number of bits of memory. This growing mix of HBM industry bits, combined with the shift to advanced HBM generations with the increasing trade ratios … means that HBM will continue to be a headwind to DRAM bit supply growth in calendar 2027 and 2028.\" Robotics Robotics is another area we are excited about because we believe it will...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "id": "7b9ffce2afd308085acc94de85d44e359d46b45745783f2b0b94352e30e1b562",
+      "source": "CNBC",
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "publishedAtSgt": "2026-12-18T07:38:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "He's worried that intensifying competition from robotaxis will make it so the stocks aren't as cheap as they currently appear. Shares of Uber and Lyft have been battered this year, falling roughly 28% and 25%, respectively. Beyond the threat of losing customers, Cramer is particularly concerned about the pricing pressure Tesla could exert on the rideshare industry given its manufacturing capabilities, extensive charging network and potential cost advantage.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
+      "id": "4dbe64d5fe306be5c186ec4466c9cfae333e4cfa1e49de5eadeb796bcb46825c",
+      "source": "CNBC",
+      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+      "publishedAtSgt": "2026-12-18T07:15:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Investors had grown so pessimistic that the mere absence of bad news was enough to send stocks soaring. \"When nothing happened to justify the stance, they got run over.\" One of the biggest sources of relief for the artificial intelligence trade, Cramer said, was the market's reaction to Thursday's Senate hearing involving Commerce Secretary Howard Lutnick.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
+    },
+    {
       "id": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
       "source": "CNBC",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -136,6 +215,6 @@
       "collectedAtSgt": "2026-12-18T02:30:45+08:00"
     }
   ],
-  "articleCount": 8,
-  "updatedAtSgt": "2026-12-18T06:54:22+08:00"
+  "articleCount": 13,
+  "updatedAtSgt": "2026-12-18T14:46:38+08:00"
 }
