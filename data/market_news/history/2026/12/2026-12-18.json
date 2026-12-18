@@ -5,6 +5,36 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "56ce3c0dd5fb92bbb788eb67cd8dfb13d6eaee4cd1308a03c5f46c960814c1b4",
+      "source": "CNBC",
+      "title": "Family offices butt heads as they try to boost headcount",
+      "publishedAtSgt": "2026-12-18T23:54:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "A version of this article appeared in CNBC's Inside Wealth newsletter, a weekly guide to the high-net-worth investor and consumer. As traditional finance firms turn to artificial intelligence and cut tens of thousands of human jobs, 45% of family offices intend to add staff in 2027 and beyond, according to a new report by Botoff Consulting, a compensation and advisory firm.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-19T04:38:19+08:00"
+    },
+    {
+      "id": "a344c614d57cfc3b8b54d51c66b64dec105ed502d669b55e4fd9a9530d56254d",
+      "source": "CNBC",
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "publishedAtSgt": "2026-12-18T22:32:46+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Copper, the metals market's version of the AI trade, faces strong headwinds into 2027, but many investors remain bullish on its long-term prospects. AI buildout stall, chip export controls The AI sentiment swing is another factor weighing on copper. Some investors trade copper futures, while others gain exposure through ETFs or related equities.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-19T04:38:19+08:00"
+    },
+    {
       "id": "1dc2ed02a757c0559b97dcca124cfb9eb0e8729672599d635c27f27d73fd9ace",
       "source": "CNBC",
       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
@@ -278,6 +308,6 @@
       "collectedAtSgt": "2026-12-18T02:30:45+08:00"
     }
   ],
-  "articleCount": 17,
-  "updatedAtSgt": "2026-12-18T22:03:29+08:00"
+  "articleCount": 19,
+  "updatedAtSgt": "2026-12-19T04:38:19+08:00"
 }
