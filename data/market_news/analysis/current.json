@@ -1,10 +1,38 @@
 {
-  "generatedAtSgt": "2026-12-19T04:55:50.589431+08:00",
+  "generatedAtSgt": "2026-12-19T09:40:56.347780+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 188,
+  "articleCount": 189,
   "analyses": [
+    {
+      "articleId": "7657b6387202109698b7a0c3e950eeb110583ee5940474c35a2d4e816280ac40",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Jim Cramer provides two investing lessons cautioning investors against jumping the gun on headlines without getting the full story first to avoid sudden stock pullbacks after strong earnings quarters.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The article offers general educational guidance for retail investors on patience and thorough research rather than providing actionable market-moving data.",
+      "reasoning": "Classified as MARKET due to its focus on investing principles and stock behavior around earnings reports. It is of low importance and not fund monitoring relevant because it contains general commentary rather than specific macroeconomic or corporate events affecting fund holdings.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "publishedAtSgt": "2026-12-19T07:14:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-19T09:25:23+08:00"
+    },
     {
       "articleId": "98691bb18d9804ed250e8b363861778506c3cbf9b671d642cf7c8ddcd4df739f",
       "relevant": true,
