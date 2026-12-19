@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "a96fd054c22d04c16c48db86b5ac4ebec1ded062362ba542bf4a080b59f7468c",
+      "source": "CNBC",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "publishedAtSgt": "2026-12-20T02:19:58+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade. Tuesday's hotter-than-expected core producer price index reading of 0.4% fueled fears that the central bank could tighten monetary policy too aggressively, putting further pressure on financials and other economically sensitive stocks, such as Home Depot .",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-20T06:19:52+08:00"
+    }
+  ],
+  "articleCount": 1,
+  "updatedAtSgt": "2026-12-20T06:19:52+08:00"
+}
