@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-19T04:38:19+08:00",
+  "generatedAtSgt": "2026-12-19T09:25:23+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,21 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "7657b6387202109698b7a0c3e950eeb110583ee5940474c35a2d4e816280ac40",
+      "source": "CNBC",
+      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "publishedAtSgt": "2026-12-19T07:14:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"The stock will then give up all its gains and more, a baffling development for investors who read a bunch of headlines about how great the quarter was.\" \"If you're ever tempted to jump the gun, take a deep breath and make sure you're getting the full story before you pull the trigger,\" he added.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-19T09:25:23+08:00"
+    },
     {
       "id": "98691bb18d9804ed250e8b363861778506c3cbf9b671d642cf7c8ddcd4df739f",
       "source": "CNBC",
@@ -1574,21 +1589,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-13T07:13:39+08:00"
-    },
-    {
-      "id": "82574e5c239d5543deb4f4bd3e087828f683871da2cebdc2469b967499a1f1c8",
-      "source": "CNBC",
-      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "publishedAtSgt": "2026-12-12T21:01:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Seventy-three perfent of the participants in the latest CNBC All-America Economic Survey said they disapproved of Trump's handling of inflation and the cost of living, compared with 24% who said they approved. The survey comes on the heels of Trump's recent efforts to downplay inflation — and data showing that the annual pace of price growth remains well above what monetary policymakers deem healthy for the economy.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
     }
   ]
 }
