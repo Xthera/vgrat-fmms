@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "216a6ab703b441844bc8f820460c09026f0dd3888582dc9ef14c0ac4b5e6d823",
+      "source": "CNBC",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "publishedAtSgt": "2026-12-21T04:06:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened. The bill, which included language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act, passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-21T04:11:08+08:00"
+    },
+    {
+      "id": "8b2ed501f72ae050b65df047c363d969a1f3b1798bf53fe30adb4d181523fcf2",
+      "source": "CNBC",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "publishedAtSgt": "2026-12-21T03:30:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Anthropic went public in a record IPO in November, and after a rocky start, confidence in the stock rebounded. \"These range from misuse of technology by individuals or by nation states to economic disruption to losing control of AI systems.\" Anthropic said it would not block all AI research. AI chip giant Nvidia is in the process of acquiring Hugging Face.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-21T04:11:08+08:00"
+    }
+  ],
+  "articleCount": 2,
+  "updatedAtSgt": "2026-12-21T04:11:08+08:00"
+}

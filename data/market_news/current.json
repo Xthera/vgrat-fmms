@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-20T21:34:01+08:00",
+  "generatedAtSgt": "2026-12-21T04:11:12+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,40 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "216a6ab703b441844bc8f820460c09026f0dd3888582dc9ef14c0ac4b5e6d823",
+      "source": "CNBC",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "publishedAtSgt": "2026-12-21T04:06:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened. The bill, which included language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act, passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-21T04:11:08+08:00"
+    },
+    {
+      "id": "8b2ed501f72ae050b65df047c363d969a1f3b1798bf53fe30adb4d181523fcf2",
+      "source": "CNBC",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "publishedAtSgt": "2026-12-21T03:30:58+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Anthropic went public in a record IPO in November, and after a rocky start, confidence in the stock rebounded. \"These range from misuse of technology by individuals or by nation states to economic disruption to losing control of AI systems.\" Anthropic said it would not block all AI research. AI chip giant Nvidia is in the process of acquiring Hugging Face.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-21T04:11:08+08:00"
+    },
     {
       "id": "b8612542db0ed7404f9d3d4414af775c81c3cb2708e45b118f38b0dd075c8854",
       "source": "CNBC",
@@ -1557,39 +1591,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-13T07:13:34+08:00"
-    },
-    {
-      "id": "49ed60bd2df18d3964351a297527e0c5ebc8e83f961d703f5e27482337aa0188",
-      "source": "CNBC",
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "publishedAtSgt": "2026-12-13T02:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The bull market may be showing signs of late-cycle behavior, according to Janus Henderson Investors' Michael Contopoulos. \"Yet, they upgraded their inflation forecast and their growth forecast. 'We're at a point now where there are no easy solutions.\" \"Fast Money\" trader Tim Seymour, founder and chief investment officer of Seymour Asset Management, is also concerned — suggesting the market backdrop shares similarities to prior tightening cycles.",
-      "feeds": [
-        "latest",
-        "finance",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
-    },
-    {
-      "id": "74e96addc41a5e7aa8ee8734f2ae963b9e1056cef4b096fed2e5a4281c4ecdbd",
-      "source": "CNBC",
-      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "publishedAtSgt": "2026-12-13T00:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "category": "MARKET",
-      "relevanceScore": 58,
-      "relevanceReason": "supporting_market_description",
-      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's head of short-term portfolio management. \"Investors just need to … find the opportunities that are out there for an environment which is not simply dictated by opportunities in the equity market.\" Schneider, who's behind the Pimco Enhanced Short Maturity Active Exchange-Traded Fund (MINT), said actively managed fixed income ETFs can help investors earn...",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
     }
   ]
 }
