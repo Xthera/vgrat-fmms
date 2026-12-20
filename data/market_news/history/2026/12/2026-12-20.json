@@ -5,6 +5,21 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "b8612542db0ed7404f9d3d4414af775c81c3cb2708e45b118f38b0dd075c8854",
+      "source": "CNBC",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "publishedAtSgt": "2026-12-20T20:45:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The fourth quarter has been stormy for the S&P 500 as the artificial intelligence trade grows more volatile, but income-paying stocks can offer portfolios some measure of protection in the new year. \"Texas Instruments is at the crossroads of the digital economy in today's analog world,\" he said, noting that companies that will benefit from the next leg of the artificial intelligence trade will be \"controlling servers and temperature modules.\" Texas Instruments is a player in the AI...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-20T21:34:01+08:00"
+    },
+    {
       "id": "a96fd054c22d04c16c48db86b5ac4ebec1ded062362ba542bf4a080b59f7468c",
       "source": "CNBC",
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -21,6 +36,6 @@
       "collectedAtSgt": "2026-12-20T06:19:52+08:00"
     }
   ],
-  "articleCount": 1,
-  "updatedAtSgt": "2026-12-20T06:19:52+08:00"
+  "articleCount": 2,
+  "updatedAtSgt": "2026-12-20T21:34:01+08:00"
 }

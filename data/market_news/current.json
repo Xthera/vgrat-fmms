@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-20T14:37:33+08:00",
+  "generatedAtSgt": "2026-12-20T21:34:01+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,21 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "b8612542db0ed7404f9d3d4414af775c81c3cb2708e45b118f38b0dd075c8854",
+      "source": "CNBC",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "publishedAtSgt": "2026-12-20T20:45:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The fourth quarter has been stormy for the S&P 500 as the artificial intelligence trade grows more volatile, but income-paying stocks can offer portfolios some measure of protection in the new year. \"Texas Instruments is at the crossroads of the digital economy in today's analog world,\" he said, noting that companies that will benefit from the next leg of the artificial intelligence trade will be \"controlling servers and temperature modules.\" Texas Instruments is a player in the AI...",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-20T21:34:01+08:00"
+    },
     {
       "id": "a96fd054c22d04c16c48db86b5ac4ebec1ded062362ba542bf4a080b59f7468c",
       "source": "CNBC",
@@ -1575,21 +1590,6 @@
         "finance"
       ],
       "collectedAtSgt": "2026-12-13T07:13:35+08:00"
-    },
-    {
-      "id": "05c4c2f1fc3fd5eed1a4f6502da2d60968b7281920d5a3f40922797b920772fa",
-      "source": "CNBC",
-      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-      "publishedAtSgt": "2026-12-12T23:33:14+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Stocks stumbled last week as mounting concerns about the financing of the artificial intelligence buildout and a more aggressive Federal Reserve rattled Wall Street. Jim stressed that lower tariffs and an end to the war with Iran would help address the underlying drivers of inflation, reducing the need for the Fed to curb demand at the expense of economic growth and employment.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-13T07:13:40+08:00"
     }
   ]
 }
