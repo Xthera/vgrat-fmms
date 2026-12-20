@@ -1,10 +1,39 @@
 {
-  "generatedAtSgt": "2026-12-20T14:53:03.309591+08:00",
+  "generatedAtSgt": "2026-12-20T21:49:42.123630+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 184,
+  "articleCount": 185,
   "analyses": [
+    {
+      "articleId": "b8612542db0ed7404f9d3d4414af775c81c3cb2708e45b118f38b0dd075c8854",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Dividend-paying stocks have outperformed the S&P 500 amidst a volatile fourth quarter driven by fluctuations in the artificial intelligence trade. Income-paying stocks, including companies like Texas Instruments positioned in the digital economy and AI server/temperature modules, are highlighted as protective portfolio options for 2027.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors can consider rotating into dividend-paying and income-generating equities to hedge against volatility in high-flying artificial intelligence sectors heading into 2027.",
+      "reasoning": "The article discusses equity market performance, dividend investing strategies, and sector positioning for the upcoming year, providing actionable market insights.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "publishedAtSgt": "2026-12-20T20:45:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-20T21:34:01+08:00"
+    },
     {
       "articleId": "a96fd054c22d04c16c48db86b5ac4ebec1ded062362ba542bf4a080b59f7468c",
       "relevant": true,
