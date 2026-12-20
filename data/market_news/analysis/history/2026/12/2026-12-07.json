@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 8,
+  "analyses": [
+    {
+      "articleId": "dd73caba46be68611047cfeb5b559785ca93aa2df610ae42e24bc5ebbefbdc4e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Stock trading is moving toward 24/7 operations, offering retail investors the ability to react immediately to news occurring outside of regular market hours, while also presenting new risks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The shift toward 24/7 trading provides retail investors with greater flexibility to react to breaking news outside standard hours, though it may introduce liquidity and volatility risks.",
+      "reasoning": "The article discusses structural changes in market access and trading hours, which directly impacts market mechanics and retail investor participation.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "publishedAtSgt": "2026-12-07T22:51:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "articleId": "21d3bfca186e032016f054d7bcffc79921262e4fdf57098d378692091f231a4c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stock futures are mixed with Nasdaq futures lagging as a pullback in AI-related stocks continues. Key tech and crypto-related equities and assets, including Nvidia, Anthropic, Strategy, and bitcoin, show notable overnight trading volumes and volatility.",
+      "assetClasses": [
+        "Equities",
+        "Cryptocurrency",
+        "Futures"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence",
+        "Cryptocurrency"
+      ],
+      "investorImpact": "Investors face heightened volatility in the technology and cryptocurrency sectors, requiring close monitoring of AI-related equities and digital assets for potential spillover effects on broader market sentiment.",
+      "reasoning": "Classified as MARKET due to the focus on stock futures, market volatility, and trading volumes across major tech and crypto assets. Sentiment is MIXED as Nvidia falls while bitcoin bounces. It is fund monitoring relevant because technology sector volatility directly impacts portfolio risk.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+      "publishedAtSgt": "2026-12-07T19:38:17+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "articleId": "6ab859e3559bf27b20c99519a7b277ac7c4ee90b1e556164bcc25418f5dbc1b8",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Asset managers who bet big on the US dollar face potential disruption after a surprise jobs report showed the economy shed 6,000 jobs in November against expectations of an 86,000 rise, challenging assumptions about further Federal Reserve interest rate hikes.",
+      "assetClasses": [
+        "Currencies",
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The surprise nonfarm payrolls miss threatens the prevailing long-dollar trade by calling into question future Federal Reserve rate hike assumptions, potentially leading to USD weakness and volatility across currency and fixed income markets.",
+      "reasoning": "Classified as ECONOMIC due to the employment data driving macroeconomic and market expectations for Federal Reserve policy. Assigned HIGH importance because heavy positioning in the US dollar is directly threatened by the jobs miss, impacting broader currency and asset allocations.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "publishedAtSgt": "2026-12-07T19:01:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-08T07:53:35+08:00"
+    },
+    {
+      "articleId": "6b17d076051469bd36bf6e5fc1233fb2049f1d82fd87c45b9c11006d64f3a80c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Treasury yields held steady early Monday with the 10-year note yield at 5.038% as investors await the Federal Reserve's upcoming rate decision and $119 billion in note and bond auctions. Meanwhile, oil prices rebounded due to renewed Middle East hostilities.",
+      "assetClasses": [
+        "Fixed Income",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "Middle East"
+      ],
+      "sectors": [
+        "Financials",
+        "Energy"
+      ],
+      "investorImpact": "Investors are closely watching the $119 billion in upcoming Treasury auctions and the upcoming Federal Reserve rate decision, which will dictate direction for borrowing costs and fixed income valuations. Energy markets are also reacting to geopolitical supply risks.",
+      "reasoning": "The article covers core macro market indicators including Treasury yields at critical levels, upcoming Fed decisions, heavy debt supply, and oil market movements, making it highly relevant for portfolio and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+      "publishedAtSgt": "2026-12-07T17:54:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "articleId": "8e90d5a098c97a108201d6855828e1cf2dc79bb7cd7aa47646e8ba01db349a78",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Stock exchanges are extending their trading days to reach global investors across different time zones, emulating the accessibility of cryptocurrency markets and potentially pressuring rival exchanges in Asia.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "United States",
+        "Asia"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Extended trading hours increase accessibility and trading frequency for global and retail investors, while creating competitive pressure for non-US exchanges.",
+      "reasoning": "Classified as MARKET due to exchange structural shifts. It is important for global equity monitoring as longer trading hours alter liquidity dynamics across time zones.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "publishedAtSgt": "2026-12-07T12:36:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T17:57:20+08:00"
+    },
+    {
+      "articleId": "c71d30353583308aa47ca15450fdffa09bdfb1b7bd047a55bbf625ee991e244c",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The U.S. disabled a tanker attempting to run an Iranian blockade as talks over the Strait of Hormuz stall. CENTCOM stated that the naval blockade has prevented Iran from exporting over $35 billion in crude oil this year, escalating tensions in this critical energy chokepoint.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Escalating geopolitical tensions and naval blockades in the Strait of Hormuz threaten global oil supply chains, increasing volatility in energy prices and affecting shipping and commodities markets.",
+      "reasoning": "Classified as GEOPOLITICAL due to military actions and blockades involving the U.S. and Iran in the Strait of Hormuz. It is highly important and fund-relevant because disruptions in this vital energy chokepoint directly impact global oil prices and energy sector investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "publishedAtSgt": "2026-12-07T10:47:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "articleId": "ec970f2950eeb265a2f54496422009672c605a4dac689718d13869d563b72556",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Elon Musk stated that the first SpaceX shares could be distributed to Trump Accounts within a week, providing a timeline for the stock donations ahead of the company's 180-day IPO lock-up period expiration.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Aerospace and Defense"
+      ],
+      "investorImpact": "The distribution of SpaceX shares and the impending expiration of the 180-day IPO lock-up period represent significant market events for shareholders and liquidity dynamics in the aerospace and technology sectors.",
+      "reasoning": "Classified under MARKET because it deals with share distribution timelines and IPO lock-up period expirations for a major company. Sentiment is POSITIVE due to the progression of share distribution.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "publishedAtSgt": "2026-12-07T10:20:00+08:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T17:57:21+08:00"
+    },
+    {
+      "articleId": "11e0d2233528367213e5e81e8f5da770c6e5a675fa4132136b192e6704ada607",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "An overview of five key market events for the upcoming week, including investor days for drugmakers like J&J, upcoming corporate earnings, a Federal Reserve decision, inflation data, and conference presentations.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "investorImpact": "Investors should monitor the upcoming Federal Reserve decision, inflation data, and corporate updates as they will drive market volatility and asset pricing in the near term.",
+      "reasoning": "The article highlights major macroeconomic events like Fed decisions and inflation data alongside company-specific catalysts, making it highly relevant for market monitoring and investment strategy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "5 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-07T00:09:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-07T02:47:01+08:00"
+    }
+  ]
+}
