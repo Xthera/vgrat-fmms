@@ -5,6 +5,36 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "271ff88b75b8998275188dc5adb578f53a83dc694af672ae1a1ce0f056408cf6",
+      "source": "CNBC",
+      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+      "publishedAtSgt": "2026-12-21T21:15:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Anthropic stock may soon be in your investment portfolio. Stock in the artificial intelligence startup is set to join the Nasdaq-100 index before the market opens on Monday. Meanwhile, investors in the S&P 500 — perhaps the best-known stock index — will have to wait until at least a year after Anthropic's IPO to get a piece of the stock.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:43+08:00"
+    },
+    {
+      "id": "db90515d7869886a2a5665ba5773758553143083d778fff061141d3f6ef39b22",
+      "source": "CNBC",
+      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+      "publishedAtSgt": "2026-12-21T20:28:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Happening now: Senate backs chip export controls The Senate's unanimous attempt to choke off China's access to the most advanced American AI compute could move to a House vote as early as this week. Commerce Department recently added Singapore-based Megaspeed's Indonesian unit to its trade blacklist, citing the risk of diversion of advanced computing technology.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:44+08:00"
+    },
+    {
       "id": "8275b644f7749b7b3a6d85156091e1059a5ebd62f33cf2ec08ed707a0ca5af7c",
       "source": "CNBC",
       "title": "Investors are betting on a bond bounce in 2027. Here's why",
@@ -71,6 +101,6 @@
       "collectedAtSgt": "2026-12-21T04:11:08+08:00"
     }
   ],
-  "articleCount": 4,
-  "updatedAtSgt": "2026-12-21T15:25:34+08:00"
+  "articleCount": 6,
+  "updatedAtSgt": "2026-12-22T01:00:44+08:00"
 }

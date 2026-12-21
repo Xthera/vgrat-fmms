@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "8286e08560cdee33e51d841a28cf71933d90d66764812edef3f1852dffa2e978",
+      "source": "CNBC",
+      "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+      "publishedAtSgt": "2026-12-22T00:55:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "category": "MARKET",
+      "relevanceScore": 58,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Treasury yields were higher again on Monday, with the 10-year Treasury note yield moving back above 5%, as investors looked ahead to a key inflation reading on Wednesday amid a holiday-shortened trading week that ends at 2 p.m. The recent sell-off in tech stocks — which came to a stop following last Tuesday's session — muddies the outlook for the AI buildout and also raises questions about the prospect of more interest rate hikes from the Federal Reserve next month.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:37+08:00"
+    },
+    {
+      "id": "164aafd8adcdc99b77b680d90db77c6764094eccb93b014b748c606ef107114a",
+      "source": "CNBC",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "publishedAtSgt": "2026-12-22T00:36:03+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Capital One announced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million. \"Bringing our two businesses together will generate new growth opportunities, expand our customer and dealer franchises, deepen our dealer relationships, and create meaningful long-term value for shareholders,\" Capital One CEO Richard Fairbank said in a press release. Shares of Cars.com gained about 33% in early trading Monday to roughly the $17 per share purchase price.",
+      "feeds": [
+        "latest",
+        "business",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:37+08:00"
+    },
+    {
+      "id": "195abaca2f70150e4f8b277e18d02455b4dc8a7656e1a6038fed1ada76dca0f9",
+      "source": "CNBC",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "publishedAtSgt": "2026-12-22T00:34:10+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Trump Account holders started receiving SpaceX shares on Monday as part of the company's pledge announced last month. This is the first widespread donation of stock into the new investment accounts for kids. Shares of donated stock must be held until the earlier of five years or Dec.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:37+08:00"
+    },
+    {
+      "id": "f95cc0d67e96ef3f2e8dcc7f160ecb47cbe1bb895352ebdcde6d907ff71398cf",
+      "source": "CNBC",
+      "title": "We're buying more shares of our other 2 financial stocks",
+      "publishedAtSgt": "2026-12-22T00:15:14+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "See here for a full list of the stocks.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio. If Jim has talked about a stock on CNBC TV, he waits 72 hours after issuing the trade alert before executing the trade.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:38+08:00"
+    },
+    {
+      "id": "0ac2221e513a93bf4e5dd81ab916917056ea58a32a742d84a19bccc06b796baa",
+      "source": "CNBC",
+      "title": "How wealthy investors use stock-market volatility to save on taxes",
+      "publishedAtSgt": "2026-12-22T00:05:52+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills, advisors told CNBC. \"If you're worried about the AI trade, there's nothing wrong with investing in companies that have a very long track record of earnings.\" Selling a position during a dip can be a hard sell for clients, but it is actually the best time to diversify, Paulus said.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-22T01:00:38+08:00"
+    }
+  ],
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-22T01:00:38+08:00"
+}
