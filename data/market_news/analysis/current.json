@@ -1,10 +1,76 @@
 {
-  "generatedAtSgt": "2026-12-21T09:38:06.929163+08:00",
+  "generatedAtSgt": "2026-12-21T15:41:07.779091+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 179,
+  "articleCount": 181,
   "analyses": [
+    {
+      "articleId": "8275b644f7749b7b3a6d85156091e1059a5ebd62f33cf2ec08ed707a0ca5af7c",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Investors are anticipating a bond market rebound in 2027 as cooling inflation could drive bond prices up and provide income, while also serving as a hedge against potential equity market risks such as an AI spending slowdown or economic softening.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds",
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "United Kingdom"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors can consider positioning for potential bond price gains if inflation trends lower, using fixed income as both an income generator and a hedge against equity volatility.",
+      "reasoning": "The article discusses macroeconomic expectations regarding inflation, interest rates, and multi-asset allocation strategies for fixed income versus equities, making it relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Investors are betting on a bond bounce in 2027. Here's why",
+      "publishedAtSgt": "2026-12-21T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-21T15:25:34+08:00"
+    },
+    {
+      "articleId": "1615b7a92b6d9f72f0acbf389c6cc758a28bc1755ed51b6dd6340caa136a99fc",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "U.S. officials confirm that the U.S. is not close to resolving the conflict with Iran as attacks continue in the Strait of Hormuz, though shipping operations are partially restoring with U.S. facilitation.",
+      "assetClasses": [
+        "Commodities",
+        "Equities",
+        "Energy"
+      ],
+      "geographies": [
+        "Middle East",
+        "United States",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Transportation",
+        "Shipping"
+      ],
+      "investorImpact": "Ongoing conflict and disruptions in the Strait of Hormuz pose continued risks to global energy supplies, oil prices, and shipping logistics, impacting energy sector equities and commodity markets.",
+      "reasoning": "The article details ongoing geopolitical conflict in a vital oil choke point with direct implications for global supply chains and energy markets, making it highly relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "publishedAtSgt": "2026-12-21T13:04:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-21T15:25:34+08:00"
+    },
     {
       "articleId": "216a6ab703b441844bc8f820460c09026f0dd3888582dc9ef14c0ac4b5e6d823",
       "relevant": true,
