@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-21T09:22:39+08:00",
+  "generatedAtSgt": "2026-12-21T15:25:34+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,38 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "8275b644f7749b7b3a6d85156091e1059a5ebd62f33cf2ec08ed707a0ca5af7c",
+      "source": "CNBC",
+      "title": "Investors are betting on a bond bounce in 2027. Here's why",
+      "publishedAtSgt": "2026-12-21T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Market pros say that if inflation continues to cool, bond prices could rise on top of the income investors already collect, while offering protection against the risk faced by equity markets from a potential AI spending slowdown or weaker economic growth. Inflation pressures and interest rate expectations climbed in 2026, driving yields higher and bond prices lower across the U.S., the U.K.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-21T15:25:34+08:00"
+    },
+    {
+      "id": "1615b7a92b6d9f72f0acbf389c6cc758a28bc1755ed51b6dd6340caa136a99fc",
+      "source": "CNBC",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "publishedAtSgt": "2026-12-21T13:04:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "He reiterated that only Iranian oil was not being exported out of the Middle East while \"Everybody else's oil is getting out,\" and shipping in the Strait of Hormuz had been restored to \"a great extent.\" The multinational UK Maritime Trade Operations said in a Sunday report that U.S facilitated more than 100 transits in the Strait of Hormuz over the past 72 hours, compared to a historical average of about 138 vessels a day.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-21T15:25:34+08:00"
+    },
     {
       "id": "216a6ab703b441844bc8f820460c09026f0dd3888582dc9ef14c0ac4b5e6d823",
       "source": "CNBC",
@@ -1559,38 +1591,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-13T22:32:45+08:00"
-    },
-    {
-      "id": "4c70cdfb1d126ceb2428f97b6bb557531bcd2f00e5f7d8ee938269ef2d3960e6",
-      "source": "CNBC",
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "publishedAtSgt": "2026-12-13T06:01:53+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The law provides full-year fiscal 2027 funding for the legislative branch, military construction and Veterans Affairs. It also includes temporary funding for most other federal agencies through March 19. The bill didn't include an amendment Democrats have called for, known as a continuing resolution, that would end funding for offensive military operations in Iran.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
-    },
-    {
-      "id": "9c7a323b962ef4a22c766f80adf26b4500fc1e149c7999bb7528f70b7a7185c1",
-      "source": "CNBC",
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "publishedAtSgt": "2026-12-13T04:28:14+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam and meet with global leaders, including Chinese President Xi Jinping, during the 2026 G20 Leaders' Summit next week in Florida. and China over trade, tariffs, export controls, and other issues, including congressional hearings and investigations into chip giant Nvidia, its CEO Jensen Huang, and revelations that the Communist country has obtained advanced artificial intelligence chips made by the company.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
     }
   ]
 }
