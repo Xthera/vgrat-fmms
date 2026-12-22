@@ -1,10 +1,69 @@
 {
-  "generatedAtSgt": "2026-12-22T20:06:09.247531+08:00",
+  "generatedAtSgt": "2026-12-23T04:13:14.504722+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 180,
+  "articleCount": 167,
   "analyses": [
+    {
+      "articleId": "d1b144f37189f2fe2e566d671bb1a159c119f797efd62e9cda67c912535a3066",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Congressional legislation regarding AI chip exports threatens to trigger Chinese retaliation, signaling increased economic and technological rivalry and market volatility heading into 2027, impacting market access, advanced computing, and semiconductor manufacturing.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors should prepare for heightened volatility in technology and semiconductor sectors as trade restrictions and potential Chinese retaliation threaten supply chains and market access.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on US-China relations and legislative actions concerning technology exports. It is of high importance and fund monitoring relevance because chip export controls directly affect global semiconductor supply chains and technology equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+      "publishedAtSgt": "2026-12-23T03:14:27+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-23T03:57:26+08:00"
+    },
+    {
+      "articleId": "4e76f429c8ab21761edbfd9de4a069c62226cec81790fa96926ccbbdd047826a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Comcast co-CEO Brian Roberts, via his investment entity BRCC LLC, is selling all of his Class B common stock stake in Versant to Len Blavatnik's AI Media Investments, an affiliate of Access Industries.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Media",
+        "Technology"
+      ],
+      "investorImpact": "The transaction represents a private equity/stake transfer between high-net-worth individuals and entities, with minimal direct impact on broader market indices or public shareholders.",
+      "reasoning": "Classified as MARKET due to corporate share transactions involving media company stakes. Importance is LOW because it is an insider/private block sale that does not materially alter macroeconomic conditions or broad sector fundamentals, making fund monitoring relevance false.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "publishedAtSgt": "2026-12-22T23:46:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-23T03:57:31+08:00"
+    },
     {
       "articleId": "ceb90017c8d2042c8ffd2b5246578c6f3e315f8e0be232cbb1fcc9a448c32e63",
       "relevant": true,
@@ -4975,462 +5034,6 @@
       "collectorRelevanceScore": 54,
       "collectorRelevanceReason": "supporting_technology_description",
       "collectedAtSgt": "2026-12-10T12:18:56+08:00"
-    },
-    {
-      "articleId": "21ceb1a563c59df81332a9d5993d60c263e9398544dd3dd063f23348bdcc71d0",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Institutional investors and large funds are increasingly directing a portion of their dry powder toward healthcare real estate, viewing it as a safe harbor investment opportunity.",
-      "assetClasses": [
-        "Real Estate",
-        "Private Equity"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Real Estate"
-      ],
-      "investorImpact": "Highlights healthcare real estate as an attractive defensive allocation for institutional investors and family offices deploying dry powder.",
-      "reasoning": "The article discusses asset allocation trends among large institutional investors towards healthcare real estate, providing useful market intelligence for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Why this investment could be a 'safe harbor'",
-      "publishedAtSgt": "2026-12-09T21:11:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-10T12:18:59+08:00"
-    },
-    {
-      "articleId": "4036f1881286a25f9c427ea8ce3a5e977ee52be907f1454a56ad3fe33805b789",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Stellantis shares dropped to their lowest level since the company's 2021 merger as investors and analysts question the credibility and effectiveness of its 60-billion-euro turnaround plan to restore profitability.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Europe",
-        "Global"
-      ],
-      "sectors": [
-        "Automotive"
-      ],
-      "investorImpact": "Investors holding Stellantis stock face ongoing downside risk and uncertainty regarding management's ability to successfully execute its profitability turnaround plan.",
-      "reasoning": "The article details significant negative market movement and loss of investor confidence in a major global automotive company, impacting sectoral equity performance and classification under MARKET category.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "publishedAtSgt": "2026-12-09T20:52:46+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "articleId": "56ad4c6865b27b1cd8f309bfdb50904ac59d84588690d0ff4a044c7760ba30ed",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Trump aide Natalie Harp sent a direct email to members of the Federal Reserve's board of governors demanding interest rate cuts ahead of a policy meeting, escalating political pressure on the independent central bank.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Currencies"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Political pressure on the Federal Reserve threatens its perceived independence, potentially causing heightened volatility in currency, fixed income, and equity markets as investors weigh monetary policy credibility.",
-      "reasoning": "Classified as GEOPOLITICAL due to executive branch pressure on independent monetary institutions, which is a significant factor for market stability and interest rate outlooks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "publishedAtSgt": "2026-12-09T20:52:38+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "articleId": "3feef17079283cff75c5af3c6412322a590a44d5fe6023cd0706d664469428df",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Options traders are anticipating a historic earnings move for Oracle, an Nvidia-linked hyperscaler. Meanwhile, Oracle's credit spreads have widened significantly by over 200 basis points since its last earnings report, shifting its status from investment grade to high yield.",
-      "assetClasses": [
-        "Equities",
-        "Options",
-        "Credit"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The widening of credit spreads into high-yield territory and expectations of historic volatility in options markets signal severe risk for investors holding Oracle's debt and equity.",
-      "reasoning": "The article details significant market stress for a major technology and AI-linked company, highlighted by credit rating deterioration and high options volatility, making it vital for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-      "publishedAtSgt": "2026-12-09T20:21:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "articleId": "b875b2ee9fc155ea09e7ee32b8789ddbb6b38612bd388e09ddcfafa91d3112da",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Stock futures are slipping as investors await the Fed's decision, with markets pricing in a near-certain 25-basis-point hike to a benchmark range of 4% to 4.25%, amidst friction between Fed Chairman Kevin Warsh and President Donald Trump regarding rate cuts.",
-      "assetClasses": [
-        "Equities",
-        "Rates"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors face increased uncertainty and slipping stock futures as the market prices in a 25-basis-point interest rate hike while navigating political friction between the Federal Reserve and the White House.",
-      "reasoning": "The article is highly relevant to market conditions and monetary policy, directly impacting equities and rate expectations, making it critical for portfolio and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
-      "publishedAtSgt": "2026-12-09T20:11:58+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
-    },
-    {
-      "articleId": "b7f14657ba6db6576bd08752c89031c4d80c6f9a59af6b48747131b7b286bd09",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Weekly mortgage demand stalled as 30-year fixed mortgage rates increased to 7.35% from 7.28% ahead of the Federal Reserve's interest rate decision, with luxury homebuilder Toll Brothers highlighting headwinds from rising rates, falling stock markets, and low consumer confidence.",
-      "assetClasses": [
-        "Real Estate",
-        "Fixed Income",
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Real Estate",
-        "Housing",
-        "Banking"
-      ],
-      "investorImpact": "Higher mortgage rates and stalling demand negatively impact housing market activity, homebuilders, and mortgage lenders, while signaling broader consumer headwinds ahead of the Fed's decision.",
-      "reasoning": "Classified as MARKET because it details mortgage demand trends and interest rate impacts on the housing sector. Important for monitoring real estate and broader interest rate sensitivity.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "publishedAtSgt": "2026-12-09T20:00:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "articleId": "4953b54bb1711b41d544bf2d31ff8e888a3a3ed4ab7cccbe818013c083e2ca13",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "France's 10-year government bond yield has fluctuated amid political uncertainty and budget debates, falling below 4.5% before trading around 4.4679%. Additional investor unease has been driven by proposals regarding France's debt held by the ECB.",
-      "assetClasses": [
-        "Fixed Income",
-        "Government Bonds"
-      ],
-      "geographies": [
-        "France",
-        "Europe"
-      ],
-      "sectors": [
-        "Government",
-        "Financials"
-      ],
-      "investorImpact": "Investors with exposure to French sovereign debt and European fixed income should monitor escalating political and fiscal risks, which are increasing borrowing costs and market volatility.",
-      "reasoning": "The article discusses significant movements and political risks impacting French bond markets, making it highly relevant for fixed income and European macro monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-      "publishedAtSgt": "2026-12-09T19:39:59+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
-    },
-    {
-      "articleId": "d755f687df1afbb794caa629ed2395d8bd9fb6329b78d5be3a4903e3bdfcfa32",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "A Houthi strike on Riyadh's Kingdom Centre tower has injured 13 people amid rising tensions, while the U.S. intensifies economic sanctions on Iranian oil and intercepts drones over the Strait of Hormuz, threatening Persian Gulf energy export routes.",
-      "assetClasses": [
-        "Commodities",
-        "Equities"
-      ],
-      "geographies": [
-        "Saudi Arabia",
-        "Iran",
-        "United States",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil & Gas",
-        "Defense"
-      ],
-      "investorImpact": "Heightened geopolitical tensions and attacks on energy infrastructure threaten global oil supply chains, potentially causing upward volatility in crude oil prices and increased risk aversion in broader equity markets.",
-      "reasoning": "The article details a significant escalation in Middle Eastern geopolitical conflict directly impacting key regional infrastructure and energy supply routes, alongside major U.S. sanctions on oil, making it highly critical for monitoring commodity and macroeconomic risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-      "publishedAtSgt": "2026-12-09T14:24:15+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-09T20:56:44+08:00"
-    },
-    {
-      "articleId": "589e5646cc555c4fae2642e3d359e37b0ed68b3f62a80897168d1d619b35079c",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "China's consumer and producer inflation cooled in November as economists warn of a potential return to producer deflation next year, indicating that the energy-driven inflation boost is losing steam.",
-      "assetClasses": [
-        "Equities",
-        "Commodities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "China"
-      ],
-      "sectors": [
-        "Energy",
-        "Manufacturing",
-        "Consumer Goods"
-      ],
-      "investorImpact": "The cooling inflation and risk of renewed producer deflation in China suggest weak domestic demand, which could weigh on Chinese equities, commodity demand, and corporate profit margins, while potentially prompting further monetary easing.",
-      "reasoning": "The article discusses macroeconomic indicators in China (consumer and producer inflation cooling) that impact broader economic growth and corporate earnings, making it important for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-      "publishedAtSgt": "2026-12-09T12:59:38+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 102,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
-    },
-    {
-      "articleId": "f14962e6b70ee274833f18451d18d48cdcb5a7f518ae423c89f321190d46eea1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Marvell Technology CEO Matt Murphy defended the planned acquisition of Lumentum following a steep stock sell-off, emphasizing long-term earnings potential despite strong performance in the standalone business.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors face a tension between Marvell's strong standalone business performance and market skepticism over the Lumentum acquisition, leading to a stock sell-off and mixed sentiment.",
-      "reasoning": "The article is classified as MARKET because it discusses a major corporate M&A transaction, CEO commentary, and resulting stock price volatility. It is relevant for monitoring tech sector equities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
-      "publishedAtSgt": "2026-12-09T08:24:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T20:56:45+08:00"
-    },
-    {
-      "articleId": "adcab43916261f61711d0869cdd1b2ecf0fd54d541375ea15230aec1785d9855",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Samsung shares fell following its announcement of a $14.5 billion buyout of cooling systems maker Modexus Solutions to expand its presence in the AI data center cooling market.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "South Korea"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "The decline in Samsung shares suggests market skepticism regarding the high cost of the $14.5 billion acquisition, despite its strategic alignment with AI infrastructure growth.",
-      "reasoning": "The article details a major multi-billion dollar M&A transaction by a leading technology company entering the AI data center infrastructure space, directly impacting equity markets and sector valuations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "publishedAtSgt": "2026-12-09T08:10:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T08:11:16+08:00"
-    },
-    {
-      "articleId": "b76c2c4b57816f55e1933172ca4055ff0551d1754d6c992c40eed294d9cf1283",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Jim Cramer argues that the Federal Reserve's expected interest rate hikes will fail to resolve America's inflation problem, as the primary inflation drivers of tariffs and elevated oil prices are outside the central bank's control.",
-      "assetClasses": [
-        "Equities",
-        "Commodities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy",
-        "Macroeconomics"
-      ],
-      "investorImpact": "Investors should note that traditional monetary policy tools like interest rate hikes may prove ineffective against supply-driven inflation factors such as tariffs and oil prices, raising risks of persistent inflation and prolonged higher borrowing costs.",
-      "reasoning": "Classified as ECONOMIC because it discusses inflation and monetary policy effectiveness. Sentiment is NEGATIVE due to warnings about ineffective interest rate controls against persistent supply-side inflation drivers. Fund monitoring relevant as it impacts macroeconomic outlook and asset pricing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
-      "publishedAtSgt": "2026-12-09T07:51:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-09T08:11:12+08:00"
-    },
-    {
-      "articleId": "c5833178deea6f3f184147d06ac5f5e730a209014e8ee0a317bb1282e151f70f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "The broad market stock average has declined over 5% in the fourth quarter due to losses in the artificial intelligence trade, prompting recommendations to revamp bond holdings to boost returns amid attractive starting yields.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Bonds"
-      ],
-      "geographies": [
-        "Americas",
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors facing equity drawdowns from the AI trade correction should consider reallocating or revamping bond holdings to capture current yields that offer compensation against yield volatility.",
-      "reasoning": "The article discusses recent market volatility affecting equities and provides strategic asset allocation insights regarding fixed income, making it relevant for market and portfolio monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-      "publishedAtSgt": "2026-12-09T05:49:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T08:11:10+08:00"
-    },
-    {
-      "articleId": "f874d4df54a2bf56b41c08b1fc796d3cea17d8e09eed005fcb73e0894e985e8e",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Microsoft's president is urging the U.S. Congress to pass artificial intelligence safety regulation in the first half of 2027 to address surging cyberattacks and recommend limits on advanced AI development, including granting the federal government power to block releases.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Potential new AI safety regulations could impact the development timelines, compliance costs, and deployment strategies of major technology companies, influencing long-term sector valuations and risk profiles.",
-      "reasoning": "The article is classified under TECHNOLOGY as it discusses AI governance and corporate policy calls for federal oversight. It is important for monitoring regulatory risks facing the tech sector and AI developers, and fundMonitoringRelevant is set to true due to potential macroeconomic regulatory headwinds.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "publishedAtSgt": "2026-12-09T01:13:26+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
-    },
-    {
-      "articleId": "f4dff1b9e3da69bf9cd22ee99bc868a2cf9fc35510542e9f58e9da41b9bc2685",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "With the 10-year Treasury yield hovering around 5%, investors are finding attractive real yields in fixed-income maturities between five and 10 years, moving into bonds across Treasuries, credit cards, auto loans, mortgage-backed securities, and high-quality corporate bonds to avoid front-end curve volatility.",
-      "assetClasses": [
-        "Fixed Income",
-        "Bonds",
-        "Treasuries"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Real Estate"
-      ],
-      "investorImpact": "Investors can lock in attractive real yields in the 5% range across 5-to-10-year fixed income maturities, shifting capital from cash and front-end instruments into broader debt markets.",
-      "reasoning": "The article discusses fixed income market dynamics, yield curves, and investor behavior around Treasury yields and credit markets, making it relevant for market and fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-      "publishedAtSgt": "2026-12-09T00:27:27+08:00",
-      "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-09T08:11:11+08:00"
     }
   ]
 }
