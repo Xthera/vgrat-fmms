@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-22T09:38:19+08:00",
+  "generatedAtSgt": "2026-12-22T19:48:52+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,71 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "ceb90017c8d2042c8ffd2b5246578c6f3e315f8e0be232cbb1fcc9a448c32e63",
+      "source": "CNBC",
+      "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+      "publishedAtSgt": "2026-12-22T19:13:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Happening now: AI export curbs hit stocks President Trump will be asked to give the green light to a package of export control proposals designed to restrict China's access to advanced artificial intelligence chips. Chip stocks, including ASML, ASM International and BE Semiconductor Industries, led losses in early trading in Europe, while Samsung Electronics, SK Hynix and Hanmi Semiconductor weighed on Asian markets.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:52+08:00"
+    },
+    {
+      "id": "170dd7e1225ca34208752231c0da030af4f5cda691c3dd11e8f301ce707cd9da",
+      "source": "CNBC",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "publishedAtSgt": "2026-12-22T19:09:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Chip stocks fell in extended trading on Tuesday after the U.S. New curbs, which include the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, are intended to slow China's development of artificial intelligence chips. Dutch semiconductor equipment giant ASML's shares fell 3.1% in early trade on Tuesday.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:51+08:00"
+    },
+    {
+      "id": "9a7bd42962a338c0702cc8cec2dd0d8341af2c4effad4b5e69ef3318cb170d4b",
+      "source": "CNBC",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "publishedAtSgt": "2026-12-22T16:42:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week. Investors are awaiting some economic data on Tuesday, including the release of December's consumer confidence report at 10 a.m. Wednesday will bring November's personal consumption expenditures index, the Federal Reserve's preferred inflation gauge, which investors will watch closely for clues on the central bank's future monetary policy.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:51+08:00"
+    },
+    {
+      "id": "b9568adc33008f5699ffd784197a720b4c2469e34bb8c6c46e17383080ba56a1",
+      "source": "CNBC",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "publishedAtSgt": "2026-12-22T10:48:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Investors are increasingly pricing an extended period of subdued nominal growth, low inflation and accommodative monetary conditions,\" said Rushabh Amin, senior portfolio manager at Allspring Global Investments. China's bond market underscores a growing imbalance in its economy: while its export machine and advanced manufacturing industries have demonstrated resilience, that strength has yet to generate sufficient employment and income growth to revive domestic consumption.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:52+08:00"
+    },
     {
       "id": "6bc02dd4bbbafcba994f863ecc9ffaa50ca45f4f9984741bdf317c3760f0d980",
       "source": "CNBC",
@@ -1525,70 +1590,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-12-15T11:50:54+08:00"
-    },
-    {
-      "id": "90034f37389765fe62d24d5b1da26e8037de41e39c907a6b0c5a4d86c4531ffc",
-      "source": "CNBC",
-      "title": "Jim Cramer says these are two stocks to buy for your kids",
-      "publishedAtSgt": "2026-12-15T00:57:26+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Stocks rallied earlier Monday as investors moved back into technology stocks following a bruising week . (After the Morning Meeting was recorded, Wall Street turned lower.) Concerns about financing the AI data center buildout and the Federal Reserve's projection of at least two more interest rate hikes next year weighed heavily on equities last week.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
-    },
-    {
-      "id": "c9217352e31aa6141730a967dc83e97c8908a1c62810a9f7780692a6729b69d0",
-      "source": "CNBC",
-      "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-      "publishedAtSgt": "2026-12-14T23:00:11+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "The British government has sanctioned Russia's FSB domestic intelligence service, saying it \"almost certainly\" carried out a cyberattack against the country's energy sector in June. The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" U.K. It added that it believed the same unit is responsible for an attack on Poland's energy grid in Dec.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:51:02+08:00"
-    },
-    {
-      "id": "64735baf4ba8eeb18e3606d257d864cd2620565622321d151ec90a7ea57000a1",
-      "source": "CNBC",
-      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "publishedAtSgt": "2026-12-14T22:35:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "economic growth and the stock market could hit a ceiling as soon as next year, Charlie Bouckaert, JPMorgan Chase global head of mergers and acquisitions, told CNBC. Steep growth assumptions baked into AI company valuations mean that a moderation in expected growth can spark stock routs, Bouckaert said. \"But the second- and third-order effects could be very positive for economic growth.\" Just as it has ripped through the stock and debt markets, the AI boom has been a driving force in mergers.",
-      "feeds": [
-        "latest",
-        "business",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
-    },
-    {
-      "id": "b9a1eb9e17e00d6d66812307498c67f0ce8e0222bf9b4b44360574b9a7614b3b",
-      "source": "CNBC",
-      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-      "publishedAtSgt": "2026-12-14T22:32:45+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 82,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "legislation called the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, which is intended to slow China's development of AI chips. Those machines are crucial to TSMC's manufacturing of Nvidia's AI chips. \"The MATCH Act would stop the flow of advanced semiconductor manufacturing equipment that China desperately needs to build up their own chip industry,\" Democratic Leader Chuck Schumer, co-sponsor of the legislation, said in April.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
     }
   ]
 }

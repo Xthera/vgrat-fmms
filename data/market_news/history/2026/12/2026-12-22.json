@@ -5,6 +5,71 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "ceb90017c8d2042c8ffd2b5246578c6f3e315f8e0be232cbb1fcc9a448c32e63",
+      "source": "CNBC",
+      "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+      "publishedAtSgt": "2026-12-22T19:13:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Happening now: AI export curbs hit stocks President Trump will be asked to give the green light to a package of export control proposals designed to restrict China's access to advanced artificial intelligence chips. Chip stocks, including ASML, ASM International and BE Semiconductor Industries, led losses in early trading in Europe, while Samsung Electronics, SK Hynix and Hanmi Semiconductor weighed on Asian markets.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:52+08:00"
+    },
+    {
+      "id": "170dd7e1225ca34208752231c0da030af4f5cda691c3dd11e8f301ce707cd9da",
+      "source": "CNBC",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "publishedAtSgt": "2026-12-22T19:09:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Chip stocks fell in extended trading on Tuesday after the U.S. New curbs, which include the Multilateral Alignment of Technology Controls on Hardware Act, or MATCH Act, are intended to slow China's development of artificial intelligence chips. Dutch semiconductor equipment giant ASML's shares fell 3.1% in early trade on Tuesday.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:51+08:00"
+    },
+    {
+      "id": "9a7bd42962a338c0702cc8cec2dd0d8341af2c4effad4b5e69ef3318cb170d4b",
+      "source": "CNBC",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "publishedAtSgt": "2026-12-22T16:42:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week. Investors are awaiting some economic data on Tuesday, including the release of December's consumer confidence report at 10 a.m. Wednesday will bring November's personal consumption expenditures index, the Federal Reserve's preferred inflation gauge, which investors will watch closely for clues on the central bank's future monetary policy.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:51+08:00"
+    },
+    {
+      "id": "b9568adc33008f5699ffd784197a720b4c2469e34bb8c6c46e17383080ba56a1",
+      "source": "CNBC",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "publishedAtSgt": "2026-12-22T10:48:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Investors are increasingly pricing an extended period of subdued nominal growth, low inflation and accommodative monetary conditions,\" said Rushabh Amin, senior portfolio manager at Allspring Global Investments. China's bond market underscores a growing imbalance in its economy: while its export machine and advanced manufacturing industries have demonstrated resilience, that strength has yet to generate sufficient employment and income growth to revive domestic consumption.",
+      "feeds": [
+        "latest",
+        "economy",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-22T19:48:52+08:00"
+    },
+    {
       "id": "6bc02dd4bbbafcba994f863ecc9ffaa50ca45f4f9984741bdf317c3760f0d980",
       "source": "CNBC",
       "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -180,6 +245,6 @@
       "collectedAtSgt": "2026-12-22T01:00:38+08:00"
     }
   ],
-  "articleCount": 11,
-  "updatedAtSgt": "2026-12-22T09:38:19+08:00"
+  "articleCount": 15,
+  "updatedAtSgt": "2026-12-22T19:48:52+08:00"
 }
