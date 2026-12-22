@@ -1,10 +1,134 @@
 {
-  "generatedAtSgt": "2026-12-22T09:54:24.780172+08:00",
+  "generatedAtSgt": "2026-12-22T20:06:09.247531+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 176,
+  "articleCount": 180,
   "analyses": [
+    {
+      "articleId": "ceb90017c8d2042c8ffd2b5246578c6f3e315f8e0be232cbb1fcc9a448c32e63",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "President Trump is expected to review a package of export control proposals aiming to restrict China's access to advanced AI chips, prompting diplomatic pushback and sending global chip stocks lower, including European firms like ASML and Asian firms like Samsung and SK Hynix.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China",
+        "Asia",
+        "Europe",
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor and technology equities face heightened regulatory risk and downward price pressure as new trade restrictions target advanced AI chip access.",
+      "reasoning": "Classified as GEOPOLITICAL due to trade restrictions and export controls initiated by governments, with direct negative sentiment impact on global semiconductor markets and high importance for cross-border tech investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+      "publishedAtSgt": "2026-12-22T19:13:21+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T19:48:52+08:00"
+    },
+    {
+      "articleId": "170dd7e1225ca34208752231c0da030af4f5cda691c3dd11e8f301ce707cd9da",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Chip stocks fell in extended trading after the U.S. House passed the MATCH Act tightening AI export controls to slow China's development of AI chips, causing companies like ASML to experience stock drops.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Netherlands"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor and AI-related stocks face increased regulatory risk and potential revenue headwinds due to stricter U.S. export controls targeting China.",
+      "reasoning": "The article details significant geopolitical and regulatory actions impacting the semiconductor sector, making it highly relevant for market participants and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "publishedAtSgt": "2026-12-22T19:09:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T19:48:51+08:00"
+    },
+    {
+      "articleId": "9a7bd42962a338c0702cc8cec2dd0d8341af2c4effad4b5e69ef3318cb170d4b",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Treasury yields remained little changed, with the 10-year yield staying above 5%, as investors await upcoming economic data including the consumer confidence report and the Federal Reserve's preferred inflation gauge, the personal consumption expenditures index.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The persistence of the 10-year yield above 5% alongside anticipation of key inflation data signals ongoing interest rate sensitivity and potential market volatility as investors seek guidance on future monetary policy.",
+      "reasoning": "The article is classified under ECONOMIC due to its primary focus on Treasury yields and upcoming inflation metrics, with HIGH importance given the critical nature of the 10-year yield remaining above 5% and its direct implication for monetary policy and asset valuation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "publishedAtSgt": "2026-12-22T16:42:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-22T19:48:51+08:00"
+    },
+    {
+      "articleId": "b9568adc33008f5699ffd784197a720b4c2469e34bb8c6c46e17383080ba56a1",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China's record-low bond yields are fueling concerns about a Japan-style economic stagnation, highlighting weak domestic consumption and low inflation despite strong exports and manufacturing.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds",
+        "Equities"
+      ],
+      "geographies": [
+        "China",
+        "Japan"
+      ],
+      "sectors": [
+        "Manufacturing",
+        "Financials"
+      ],
+      "investorImpact": "Investors face prolonged low yields and sluggish domestic demand in China, signaling a potential Japan-style deflationary and low-growth trap that could weigh on domestic-facing sectors and broader market returns.",
+      "reasoning": "Classified under ECONOMIC because it evaluates macroeconomic trends, bond yields, and growth stagnation risks in China. It is highly important for fund monitoring due to its implications for global fixed income and regional asset allocation.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "publishedAtSgt": "2026-12-22T10:48:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T19:48:52+08:00"
+    },
     {
       "articleId": "6bc02dd4bbbafcba994f863ecc9ffaa50ca45f4f9984741bdf317c3760f0d980",
       "relevant": true,
