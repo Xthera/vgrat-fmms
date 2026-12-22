@@ -1,10 +1,192 @@
 {
-  "generatedAtSgt": "2026-12-22T01:20:40.617970+08:00",
+  "generatedAtSgt": "2026-12-22T09:54:24.780172+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 170,
+  "articleCount": 176,
   "analyses": [
+    {
+      "articleId": "6bc02dd4bbbafcba994f863ecc9ffaa50ca45f4f9984741bdf317c3760f0d980",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Non-life insurers in 2026 maintained profitability driven by muted insured disaster losses, higher investment income, and reserve releases. Anna Ziswiler of Swiss Re notes that economic growth and infrastructure investments will support insurance demand across Asia despite competitive pressure on rates.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "Asia",
+        "Southeast Asia",
+        "India",
+        "Hong Kong",
+        "Taiwan",
+        "South Korea"
+      ],
+      "sectors": [
+        "Insurance",
+        "Financials"
+      ],
+      "investorImpact": "Investors in insurance and financial sectors can expect sustained profitability driven by robust investment income and regional economic demand, though pricing competition remains a factor.",
+      "reasoning": "The article provides an outlook on the property and casualty insurance sector across several Asian markets, discussing profitability drivers, investment income, and demand trends, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "publishedAtSgt": "2026-12-22T09:14:14+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T09:38:18+08:00"
+    },
+    {
+      "articleId": "bca1752e5c9cab957c2b211a9510db116c4779907d7797c45b35bcfc16c24ab9",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "CNBC's Jim Cramer highlighted Cisco Systems and Arista Networks as dual networking and cybersecurity plays benefiting from data center buildouts and AI-driven security needs, noting strong stock performance this year.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "investorImpact": "Investors holding or considering networking and cybersecurity equities may find growth opportunities as traditional networking firms expand into cybersecurity offerings driven by AI threats.",
+      "reasoning": "The article discusses market performance and investment theses for specific networking and cybersecurity stocks, making it relevant for market and sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "publishedAtSgt": "2026-12-22T08:12:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T09:38:19+08:00"
+    },
+    {
+      "articleId": "6bfe0f5223706f910ad19848365845696a2efa184d36baf47c938b4b868d5912",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The U.S. House of Representatives passed AI export control bills, including the AI Overwatch Act, the MATCH Act, and the Chip Security Act, sending them to the president amid fallout from a Nvidia scandal.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor and AI-related technology stocks should monitor potential export restrictions and compliance requirements stemming from the new legislation, which could impact international sales and supply chains.",
+      "reasoning": "Classified under TECHNOLOGY and GEOPOLITICAL intersections, this legislative action directly affects technology companies and semiconductor exports, making it moderately important for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "publishedAtSgt": "2026-12-22T06:08:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-22T09:38:18+08:00"
+    },
+    {
+      "articleId": "e4a033f1678746538c6f6b30884853f5918260059f50f347a4d8c5280e95de94",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "LOW",
+      "summary": "Data from the United States International Trade Commission shows that imports of artificial Christmas trees totaled 13.1 million from January through October 2026, marking a modest 0.5% increase compared to the same period in 2025, pointing to cautious consumer spending.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Retail"
+      ],
+      "investorImpact": "The marginal increase in artificial Christmas tree imports provides a niche and cautious signal regarding consumer spending patterns during the holiday season, but offers limited broad impact for portfolio positioning.",
+      "reasoning": "The article uses holiday seasonal data as a minor economic indicator for consumer spending behavior. It is classified as ECONOMIC with LOW importance because the growth is negligible and provides only anecdotal or soft insight into consumer retail trends.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "publishedAtSgt": "2026-12-22T05:47:30+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-22T09:38:19+08:00"
+    },
+    {
+      "articleId": "f898f26e103ac3f9dd79f5c8620b57bc3341582b0b898d2739969bd49f262c61",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "A medical device and diagnostics maker trading near $105 presents a favorable valuation at under 18 times forward earnings, with projected 2027 topline growth over 7%, a 4.5% FCF/EV yield, and a 2.5% dividend yield. A buy write options strategy is suggested for moderately bullish positioning.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [],
+      "sectors": [
+        "Healthcare",
+        "Medical Devices"
+      ],
+      "investorImpact": "Provides equity and options investors with a specific trade idea and valuation thesis for an undervalued medical device maker.",
+      "reasoning": "The article discusses individual stock valuation and trading strategies for a specific medical device maker, making it relevant for sector-specific equity strategies but of low systemic importance.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "publishedAtSgt": "2026-12-22T03:52:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T09:38:18+08:00"
+    },
+    {
+      "articleId": "13531599b990ef0ac3476d2c96eb93343e6e6f37da563776c980316262a218de",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Goldman Sachs and two other banks anticipate a solar rebound in 2027. The broader outlook involves stagnant oil and gas capital spending plans for next year, potential impacts on solar investors from changes in Congress, and investor sentiment regarding coal stocks.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Utilities",
+        "Solar Energy"
+      ],
+      "investorImpact": "Investors should monitor 2027 budget expectations for oil and gas alongside potential policy shifts affecting solar energy investments following congressional changes.",
+      "reasoning": "The article discusses sector-specific market forecasts from major banks regarding solar rebounds and energy capital spending, making it relevant for sector allocation and market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "publishedAtSgt": "2026-12-22T02:27:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-22T09:38:19+08:00"
+    },
     {
       "articleId": "8286e08560cdee33e51d841a28cf71933d90d66764812edef3f1852dffa2e978",
       "relevant": true,
