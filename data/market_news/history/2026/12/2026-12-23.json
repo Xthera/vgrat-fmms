@@ -5,6 +5,54 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "7b96de3d65fb626136591901c43cec74c33c4501511498c9a015c68ccc1e7f03",
+      "source": "CNBC",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "publishedAtSgt": "2026-12-23T19:06:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "legislation restricting the export of advanced artificial intelligence chips to China could spark a \"large-scale trade war,\" according to a report from The Wall Street Journal. The House on Monday passed new curbs already approved by the Senate, which saw chip stocks tumble on Tuesday. chip sector and drive stocks down, the WSJ reported on Wednesday.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-23T19:39:39+08:00"
+    },
+    {
+      "id": "8569b726907413685c0bebc56196019d24dc86797d85f13691b037f82a623e77",
+      "source": "CNBC",
+      "title": "Treasury yields are little changed ahead of PCE inflation data",
+      "publishedAtSgt": "2026-12-23T18:06:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were little changed on Wednesday ahead of inflation data due later in the session that could shape expectations for Federal Reserve interest rate policy in 2027. The yield on the 2-year Treasury note, which typically reflects short-term Federal Reserve interest rate expectations, was unchanged at 4.845%.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T19:39:39+08:00"
+    },
+    {
+      "id": "d8b14e028c597db07954790526b9f837e688c5b976b13aace6aaed48ae879ebd",
+      "source": "CNBC",
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "publishedAtSgt": "2026-12-23T16:46:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The chip giant, which has also been involved in financial guarantees for artificial intelligence infrastructure projects, has invested at least $70 billion in 2026, primarily into companies involved in the AI boom. The company has made hundreds of billions of dollars in commitments to firms to help the AI sector grow, earning it the nickname the \"central bank of AI.\" The tech giant has pumped cash into frontier labs, neoclouds, companies developing technology used across the AI stack and...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T19:39:38+08:00"
+    },
+    {
       "id": "641a1386c1039d457f88923edad7729b06b077b21882f5a64b60ba8adda8488f",
       "source": "CNBC",
       "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
@@ -68,6 +116,6 @@
       "collectedAtSgt": "2026-12-23T03:57:26+08:00"
     }
   ],
-  "articleCount": 4,
-  "updatedAtSgt": "2026-12-23T10:36:39+08:00"
+  "articleCount": 7,
+  "updatedAtSgt": "2026-12-23T19:39:39+08:00"
 }

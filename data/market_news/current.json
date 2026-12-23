@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-23T10:36:39+08:00",
+  "generatedAtSgt": "2026-12-23T19:39:39+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,54 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "7b96de3d65fb626136591901c43cec74c33c4501511498c9a015c68ccc1e7f03",
+      "source": "CNBC",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "publishedAtSgt": "2026-12-23T19:06:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 72,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "legislation restricting the export of advanced artificial intelligence chips to China could spark a \"large-scale trade war,\" according to a report from The Wall Street Journal. The House on Monday passed new curbs already approved by the Senate, which saw chip stocks tumble on Tuesday. chip sector and drive stocks down, the WSJ reported on Wednesday.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-23T19:39:39+08:00"
+    },
+    {
+      "id": "8569b726907413685c0bebc56196019d24dc86797d85f13691b037f82a623e77",
+      "source": "CNBC",
+      "title": "Treasury yields are little changed ahead of PCE inflation data",
+      "publishedAtSgt": "2026-12-23T18:06:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were little changed on Wednesday ahead of inflation data due later in the session that could shape expectations for Federal Reserve interest rate policy in 2027. The yield on the 2-year Treasury note, which typically reflects short-term Federal Reserve interest rate expectations, was unchanged at 4.845%.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T19:39:39+08:00"
+    },
+    {
+      "id": "d8b14e028c597db07954790526b9f837e688c5b976b13aace6aaed48ae879ebd",
+      "source": "CNBC",
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "publishedAtSgt": "2026-12-23T16:46:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The chip giant, which has also been involved in financial guarantees for artificial intelligence infrastructure projects, has invested at least $70 billion in 2026, primarily into companies involved in the AI boom. The company has made hundreds of billions of dollars in commitments to firms to help the AI sector grow, earning it the nickname the \"central bank of AI.\" The tech giant has pumped cash into frontier labs, neoclouds, companies developing technology used across the AI stack and...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T19:39:38+08:00"
+    },
     {
       "id": "641a1386c1039d457f88923edad7729b06b077b21882f5a64b60ba8adda8488f",
       "source": "CNBC",
@@ -1543,53 +1591,6 @@
       "feeds": [
         "latest",
         "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
-    },
-    {
-      "id": "bf73716d504a19b19a72f92c902fa75ad94b61a2265608e42f402642f73710c1",
-      "source": "CNBC",
-      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-      "publishedAtSgt": "2026-12-15T07:41:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "In its annual report to Congress last month, the U.S.-China Economic and Security Review Commission warned that \"China's dominance in processing and refining several critical minerals and rare earth elements creates upstream vulnerabilities throughout the AI technology stack for the United States and its allies and partners.\" \"Beijing has demonstrated its willingness to leverage this position through export restrictions, raising the risk that it could disrupt U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
-    },
-    {
-      "id": "1ea4baec4a43f177383aa8457171eb81a576c76a4734422fa77ea02e45530b3f",
-      "source": "CNBC",
-      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-      "publishedAtSgt": "2026-12-15T07:41:07+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Just as Goldilocks rejected bowls of porridge that were too hot or too cold in the classic fairy tale, professional investors are shunning stocks at both extremes of the valuation spectrum in search of something that's just right. \"The portfolio managers of this world don't want to roll the dice on perfection.\" At the other end of the spectrum are stocks that have become too cold for investors, including memory chipmaker Micron Technology and AI chip giant Nvidia.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:53+08:00"
-    },
-    {
-      "id": "2247c67ce723be03db33ab3fb69bd3e33bf71650ac2c67b553f473115eca36cd",
-      "source": "CNBC",
-      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-      "publishedAtSgt": "2026-12-15T07:29:10+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-      "category": "MARKET",
-      "relevanceScore": 100,
-      "relevanceReason": "financial_market_legal_story",
-      "summary": "Trump Media & Technology Group shares closed down about 4% Monday. \"Developing new technology takes sustained investment ahead of revenue,\" TAE said in a statement to CNBC. Demand from AI data centers has helped fuel investment, with fusion companies raising a record $4.48 billion in the 12 months through July, according to the Fusion Industry Association.",
-      "feeds": [
-        "latest",
         "world"
       ],
       "collectedAtSgt": "2026-12-15T11:50:49+08:00"
