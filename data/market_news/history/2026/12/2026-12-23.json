@@ -5,6 +5,54 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "641a1386c1039d457f88923edad7729b06b077b21882f5a64b60ba8adda8488f",
+      "source": "CNBC",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "publishedAtSgt": "2026-12-23T07:56:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The \"Mad Money\" host recommended pairing an S&P 500 index fund with five individual stocks that he said have compelling growth prospects over the next 10 to 20 years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple. Given that investment horizon, Cramer said investors shouldn't get too hung up on the stock's near-term price movements. While Apple commands a premium valuation, Cramer said the durability of its ecosystem makes it an attractive long-term investment.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T10:36:38+08:00"
+    },
+    {
+      "id": "f1385635b6a8f5fe60545edadbf72a0583e41536ae71a861f81fbdc63e73d815",
+      "source": "CNBC",
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "publishedAtSgt": "2026-12-23T07:12:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "CNBC's Jim Cramer identified on Tuesday five corners of the market where challenges ranging from weakening demand and intensifying competition to regulatory uncertainty make it difficult for investors to make money. \"If you are going to make money, though, you have to have some off-limits stocks, whole segments where you are going to avoid because the field is just so hazardous,\" the \"Mad Money\" host said.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-23T10:36:39+08:00"
+    },
+    {
+      "id": "97d982c7f2426541f3fcb7e6e13a01dcf439c2fc2b5a2ecbb3379640052f27b4",
+      "source": "CNBC",
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "publishedAtSgt": "2026-12-23T04:17:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "It has been an extraordinary year for a number of stocks, particularly those near the core of the AI trade. 1 sits outside the AI trade and outside tech altogether. The stock has had three daily drops of more than 10%, including in October when shares plummeted as much as 25% in a single session.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T10:36:39+08:00"
+    },
+    {
       "id": "d1b144f37189f2fe2e566d671bb1a159c119f797efd62e9cda67c912535a3066",
       "source": "CNBC",
       "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
@@ -20,6 +68,6 @@
       "collectedAtSgt": "2026-12-23T03:57:26+08:00"
     }
   ],
-  "articleCount": 1,
-  "updatedAtSgt": "2026-12-23T03:57:26+08:00"
+  "articleCount": 4,
+  "updatedAtSgt": "2026-12-23T10:36:39+08:00"
 }

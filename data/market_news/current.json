@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-23T03:57:31+08:00",
+  "generatedAtSgt": "2026-12-23T10:36:39+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,54 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "641a1386c1039d457f88923edad7729b06b077b21882f5a64b60ba8adda8488f",
+      "source": "CNBC",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "publishedAtSgt": "2026-12-23T07:56:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The \"Mad Money\" host recommended pairing an S&P 500 index fund with five individual stocks that he said have compelling growth prospects over the next 10 to 20 years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple. Given that investment horizon, Cramer said investors shouldn't get too hung up on the stock's near-term price movements. While Apple commands a premium valuation, Cramer said the durability of its ecosystem makes it an attractive long-term investment.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T10:36:38+08:00"
+    },
+    {
+      "id": "f1385635b6a8f5fe60545edadbf72a0583e41536ae71a861f81fbdc63e73d815",
+      "source": "CNBC",
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "publishedAtSgt": "2026-12-23T07:12:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "CNBC's Jim Cramer identified on Tuesday five corners of the market where challenges ranging from weakening demand and intensifying competition to regulatory uncertainty make it difficult for investors to make money. \"If you are going to make money, though, you have to have some off-limits stocks, whole segments where you are going to avoid because the field is just so hazardous,\" the \"Mad Money\" host said.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-23T10:36:39+08:00"
+    },
+    {
+      "id": "97d982c7f2426541f3fcb7e6e13a01dcf439c2fc2b5a2ecbb3379640052f27b4",
+      "source": "CNBC",
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "publishedAtSgt": "2026-12-23T04:17:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "It has been an extraordinary year for a number of stocks, particularly those near the core of the AI trade. 1 sits outside the AI trade and outside tech altogether. The stock has had three daily drops of more than 10%, including in October when shares plummeted as much as 25% in a single session.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-23T10:36:39+08:00"
+    },
     {
       "id": "d1b144f37189f2fe2e566d671bb1a159c119f797efd62e9cda67c912535a3066",
       "source": "CNBC",
@@ -1545,52 +1593,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-15T11:50:49+08:00"
-    },
-    {
-      "id": "51c98084b397518eca4903be2aedb748d629295e25613e5b73988c06540c786b",
-      "source": "CNBC",
-      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-      "publishedAtSgt": "2026-12-15T05:28:44+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "But not all of these projects are actually going to get built, said Joshua Rhodes, a research scientist at the University of Texas at Austin and a founding partner at the energy consulting firm IdeaSmiths. We're not going to triple that in five years or six years.\" Even if two-thirds of the project do not come to fruition, Texas will face faster electricity demand growth than it has in a long time, Rhodes said.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
-    },
-    {
-      "id": "1df5d9ea1a0037c3f9dd931f59cf3963c430ff0408f66e8b904a765c0ad42df1",
-      "source": "CNBC",
-      "title": "Treasury yields slide as equities fall again to start the week",
-      "publishedAtSgt": "2026-12-15T05:05:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "The yield on the 30-year bond was down more than 3 basis points at 5.234%. stock market was rocked by concerns about the future of the data center buildout and the prospect of more interest rate hikes by the Federal Reserve in the new year. The central bank also raised its median end-2027 projection from 4.15% to 4.6% in September as the Fed looks to bring inflation back closer to the 2% mark.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:55+08:00"
-    },
-    {
-      "id": "0b758d3805fd4eab879a99f1a7ed4b62548e6821113b1efe3c069b6c5b2d8ee1",
-      "source": "CNBC",
-      "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-      "publishedAtSgt": "2026-12-15T03:47:54+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "If you can't tolerate the wild swings coming out of the artificial intelligence complex, maybe it's time to look at something decidedly unsexy and maybe downright boring. But rather than chasing the stock after its recent bounce off the autumn lows, a cash-covered put write lets us harvest a ~1.6% yield over the next month, which annualizes to more than 18% relative to the stock price, and more than 19% relative to the short strike.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
     }
   ]
 }
