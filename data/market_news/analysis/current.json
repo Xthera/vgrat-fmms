@@ -1,10 +1,100 @@
 {
-  "generatedAtSgt": "2026-12-23T10:52:18.148868+08:00",
+  "generatedAtSgt": "2026-12-23T19:55:57.197625+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 170,
+  "articleCount": 173,
   "analyses": [
+    {
+      "articleId": "7b96de3d65fb626136591901c43cec74c33c4501511498c9a015c68ccc1e7f03",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Legislation restricting the export of advanced artificial intelligence chips to China could spark a large-scale trade war according to reports, following the House passing new curbs already approved by the Senate, causing chip stocks to tumble.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "USA",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor and technology stocks face heightened volatility and downside risk as trade tensions and export curbs escalate between the US and China.",
+      "reasoning": "The article details significant geopolitical developments regarding AI chip export curbs that directly impact major technology equities and threaten a broader trade war.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "publishedAtSgt": "2026-12-23T19:06:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 72,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-23T19:39:39+08:00"
+    },
+    {
+      "articleId": "8569b726907413685c0bebc56196019d24dc86797d85f13691b037f82a623e77",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields held steady ahead of the upcoming PCE inflation release, which is expected to provide key insights into potential Federal Reserve rate policy for 2027.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Government"
+      ],
+      "investorImpact": "Investors are maintaining a holding pattern in fixed income as they await crucial PCE inflation data that will guide future Federal Reserve monetary policy expectations.",
+      "reasoning": "The article covers macroeconomic indicators and Treasury yields that directly impact interest rate expectations and fixed income pricing, making it relevant for economic monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields are little changed ahead of PCE inflation data",
+      "publishedAtSgt": "2026-12-23T18:06:04+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-23T19:39:39+08:00"
+    },
+    {
+      "articleId": "d8b14e028c597db07954790526b9f837e688c5b976b13aace6aaed48ae879ebd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia invested at least $70 billion in 2026 into AI-related companies, frontier labs, and neoclouds, deepening the AI sector's reliance on the chipmaker and earning it the nickname the central bank of AI.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors in the AI and semiconductor ecosystem should note Nvidia's dominant market positioning and increasing entrenchment as a financier of AI infrastructure, which carries both growth opportunities and systemic concentration risks.",
+      "reasoning": "Classified as MARKET due to major capital deployment and investment trends impacting the technology sector and broader equity markets. Importance is HIGH given Nvidia's pivotal role in the AI boom.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "publishedAtSgt": "2026-12-23T16:46:15+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-23T19:39:38+08:00"
+    },
     {
       "articleId": "641a1386c1039d457f88923edad7729b06b077b21882f5a64b60ba8adda8488f",
       "relevant": true,
