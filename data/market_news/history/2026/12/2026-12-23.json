@@ -5,6 +5,21 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "065d8123be545ccf022082e8b349dbc9e9e5a724ed657492d9c7fa3e9389251f",
+      "source": "CNBC",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "publishedAtSgt": "2026-12-23T23:16:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Inflation remained elevated in November as core inflation hit a multiyear high, placing more pressure on the Federal Reserve to keep raising rates in the new year. Concerns about sticky inflation have weighed on the market this month, with investors fearing that more interest rate hikes from the Fed would spur a slowdown in the economy. economic growth was still strong for the period.",
+      "feeds": [
+        "economy"
+      ],
+      "collectedAtSgt": "2026-12-24T03:38:44+08:00"
+    },
+    {
       "id": "7b96de3d65fb626136591901c43cec74c33c4501511498c9a015c68ccc1e7f03",
       "source": "CNBC",
       "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
@@ -116,6 +131,6 @@
       "collectedAtSgt": "2026-12-23T03:57:26+08:00"
     }
   ],
-  "articleCount": 7,
-  "updatedAtSgt": "2026-12-23T19:39:39+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-24T03:38:44+08:00"
 }

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "14a98f3c1738a9b046c9f91c55ce88d4bf65c1211e60e40632ecb0bf6d56f29c",
+      "source": "CNBC",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "publishedAtSgt": "2026-12-24T02:50:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Altimeter Capital's Brad Gerstner said his firm has gotten back into Nvidia and CoreWeave after dramatically reducing its exposure to the AI buildout earlier this year, because the stocks got \"too cheap too ignore.\" \"We are somewhat concerned about the economy next year, but we think you're being paid to take the risk now with these prices as low as they've been,\" Gerstner told CNBC's \"Halftime Report\" on Wednesday.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-24T03:38:39+08:00"
+    },
+    {
+      "id": "c3c7dbb77fa1e96d8daa4e110d751822ea1976cefa6d34b23d3f5daa1253d3e2",
+      "source": "CNBC",
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "publishedAtSgt": "2026-12-24T01:48:13+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Whether institutional demand can recover enough to support a bull market amid those headwinds and uphold the four-year cycle will be a key question for investors in the new year. Sam Callahan, director of bitcoin research and strategy at bitcoin treasury firm OranjeBTC, said the recent slowdown in buying doesn't necessarily mean institutional demand has peaked, arguing that more investors could enter the market as conditions improve.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-24T03:38:39+08:00"
+    },
+    {
+      "id": "82265ee6656fbdee070ef94bdcd2d11397df4faf7df509d65c5eb27247800690",
+      "source": "CNBC",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "publishedAtSgt": "2026-12-24T01:10:38+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 82,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "lawmakers passed legislation putting it at the center of a clampdown on artificial intelligence chip exports to China. ASML shares fell 3% on Tuesday and are now down 21% in the fourth quarter alongside a broader selloff in AI infrastructure. appears to be telling a foreign country \"what they can and can't do\" with vital technology, \"the rules are changing as the game's being played.\" The Dutch government said Monday it will continue to oppose the legislation, and the European trade...",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-24T03:38:39+08:00"
+    },
+    {
+      "id": "cc7d54dccaa270bea2aafe25b0ff958c4425ac075c2086a8ab6e57e17cfd820a",
+      "source": "CNBC",
+      "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "publishedAtSgt": "2026-12-24T00:30:04+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "I got an exciting email from my bank last week: The annual percentage yield on my savings account is going up. With savings account interest rates on the rise, some savers may be looking to \"cash-maxx,\" or switch into the account that earns them the best possible interest rate, even if it's just 0.15 percentage points higher than what they're currently earning.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-24T03:38:40+08:00"
+    },
+    {
+      "id": "086b3f32a45694388b1502e76f769e431307fae205c18b009fd549763e945f00",
+      "source": "CNBC",
+      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "publishedAtSgt": "2026-12-24T00:22:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The stock rallied more than 28% to close at $26.39 on 45.2 million shares — five times its three-month average daily volume — clearing its 200-day moving average in a single session. Elevated free cash flow to enterprise value, lower price-to-earnings multiples, lower PEG ratios, and positive estimate revisions are all important considerations when looking for stocks likely to outperform, but meaningful momentum shifts like this are too.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-24T03:38:40+08:00"
+    }
+  ],
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-24T03:38:40+08:00"
+}
