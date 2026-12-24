@@ -5,6 +5,70 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "56ad7382e8b04df14a9c8afa9d6ec18f091e29e276674ba5be97a619441f0741",
+      "source": "CNBC",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "publishedAtSgt": "2026-12-24T08:40:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The payout, disclosed in an SEC filing on Tuesday, has drawn scrutiny as Bitmine shares have tumbled about 51% this year. Lee's package includes $33 million in cash and $155 million in stock. The price of ether has also struggled this year amid what has become the longest crypto bear market on record, with economic uncertainty, concerns about quantum computing and waning investor appetite weighing on the broader market.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-24T10:46:36+08:00"
+    },
+    {
+      "id": "60285849ebeab7147aa8399b87a230987b8e5292e76eb6abce837784c4a7a8f3",
+      "source": "CNBC",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "publishedAtSgt": "2026-12-24T08:27:47+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The sale puts the valuation of the Golden State Group, which has around $1 billion of debt, at roughly $11 billion. The roughly $11 billion valuation, according to one of the people with knowledge of the deal, appears to be a steep discount. The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion fee being paid for the new Las Vegas team by Nancy Walton Laurie and her husband, Bill Laurie.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-24T10:46:36+08:00"
+    },
+    {
+      "id": "42ca32995332e480af57ae3dadbf50b0981f0a515cfa39993e0c3770a885210b",
+      "source": "CNBC",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "publishedAtSgt": "2026-12-24T06:12:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "The bill would limit the administration's authority to approve advanced AI chip sales to China and press U.S. The extended détente may give Trump a fresh reason to hesitate over the bill, which he warned in a text message to The Wall Street Journal early Wednesday, could \"likely cause a large-scale trade war.\" China's Commerce Ministry on Tuesday threatened retaliation over the legislation, warning that it would disrupt global semiconductor supply chains.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-24T10:46:36+08:00"
+    },
+    {
+      "id": "307489c8fae03aed0b40f200a3bd629325e7213253bf49c28c423208a135dba6",
+      "source": "CNBC",
+      "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+      "publishedAtSgt": "2026-12-24T04:23:56+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "Now, fears that the investment bank may not be able to sustain its earnings have sent the stock nearly 30% below its mid-July closing high. More recently, concerns about the sustainability of AI infrastructure spending, the potential for additional Federal Reserve rate hikes to slow economic growth and mounting cybersecurity threats have weighed heavily on bank stocks.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-24T10:46:37+08:00"
+    },
+    {
       "id": "14a98f3c1738a9b046c9f91c55ce88d4bf65c1211e60e40632ecb0bf6d56f29c",
       "source": "CNBC",
       "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -86,6 +150,6 @@
       "collectedAtSgt": "2026-12-24T03:38:40+08:00"
     }
   ],
-  "articleCount": 5,
-  "updatedAtSgt": "2026-12-24T03:38:40+08:00"
+  "articleCount": 9,
+  "updatedAtSgt": "2026-12-24T10:46:37+08:00"
 }
