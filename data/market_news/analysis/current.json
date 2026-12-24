@@ -1,10 +1,41 @@
 {
-  "generatedAtSgt": "2026-12-24T11:02:27.277779+08:00",
+  "generatedAtSgt": "2026-12-24T19:58:53.216819+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 167,
+  "articleCount": 168,
   "analyses": [
+    {
+      "articleId": "acd0966147a3430a0f4363bfd68abeed4368382e98b67ab8d07963582a8cd117",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The controversial Rosebank oil field approval in Britain highlights global energy tensions, balancing climate change concerns from groups like Uplift against economic arguments from proponents regarding jobs, tax revenue, energy security, and the reality of ongoing oil and gas demand.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Highlights regulatory and political risks for energy sector investments in the UK and Europe, illustrating the ongoing tension between climate policies and traditional fossil fuel security and investments.",
+      "reasoning": "Classified as GEOPOLITICAL because it addresses government approvals, policy friction, and energy security tensions surrounding the Rosebank oil field. Sentiment is MIXED as it weighs opposing views on environmental impact versus economic and energy benefits. Fund monitoring is relevant due to policy impacts on the energy sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "publishedAtSgt": "2026-12-24T14:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-24T19:43:15+08:00"
+    },
     {
       "articleId": "56ad7382e8b04df14a9c8afa9d6ec18f091e29e276674ba5be97a619441f0741",
       "relevant": true,
