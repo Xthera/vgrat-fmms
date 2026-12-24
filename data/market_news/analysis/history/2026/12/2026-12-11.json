@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 18,
+  "analyses": [
+    {
+      "articleId": "38cbc7c7b27e0893b0ae8352e19fc44bed8b0d1d2f17e1364730e547a70a1b2e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Private credit faces a $107 billion refinancing test as higher interest rates and climbing operating costs create twin pressures for borrowers, presenting a double-edged sword for investors.",
+      "assetClasses": [
+        "Private Credit",
+        "Debt"
+      ],
+      "geographies": [],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors face increasing default risks and refinancing challenges within private credit as elevated interest rates pressure borrowers.",
+      "reasoning": "The article discusses significant refinancing risks in the private credit market due to high interest rates, directly impacting market stability and investor portfolio monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "publishedAtSgt": "2026-12-11T20:03:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:37:52+08:00"
+    },
+    {
+      "articleId": "b8ec3c3cd7e6e94f2a653c22e462a5a2c5c9835a838689c2da80fd1d1bb0c39a",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Global stocks fell due to a tech sell-off driven by concerns over the AI trade and a hawkish Federal Reserve, while oil prices plunged to multi-month lows with forecasts pointing to a market surplus in 2027.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy"
+      ],
+      "investorImpact": "Investors face heightened volatility and downward pressure across equities, particularly in tech and AI-related shares, alongside declining energy prices, which may signal shifting macroeconomic conditions and monetary policy pressures.",
+      "reasoning": "The article is classified under MARKET due to its focus on global stock declines, a tech sell-off, and plunging oil prices. Sentiment is NEGATIVE given the selling pressure and spooked investors, and importance is HIGH because these broad market movements affect multiple asset classes globally.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+      "publishedAtSgt": "2026-12-11T19:51:30+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-12T14:37:52+08:00"
+    },
+    {
+      "articleId": "f3a66bd010694248f23a55890f1dee8ae1ce69ccac0547f1a9a53a4cb3457500",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Bill Gates warned on CNBC that cyberattacks will occur weekly as hackers increasingly leverage sophisticated artificial intelligence models, potentially leading to significant data loss or business closures.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Highlights escalating cybersecurity risks associated with AI proliferation, which may drive higher corporate spending on cybersecurity solutions while posing operational continuity risks for vulnerable businesses.",
+      "reasoning": "Classified as TECHNOLOGY due to the focus on AI and cybersecurity threats. Sentiment is NEGATIVE regarding rising cyberattack frequency. Important for monitoring operational and security risks across tech and enterprise sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "publishedAtSgt": "2026-12-11T19:34:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-11T19:38:09+08:00"
+    },
+    {
+      "articleId": "a47a3a45602f3a3212f2bf7bbd5b478879a1291a8e16535339150f4ddfd3c1a4",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "A U.S. researcher at the Black Hat cybersecurity conference exposed border cybersecurity flaws that leaked passport scans, biometric data, and travel records of high-profile individuals such as Sam Altman, Bill Gates, and European royals.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "United Kingdom",
+        "Europe"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "The reported border cybersecurity vulnerabilities highlight ongoing systemic risks in digital infrastructure and data security, though the impact on specific public equities is likely negligible and broad market influence is minimal.",
+      "reasoning": "The article is classified as TECHNOLOGY due to its focus on cybersecurity flaws and data exposure presented at a security conference. Sentiment is negative given the data breach context, but importance and fund monitoring relevance are set to low because it highlights individual high-profile exposure rather than a systemic financial or enterprise market shock.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "publishedAtSgt": "2026-12-11T18:58:42+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-11T19:38:09+08:00"
+    },
+    {
+      "articleId": "b3b211bdcfb495e8b90a6c793f68a7b6a301b7a9c48be99caa97d32707ffe213",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Oil prices fell roughly 4% due to political shifts in the U.S. and Israel raising hopes for Iran war de-escalation, alongside analyst outlooks downplaying global tanker shortages and anticipating capacity expansions.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "USA",
+        "Israel",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil & Gas",
+        "Shipping"
+      ],
+      "investorImpact": "De-escalation in Middle East geopolitical tensions and easing supply constraints put downward pressure on oil prices, impacting energy sector equities and commodity portfolios.",
+      "reasoning": "The article directly discusses a significant 4% drop in oil prices driven by geopolitical de-escalation and shipping capacity outlooks, making it highly relevant for market and energy sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "publishedAtSgt": "2026-12-11T18:43:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-11T19:38:08+08:00"
+    },
+    {
+      "articleId": "257e1f789ff202fe03d14787ef8bdbea8ec4092682bea449417ea8962bd72a2e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The IEA revised down its global oil supply forecast for 2027 by 1.3 million bpd to 106.9 million bpd, dimming hopes for a supply rebound due to tanker attacks and the absence of production targets from OPEC and allies.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The downgrade in global oil supply forecasts and escalating security risks could drive higher energy price volatility, impacting commodity portfolios and energy sector equities.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on tanker attacks, supply risks, and OPEC targets affecting global energy supplies, with significant implications for energy markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "publishedAtSgt": "2026-12-11T18:32:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-11T19:38:10+08:00"
+    },
+    {
+      "articleId": "84410866f78c90d056aabdfc974d7b5a463c8b645f700520228efcbb774a8751",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Indian institutional and retail investors withdrew over $10 billion from the domestic stock market last month, while foreign portfolio investors injected a record $16.6 billion into Indian equities, helping support the market.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "India"
+      ],
+      "sectors": [],
+      "investorImpact": "Highlights a major shift in capital flows within the Indian stock market, showing heavy domestic selling offset by record foreign inflows, which directly impacts market liquidity and asset valuations.",
+      "reasoning": "Classified as MARKET due to direct stock market capital flows and investor trading behavior. Sentiment is MIXED because domestic selling is weighed against record foreign capital inflows. It is HIGH importance given the large monetary figures involved.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "publishedAtSgt": "2026-12-11T15:02:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-11T19:38:11+08:00"
+    },
+    {
+      "articleId": "213f04356ffdc6c30c32942171a583ca1c33733f53ebd7e6e6f5e13c444d0ea5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "LOW",
+      "summary": "State unemployment systems across the country have experienced disruptions due to artificial intelligence-assisted cyberattacks, making it difficult for jobless workers to access benefits.",
+      "assetClasses": [],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Government"
+      ],
+      "investorImpact": "The cyberattacks pose localized administrative challenges for state benefits and highlight ongoing cybersecurity vulnerabilities, but they lack broad macroeconomic or direct market-moving implications for investors.",
+      "reasoning": "Classified as ECONOMIC due to its focus on state unemployment systems, but carries LOW importance and is marked as not relevant for fund monitoring because it concerns consumer-level benefit access rather than macro indicators or corporate financial performance.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+      "publishedAtSgt": "2026-12-11T03:35:59+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "articleId": "39652156af97bacece8fa71c790ef5162bd8675b34ab448ed6d349c3e44d0d31",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Nasdaq and Cboe Global Markets are accelerating Wall Street's push into tokenized securities, with Cboe exploring bringing its listed ETFs and stocks on-chain in collaboration with Ondo Finance to broaden international investor access.",
+      "assetClasses": [
+        "Equities",
+        "ETFs",
+        "Digital Assets"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Fintech",
+        "Cryptocurrency"
+      ],
+      "investorImpact": "The integration of traditional exchange-traded products with tokenization and blockchain rails expands international investor access and distribution avenues, signalling greater institutional adoption of digital assets and tokenized securities.",
+      "reasoning": "Major exchanges like Nasdaq and Cboe advancing tokenized securities infrastructure represents a structural market shift towards blockchain-based financial products, making it highly relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "publishedAtSgt": "2026-12-11T03:09:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 100,
+      "collectorRelevanceReason": "financial_market_legal_story",
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "articleId": "f19edc61ea0c28244a2530f5868577cec092d788bf9b76badd89f07ed235b3f8",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "Inflation fell in November 2026 driven by lower energy and gasoline prices, though consumers experienced rapid price increases in food and other categories. Economists note that structural factors like artificial intelligence will continue exerting upward pressure on inflation.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Consumer Staples",
+        "Technology"
+      ],
+      "investorImpact": "The November inflation data provides mixed signals for monetary policy and market pricing, as declining energy costs relieve headline inflation while persistent food inflation and structural AI-driven pressures complicate the medium-term outlook for interest rates and asset valuations.",
+      "reasoning": "Classified as ECONOMIC because it details November inflation data and drivers. Sentiment is MIXED due to falling energy prices countering rising food costs and long-term structural pressures. Importance is HIGH given inflation's direct role in shaping macroeconomic conditions and monetary policy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "publishedAtSgt": "2026-12-11T03:05:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "articleId": "7b988eb9af27d47dc753a64de417e6640f009ec100c7ba9d604979194df9dea9",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia CEO Jensen Huang appeared before Congress regarding his relationship with a suspected Chinese spy and the diversion of advanced AI chips to China, while also introducing a new program where Nvidia will retain ownership of AI systems used by smaller cloud providers.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "The regulatory scrutiny, potential export control compliance changes, and new operational models for chip sales could impact Nvidia's growth trajectory, profit margins, and the broader semiconductor sector.",
+      "reasoning": "Classified as TECHNOLOGY due to its direct focus on Nvidia's advanced AI chips, export compliance, and corporate sales structure. Sentiment is negative because of congressional scrutiny regarding a security breach and potential diversion of restricted technology. Importance is high given Nvidia's dominant market position and systemic importance to the tech sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+      "publishedAtSgt": "2026-12-11T02:59:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-11T03:54:37+08:00"
+    },
+    {
+      "articleId": "c94dfd87773eb6b1aedf01d9f891b1750527743946db82170c8a5888aec12df5",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Affirm has received FDIC approval to establish its own bank, a move aimed at supporting its lending business alongside its existing bank partners and roughly 200 capital markets investors who fund its credit operations through warehouse credit facilities, securitizations, and loan sales.",
+      "assetClasses": [
+        "Equities",
+        "Credit"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Fintech",
+        "Banking"
+      ],
+      "investorImpact": "Obtaining FDIC approval allows Affirm to potentially lower its funding costs and diversify its capital structure over the long term, impacting its credit facilities and securitization strategies as well as equity sentiment for the company.",
+      "reasoning": "The article is classified as MARKET because it details a significant regulatory and operational milestone for a major fintech lender (Affirm) that impacts its funding model, capital markets activity, and partnership structures.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "publishedAtSgt": "2026-12-11T02:22:39+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "articleId": "99880773f7d3d23de62d8b5a23ba3c76338cc215678ca785970bd5e5894b00e0",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "The article discusses four power-related stocks to play the next stage of the AI buildout, while also touching on global oil supply and geopolitical disruptions in Saudi Arabia.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "Global",
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy",
+        "Utilities"
+      ],
+      "investorImpact": "Investors focused on AI infrastructure and energy markets should monitor power-related equities and oil supply balances amid ongoing geopolitical risks.",
+      "reasoning": "Classified as MARKET due to its focus on stock picks for the AI power buildout and energy supply dynamics, which are relevant for equity and commodity investors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "publishedAtSgt": "2026-12-11T01:43:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "articleId": "3acec6658acb09a06ae46226b77a3f6f272bda466f163e69d2ac2d546bb50601",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "An investigation into Nvidia's AI chip distribution involving a Singapore chip buyer, allegations of Chinese espionage, and subsequent political turmoil in Washington and Beijing.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Highlights geopolitical and regulatory risks associated with the semiconductor industry and cross-border tech supply chains, potentially impacting investor sentiment for AI-related equities.",
+      "reasoning": "Classified as GEOPOLITICAL due to the intersection of international espionage, trade complications, and political friction between Washington and Beijing affecting major tech hardware channels.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "publishedAtSgt": "2026-12-11T01:31:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "articleId": "1074d90ea97233b506cc65fb5fd154854fcd765522ffd2f8e289e5b19e31d055",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "IBM projects $30 billion in annual quantum revenue potential within a decade during its Quantum Day event, highlighting progress toward fault-tolerant quantum computing and post-quantum cryptography standards.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "The long-term revenue projection highlights the commercial viability and future growth potential of quantum computing for industry leaders like IBM, which may influence investor sentiment and valuation in the tech sector.",
+      "reasoning": "Classified under TECHNOLOGY and categorized as POSITIVE due to IBM's strong long-term revenue projections for quantum computing. It is fund-monitoring relevant as it provides strategic insight into emerging tech sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+      "publishedAtSgt": "2026-12-11T01:01:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-11T03:54:35+08:00"
+    },
+    {
+      "articleId": "e8e24b1592f70417a383ecc6e99b7bb133a258fbf5a39bbc36b92b7c22ba0c93",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Congress is attempting to incorporate chip export control bills aimed at preventing advanced AI chips from reaching China into the end-of-year defense authorization bill amidst budget and government shutdown negotiations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor and artificial intelligence firms should monitor the potential passage of export controls, as these regulations could restrict sales to China and impact revenue for major chipmakers.",
+      "reasoning": "Classified as GEOPOLITICAL due to Congressional legislative actions and export controls targeting US-China technology trade. Important for monitoring regulatory risks in the semiconductor sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Congress tries to squeeze chip export controls through year-end logjam",
+      "publishedAtSgt": "2026-12-11T00:53:07+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    },
+    {
+      "articleId": "8d7496a4fd9ab2a6c24ad1d10c7e2ec3dbe867278fdff7cafc49e30bdbdfabd1",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "U.S. consumer prices dipped in November, but the annual inflation rate remained at 3.7%, arriving just a day after the Federal Reserve approved a quarter percentage point interest rate increase to target 2% inflation.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The persistence of inflation at 3.7% alongside recent Fed rate hikes signals ongoing monetary tightening, impacting borrowing costs, bond yields, and valuation multiples across equity markets.",
+      "reasoning": "The article details critical macroeconomic inflation data and central bank policy actions, making it highly relevant for economic monitoring and investment strategy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "publishedAtSgt": "2026-12-11T00:34:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 62,
+      "collectorRelevanceReason": "supporting_economic_description",
+      "collectedAtSgt": "2026-12-11T03:54:34+08:00"
+    },
+    {
+      "articleId": "277cccf79e2b64d96a5d3a21e259e9eb9415c27c6499a9aaae3dd84ebfa6fd62",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The Swiss National Bank announced it is holding its key interest rate at 0% despite rising inflation, maintaining the lowest benchmark interest rate in the world compared to other major central banks like the Fed, ECB, and Bank of England.",
+      "assetClasses": [
+        "Currencies",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "Switzerland",
+        "United States",
+        "Europe",
+        "United Kingdom"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Investors monitoring global monetary policy divergence can observe Switzerland maintaining a 0% rate while major economies hold higher rates, affecting foreign exchange and carry trade dynamics.",
+      "reasoning": "The article discusses central bank interest rates, macroeconomic policy, and global comparisons which are critical for economic analysis and currency markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "publishedAtSgt": "2026-12-11T00:11:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-11T03:54:33+08:00"
+    }
+  ]
+}
