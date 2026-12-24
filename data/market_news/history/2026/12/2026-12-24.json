@@ -5,6 +5,22 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "acd0966147a3430a0f4363bfd68abeed4368382e98b67ab8d07963582a8cd117",
+      "source": "CNBC",
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "publishedAtSgt": "2026-12-24T14:07:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "climate campaign group Uplift, told CNBC that Rosebank's climate impact would be \"enormous.\" Conservative Party proponents say it will provide jobs and tax income, as well as energy security, and they also highlight a hostile investment environment. For Biraj Borkhataria, global head of energy transition research and head of European energy research at RBC Capital Markets, the Rosebank decision \"should not be controversial.\" \"By not approving Rosebank, oil and gas demand do not magically fall...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-24T19:43:15+08:00"
+    },
+    {
       "id": "56ad7382e8b04df14a9c8afa9d6ec18f091e29e276674ba5be97a619441f0741",
       "source": "CNBC",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -150,6 +166,6 @@
       "collectedAtSgt": "2026-12-24T03:38:40+08:00"
     }
   ],
-  "articleCount": 9,
-  "updatedAtSgt": "2026-12-24T10:46:37+08:00"
+  "articleCount": 10,
+  "updatedAtSgt": "2026-12-24T19:43:15+08:00"
 }
