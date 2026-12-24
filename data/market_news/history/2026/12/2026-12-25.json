@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "4630a87ed18200de47730988b44360557c03ecfa9a8fb381f4b6c4116ded376f",
+      "source": "CNBC",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "publishedAtSgt": "2026-12-25T00:44:04+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "As for new avenues of growth, we're most excited about the potential for Muse, Meta's personal AI agent , to become a meaningful business in its own right. (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade. Jim waits 45 minutes after sending a trade alert before buying or selling a stock in his charitable trust's portfolio.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-25T03:35:28+08:00"
+    },
+    {
+      "id": "2ec54a7f73634f52d11c65de8ee4a0c5fafdf156c37e7814513f10bee962cd81",
+      "source": "CNBC",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "publishedAtSgt": "2026-12-25T00:34:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year. FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and cheaper to stage cyberattacks. \"AI is not only going to empower people, but it's going to empower the bad guys also.",
+      "feeds": [
+        "latest",
+        "finance",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T03:35:27+08:00"
+    }
+  ],
+  "articleCount": 2,
+  "updatedAtSgt": "2026-12-25T03:35:28+08:00"
+}
