@@ -5,6 +5,23 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "e5a4fecffe772bb9f60c2deba0ef6d311be99094e12b87da92f6fc9507d29f4f",
+      "source": "CNBC",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "publishedAtSgt": "2026-12-25T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. \"The attacks are not so sophisticated,\" said Lior Div, CEO of AI security startup 7AI.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-26T03:23:00+08:00"
+    },
+    {
       "id": "e9b35fbe9ad8a7f8ddddfd0f05d946cef208d016c25a57c0c2ddf06552e614d1",
       "source": "CNBC",
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -87,6 +104,6 @@
       "collectedAtSgt": "2026-12-25T03:35:27+08:00"
     }
   ],
-  "articleCount": 5,
-  "updatedAtSgt": "2026-12-25T10:39:48+08:00"
+  "articleCount": 6,
+  "updatedAtSgt": "2026-12-26T03:23:00+08:00"
 }

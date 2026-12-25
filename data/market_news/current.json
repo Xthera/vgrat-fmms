@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-25T19:39:32+08:00",
+  "generatedAtSgt": "2026-12-26T03:23:00+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,23 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "e5a4fecffe772bb9f60c2deba0ef6d311be99094e12b87da92f6fc9507d29f4f",
+      "source": "CNBC",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "publishedAtSgt": "2026-12-25T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 52,
+      "relevanceReason": "supporting_technology_description",
+      "summary": "Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. \"The attacks are not so sophisticated,\" said Lior Div, CEO of AI security startup 7AI.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-26T03:23:00+08:00"
+    },
     {
       "id": "e9b35fbe9ad8a7f8ddddfd0f05d946cef208d016c25a57c0c2ddf06552e614d1",
       "source": "CNBC",
@@ -1581,21 +1598,6 @@
       "summary": "CNBC's Jim Cramer said Tuesday that one of the biggest mistakes investors can make in this punishing stock market is being too bold. The moves mirrored Monday's losing session, with early gains evaporating as bank and tech stocks came under pressure. Concerns about the financing of artificial intelligence infrastructure and the prospect of additional Federal Reserve interest rate hikes next year have weighed on investor sentiment.",
       "feeds": [
         "world"
-      ],
-      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
-    },
-    {
-      "id": "643991a83991f511366169157bed469f7e65c8752064f80ccbe47d5b86314585",
-      "source": "CNBC",
-      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-      "publishedAtSgt": "2026-12-16T07:16:22+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Nvidia shares continued their fall this week, retreating 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded further. The stock on last Thursday's close had slipped below its Nov. Lawmakers have also pressed Nvidia on how its export-controlled artificial intelligence chips reached China.",
-      "feeds": [
-        "technology"
       ],
       "collectedAtSgt": "2026-12-16T08:32:52+08:00"
     }
