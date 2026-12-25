@@ -1,10 +1,40 @@
 {
-  "generatedAtSgt": "2026-12-25T19:55:04.465282+08:00",
+  "generatedAtSgt": "2026-12-26T03:38:35.744006+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 156,
+  "articleCount": 157,
   "analyses": [
+    {
+      "articleId": "e5a4fecffe772bb9f60c2deba0ef6d311be99094e12b87da92f6fc9507d29f4f",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Artificial intelligence is accelerating cyberattacks affecting the business world, shuttering various operations despite the attacks utilizing familiar and relatively unsophisticated methods.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "France"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Increased cyberattack risks driven by AI highlight the critical need for robust cybersecurity solutions, potentially boosting demand for security vendors while posing operational risks to general businesses.",
+      "reasoning": "The article discusses the growing technological threat of AI-driven cyberattacks impacting businesses daily. It falls under TECHNOLOGY with a NEGATIVE sentiment due to operational risks, and is MEDIUM importance for highlighting ongoing cybersecurity challenges.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "publishedAtSgt": "2026-12-25T20:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 52,
+      "collectorRelevanceReason": "supporting_technology_description",
+      "collectedAtSgt": "2026-12-26T03:23:00+08:00"
+    },
     {
       "articleId": "e9b35fbe9ad8a7f8ddddfd0f05d946cef208d016c25a57c0c2ddf06552e614d1",
       "relevant": true,
