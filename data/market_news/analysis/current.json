@@ -1,10 +1,103 @@
 {
-  "generatedAtSgt": "2026-12-25T03:51:09.274479+08:00",
+  "generatedAtSgt": "2026-12-25T10:55:27.335521+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 153,
+  "articleCount": 156,
   "analyses": [
+    {
+      "articleId": "e9b35fbe9ad8a7f8ddddfd0f05d946cef208d016c25a57c0c2ddf06552e614d1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Copper prices dropped to a one-year low in December due to a stronger dollar, weaker Chinese demand, and questions regarding the pace of AI infrastructure expansion, even as analysts point to a significant long-term mining investment gap of $332 billion.",
+      "assetClasses": [
+        "Commodities"
+      ],
+      "geographies": [
+        "Global",
+        "China",
+        "United States"
+      ],
+      "sectors": [
+        "Mining",
+        "Materials",
+        "Technology"
+      ],
+      "investorImpact": "Investors in commodities and mining sectors face short-term downside pressure from falling copper prices and weak Chinese demand, contrasted with a substantial long-term supply deficit and investment gap that could drive future price volatility.",
+      "reasoning": "The article is classified as MARKET and HIGH importance because it details significant price drops and structural supply deficits in a major industrial metal, impacting commodities markets and mining equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "publishedAtSgt": "2026-12-25T10:26:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
+      "articleId": "33433c1d185fe2bed689cf36fdf0d76c36b60b04c4780d71b2307d89cff29158",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Emirati investors backed by the United Arab Emirates official known as the Spy Sheikh have relinquished their 49% stake in the holding company for the Trump family's proposed cryptocurrency bank, fully exiting the project.",
+      "assetClasses": [
+        "Cryptocurrency",
+        "Private Equity"
+      ],
+      "geographies": [
+        "United Arab Emirates",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "The exit of major UAE backers from the Trump-backed crypto bank project signals shifts in cross-border crypto-financial ventures, potentially impacting sentiment around politically connected digital asset initiatives.",
+      "reasoning": "Classified under MARKET due to direct involvement of financial assets and holding company stakes in a proposed crypto banking venture. Significance is medium as it highlights geopolitical-financial intersections in crypto, warranting fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "publishedAtSgt": "2026-12-25T08:22:25+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
+      "articleId": "de3957e03b05e340e7c3e5b128995b4b763d4d3086b795350c9f620dc71a62bb",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "U.S. Treasury yields remained largely unchanged during a holiday-shortened trading week as investors evaluated ongoing inflation levels, economic conditions, and potential Federal Reserve interest rate hikes.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Government"
+      ],
+      "investorImpact": "Investors continue to monitor persistent inflation and Federal Reserve policy expectations, balancing the risk of further rate hikes against potential economic slowdowns without immediate large shifts in yield levels.",
+      "reasoning": "Classified as ECONOMIC because it focuses on macroeconomic indicators like Treasury yields, inflation, and Federal Reserve rate policy expectations, which are vital for fund monitoring and fixed-income portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "publishedAtSgt": "2026-12-25T02:05:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
     {
       "articleId": "4630a87ed18200de47730988b44360557c03ecfa9a8fb381f4b6c4116ded376f",
       "relevant": true,
