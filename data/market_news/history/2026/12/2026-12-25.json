@@ -5,6 +5,54 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "e9b35fbe9ad8a7f8ddddfd0f05d946cef208d016c25a57c0c2ddf06552e614d1",
+      "source": "CNBC",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "publishedAtSgt": "2026-12-25T10:26:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Copper fell to a one-year low in December as a stronger dollar, weaker Chinese demand and doubts over the pace of the artificial intelligence buildout weighed on prices. \"The speed of the sell-off looks more like a sharp repricing of investor exposure than a broad weakening in physical markets,\" Ewa Manthey, a commodities strategist at ING, said in a Nov. That trade is now losing momentum, and the resulting U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
+      "id": "33433c1d185fe2bed689cf36fdf0d76c36b60b04c4780d71b2307d89cff29158",
+      "source": "CNBC",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "publishedAtSgt": "2026-12-25T08:22:25+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Emirati investors backed by the United Arab Emirates' powerful official known as the \"Spy Sheikh\" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptocurrency bank, a person familiar with the matter told CNBC on Thursday. “The UAE investors are fully exited, bank included,” the person familiar with the transaction said.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
+      "id": "de3957e03b05e340e7c3e5b128995b4b763d4d3086b795350c9f620dc71a62bb",
+      "source": "CNBC",
+      "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "publishedAtSgt": "2026-12-25T02:05:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were little changed on Thursday as investors weighed the level of inflation and the state of the economy amid a holiday-shortened trading week. The 30-year Treasury bond yield edged up less than 1 basis point to 5.436%, while the 2-year Treasury note yield declined less than 1 basis point to 4.86%. Investors have been worried about persistently high inflation at the same time as they have been concerned that more interest rate hikes from the Fed may trigger an economic slowdown.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
       "id": "4630a87ed18200de47730988b44360557c03ecfa9a8fb381f4b6c4116ded376f",
       "source": "CNBC",
       "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
@@ -39,6 +87,6 @@
       "collectedAtSgt": "2026-12-25T03:35:27+08:00"
     }
   ],
-  "articleCount": 2,
-  "updatedAtSgt": "2026-12-25T03:35:28+08:00"
+  "articleCount": 5,
+  "updatedAtSgt": "2026-12-25T10:39:48+08:00"
 }

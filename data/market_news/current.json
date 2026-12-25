@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-25T03:35:31+08:00",
+  "generatedAtSgt": "2026-12-25T10:39:48+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,54 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "e9b35fbe9ad8a7f8ddddfd0f05d946cef208d016c25a57c0c2ddf06552e614d1",
+      "source": "CNBC",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "publishedAtSgt": "2026-12-25T10:26:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Copper fell to a one-year low in December as a stronger dollar, weaker Chinese demand and doubts over the pace of the artificial intelligence buildout weighed on prices. \"The speed of the sell-off looks more like a sharp repricing of investor exposure than a broad weakening in physical markets,\" Ewa Manthey, a commodities strategist at ING, said in a Nov. That trade is now losing momentum, and the resulting U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
+      "id": "33433c1d185fe2bed689cf36fdf0d76c36b60b04c4780d71b2307d89cff29158",
+      "source": "CNBC",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "publishedAtSgt": "2026-12-25T08:22:25+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Emirati investors backed by the United Arab Emirates' powerful official known as the \"Spy Sheikh\" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptocurrency bank, a person familiar with the matter told CNBC on Thursday. “The UAE investors are fully exited, bank included,” the person familiar with the transaction said.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
+    {
+      "id": "de3957e03b05e340e7c3e5b128995b4b763d4d3086b795350c9f620dc71a62bb",
+      "source": "CNBC",
+      "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "publishedAtSgt": "2026-12-25T02:05:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "category": "ECONOMIC",
+      "relevanceScore": 101,
+      "relevanceReason": "strong_economic_title",
+      "summary": "Treasury yields were little changed on Thursday as investors weighed the level of inflation and the state of the economy amid a holiday-shortened trading week. The 30-year Treasury bond yield edged up less than 1 basis point to 5.436%, while the 2-year Treasury note yield declined less than 1 basis point to 4.86%. Investors have been worried about persistently high inflation at the same time as they have been concerned that more interest rate hikes from the Fed may trigger an economic slowdown.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-25T10:39:48+08:00"
+    },
     {
       "id": "4630a87ed18200de47730988b44360557c03ecfa9a8fb381f4b6c4116ded376f",
       "source": "CNBC",
@@ -1548,52 +1596,6 @@
       "summary": "Nvidia shares continued their fall this week, retreating 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded further. The stock on last Thursday's close had slipped below its Nov. Lawmakers have also pressed Nvidia on how its export-controlled artificial intelligence chips reached China.",
       "feeds": [
         "technology"
-      ],
-      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
-    },
-    {
-      "id": "e86e191ed8498cf35b847c559fa2d129c84c1d650751422c75891959838f16a8",
-      "source": "CNBC",
-      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-      "publishedAtSgt": "2026-12-16T07:05:19+08:00",
-      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The message came from an investor I met during my days as a reporter at Yahoo Finance. A venture investor and a founder who raised millions, both Black women, told me the Uncle Nearest saga should be a lesson in over-communicating with investors, even if the truth isn't always rosy. In our conversation, I realized Johnson had mastered an element of leadership I didn't have all those years ago when that investor approached me about funding Brown Ambition.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
-    },
-    {
-      "id": "bef76a76264da742d40373fbcca320d46fe6ef87fdb47b2e8264b989caf4fb2e",
-      "source": "CNBC",
-      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-      "publishedAtSgt": "2026-12-16T06:12:47+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "WisdomTree received a no-action letter from the Securities and Exchange Commission's Division of Investment Management on Tuesday indicating that the SEC would take no enforcement action if the fund manager proceeded with tokenization of a core stock market index ETF to trade similarly to a traditional ETF share class on a major exchange.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-16T08:32:51+08:00"
-    },
-    {
-      "id": "1763a55311c123927156d9247d62c4f1ffb84a8cac06e474d69be31a55c49998",
-      "source": "CNBC",
-      "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-      "publishedAtSgt": "2026-12-16T05:02:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The yield on the 2-year Treasury note, which reacts most to short-term Federal Reserve interest rate policy, dropped more than 5 basis points to 4.683%. The 10-year yield was higher earlier in the day after the latest economic report showed core wholesale inflation remains elevated, even in the face of weaker energy prices. equities, which saw investors rotate into bonds as bank and tech stocks tanked.",
-      "feeds": [
-        "world"
       ],
       "collectedAtSgt": "2026-12-16T08:32:52+08:00"
     }
