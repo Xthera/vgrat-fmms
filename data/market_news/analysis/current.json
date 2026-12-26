@@ -1,10 +1,41 @@
 {
-  "generatedAtSgt": "2026-12-26T07:44:25.209007+08:00",
+  "generatedAtSgt": "2026-12-26T15:39:55.539913+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 157,
+  "articleCount": 148,
   "analyses": [
+    {
+      "articleId": "f7a378b06ac0dd7bf945dbec2b27cf971799be441933798639b804701c7ca428",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Swiss private bank Syz Group has published 10 potential surprise market scenarios for 2027, featuring high-impact theoretical events such as an AI-powered cyberattack taking a major central bank's payment system offline and UBS potentially relocating to Miami.",
+      "assetClasses": [
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "Switzerland",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "While these are speculative long-term scenarios rather than immediate market-moving data, they highlight growing tail risks related to artificial intelligence cyber threats and changing global banking hubs, which risk managers may consider in strategic asset allocation.",
+      "reasoning": "Classified as MARKET because it discusses wild-card market scenarios and structural surprises for 2027 by Syz Group. It holds medium importance due to its speculative nature, but remains relevant for fund monitoring as it touches on systemic tail risks like AI cyberattacks on central banks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "publishedAtSgt": "2026-12-26T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-26T15:24:17+08:00"
+    },
     {
       "articleId": "e5a4fecffe772bb9f60c2deba0ef6d311be99094e12b87da92f6fc9507d29f4f",
       "relevant": true,
@@ -4427,306 +4458,6 @@
       "collectorRelevanceScore": 58,
       "collectorRelevanceReason": "supporting_market_description",
       "collectedAtSgt": "2026-12-13T07:13:35+08:00"
-    },
-    {
-      "articleId": "05c4c2f1fc3fd5eed1a4f6502da2d60968b7281920d5a3f40922797b920772fa",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Stocks declined last week due to increasing concerns regarding artificial intelligence financing and a hawkish Federal Reserve, while commentary highlighted that lower tariffs and ending geopolitical conflicts could ease inflation and reduce aggressive Fed tightening.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States",
-        "Global"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors face headwinds from growth concerns in AI infrastructure financing and monetary policy tightening, requiring tactical adjustments in portfolio holdings.",
-      "reasoning": "The article discusses direct market sell-offs driven by macro and sectoral concerns, making it highly relevant for portfolio risk management and asset allocation.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-      "publishedAtSgt": "2026-12-12T23:33:14+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-13T07:13:40+08:00"
-    },
-    {
-      "articleId": "d1eaa2eb664884acc4b18232a06c3e87422fca9bae3c47e97cd5c2f2a14f0420",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "According to a WSJ report cited by CNBC, Warren Buffett's eventual passing could leave Berkshire Hathaway more vulnerable to activist investors and shareholder pressure as his dominant voting bloc dilutes and incoming leadership faces harsher scrutiny.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Conglomerates"
-      ],
-      "investorImpact": "Investors in Berkshire Hathaway should monitor potential shifts in corporate governance and increased vulnerability to activist campaigns following leadership transitions.",
-      "reasoning": "The article discusses long-term corporate governance risks for a major market constituent, making it relevant for market and equity monitoring despite being speculative.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-      "publishedAtSgt": "2026-12-12T22:07:16+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 57,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-13T07:13:39+08:00"
-    },
-    {
-      "articleId": "82574e5c239d5543deb4f4bd3e087828f683871da2cebdc2469b967499a1f1c8",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "According to the latest CNBC All-America Economic Survey, seventy-three percent of participants disapproved of Trump's handling of inflation and the cost of living, while only 24% approved. This reflects ongoing public dissatisfaction amid persistent price growth above targets set by monetary policymakers.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Consumer Staples"
-      ],
-      "investorImpact": "High public dissatisfaction regarding inflation can influence consumer sentiment, spending behaviors, and political pressure on economic policy, which ultimately affects broader equity and fixed income market trends.",
-      "reasoning": "The article is classified under ECONOMIC as it discusses inflation, cost of living, and public sentiment metrics tracked via a major economic survey. Sentiment is NEGATIVE due to high disapproval ratings on inflation handling, and it is relevant for fund monitoring as consumer price trends and public sentiment drive monetary policy expectations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "publishedAtSgt": "2026-12-12T21:01:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
-    },
-    {
-      "articleId": "6f26af9525f0301e585f76feee935917fcbaf76f658db58493a623c17b210c6f",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Europe is increasingly looking to homegrown energy startups to power its artificial intelligence ambitions, with London-based venture capital firm Plural raising 1 billion euros to back frontier technology, including energy startups focusing on storage, batteries, fuels, and fusion.",
-      "assetClasses": [
-        "Private Equity",
-        "Venture Capital"
-      ],
-      "geographies": [
-        "Europe",
-        "United Kingdom"
-      ],
-      "sectors": [
-        "Energy",
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "Highlights growing venture capital and investment opportunities in European clean energy and frontier technology sectors driven by surging AI power demands.",
-      "reasoning": "Classified as technology and economic interest because it highlights venture capital fundraising and strategic investments into European energy startups supporting AI infrastructure.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "publishedAtSgt": "2026-12-12T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-12T14:37:47+08:00"
-    },
-    {
-      "articleId": "bf873a581b915bfaa11dbadcaefbb41ebbea5bd7961933b72b2a1c8f2d72f0dd",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "The Senate passed a government funding bill late Friday, averting a government shutdown with hours to spare and extending most funding at current levels through March 19.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Government"
-      ],
-      "investorImpact": "Averting a government shutdown removes near-term political uncertainty and fiscal disruption, supporting stability in equity and fixed income markets.",
-      "reasoning": "The passage of the funding bill is categorized as geopolitical due to its legislative and governmental nature, carrying a positive sentiment for averting a shutdown and a medium importance to overall market stability.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-      "publishedAtSgt": "2026-12-12T10:05:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:37:44+08:00"
-    },
-    {
-      "articleId": "7905bb3dc0aba5d198c740a56465b32312a147fbbf8eca8de6a62162598f629b",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Potential U.S. naval blockade against Iran could trigger escalation as Tehran faces dwindling oil revenues, high inflation, and a shrinking economy.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "United States",
-        "Iran",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "Geopolitical tensions involving Iran and potential naval blockades threaten global oil supplies, which can cause sudden spikes in energy prices and broader market volatility.",
-      "reasoning": "Classified as Geopolitical due to the focus on U.S.-Iran military and economic tensions, with high importance and negative sentiment due to potential impacts on global oil markets and economic stability.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "publishedAtSgt": "2026-12-12T04:23:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:37:44+08:00"
-    },
-    {
-      "articleId": "191d058bbf0ef3f657e501c2a0847edbadaa20e5bcfdf73f78da7d2cfb859bb3",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "Despite a quiet Friday session for stocks, options activity shows a large trader purchasing VIX 'Armageddon' calls, specifically executed as a calendar spread long February and short March.",
-      "assetClasses": [
-        "Equities",
-        "Options",
-        "Volatility"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Highlights institutional hedging behavior for potential extreme market volatility, though it represents an isolated options trade rather than a broad market shift.",
-      "reasoning": "Classified as MARKET because it details specific derivatives and volatility trading activity. Importance is LOW as it reflects a niche options trade without broader economic implications.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-      "publishedAtSgt": "2026-12-12T04:15:33+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:37:48+08:00"
-    },
-    {
-      "articleId": "6fab978243e79433ac5b4519a5e91bbad0763a19f6ddd2f7aec0b4bd8e70571f",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Chicago Fed President Goolsbee expressed concern that inflation progress has stalled and is getting worse, citing services inflation and AI-related items, while Fed Governor Waller presses the case for more rate hikes.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Indications of persistent inflation and potential additional interest rate hikes from Federal Reserve officials create downward pressure on equities and upward pressure on yields, increasing volatility across financial markets.",
-      "reasoning": "The article discusses critical monetary policy developments and inflation concerns from prominent Federal Reserve officials, directly impacting macroeconomic expectations and market pricing.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "publishedAtSgt": "2026-12-12T03:52:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-12T14:37:44+08:00"
-    },
-    {
-      "articleId": "a5a35ed1f56e0ff391d2288f3d1f2c2d15efdd88305d5e949a62176cfb4665e5",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "Value investing has built a massive lead over growth stocks in the 2026 market driven by skepticism over AI valuations, rising interest rates, and a 10-year Treasury near 5%. The market shift has been so pronounced that value stocks now trade at a P/E premium to growth stocks on a one-year forward basis.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Technology"
-      ],
-      "investorImpact": "Investors must evaluate whether to shift portfolio allocations from growth to value as rising interest rates and AI valuation skepticism reshape equity market leadership.",
-      "reasoning": "The article discusses a major structural rotation between value and growth equities driven by macroeconomic factors like rising interest rates, making it highly relevant for equity portfolio management and market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-      "publishedAtSgt": "2026-12-12T03:21:19+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:37:47+08:00"
-    },
-    {
-      "articleId": "63fba972adf7b6e334a67eefc3446492ff11c0b1a608c502d0373139b267b0f4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Anthropic co-founder Tom Brown announced plans to donate personal company shares to nearly 20 million American children via Trump Accounts, with the donated stock required to be held for at least five years.",
-      "assetClasses": [
-        "Equities",
-        "Private Equity"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "investorImpact": "The donation of private Anthropic shares into locked accounts highlights growing adoption and integration of Trump Accounts for philanthropic distributions, while locking up supply for a mandatory five-year period.",
-      "reasoning": "The article is classified under MARKET due to the transfer and holding requirements of high-profile private company equity tied to a novel investment vehicle, holding medium importance for tech and equity market participants.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-      "publishedAtSgt": "2026-12-12T01:05:55+08:00",
-      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-12T14:37:46+08:00"
     }
   ]
 }
