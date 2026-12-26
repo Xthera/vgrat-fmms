@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "f7a378b06ac0dd7bf945dbec2b27cf971799be441933798639b804701c7ca428",
+      "source": "CNBC",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "publishedAtSgt": "2026-12-26T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "An artificial intelligence-powered cyberattack on a central bank and UBS moving to Miami are among the 10 potential surprise scenarios Swiss private bank Syz Group imagines for markets in 2027. Topping the list with a medium probability is an AI-enabled cyberattack taking a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity into the financial system.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-26T15:24:17+08:00"
+    }
+  ],
+  "articleCount": 1,
+  "updatedAtSgt": "2026-12-26T15:24:17+08:00"
+}

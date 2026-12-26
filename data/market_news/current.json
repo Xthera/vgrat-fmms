@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-26T07:28:50+08:00",
+  "generatedAtSgt": "2026-12-26T15:24:21+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,22 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "f7a378b06ac0dd7bf945dbec2b27cf971799be441933798639b804701c7ca428",
+      "source": "CNBC",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "publishedAtSgt": "2026-12-26T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "An artificial intelligence-powered cyberattack on a central bank and UBS moving to Miami are among the 10 potential surprise scenarios Swiss private bank Syz Group imagines for markets in 2027. Topping the list with a medium probability is an AI-enabled cyberattack taking a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity into the financial system.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-26T15:24:17+08:00"
+    },
     {
       "id": "e5a4fecffe772bb9f60c2deba0ef6d311be99094e12b87da92f6fc9507d29f4f",
       "source": "CNBC",
@@ -1582,21 +1598,6 @@
       "feeds": [
         "latest",
         "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-16T08:32:52+08:00"
-    },
-    {
-      "id": "f00f7c9364a816a791cd146906029be7d2a62c627e1722f6659a92f9a0f459ed",
-      "source": "CNBC",
-      "title": "Jim Cramer shares three rules for navigating this brutal stock market",
-      "publishedAtSgt": "2026-12-16T07:28:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/jim-cramer-shares-three-rules-for-navigating-this-brutal-stock-market.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "CNBC's Jim Cramer said Tuesday that one of the biggest mistakes investors can make in this punishing stock market is being too bold. The moves mirrored Monday's losing session, with early gains evaporating as bank and tech stocks came under pressure. Concerns about the financing of artificial intelligence infrastructure and the prospect of additional Federal Reserve interest rate hikes next year have weighed on investor sentiment.",
-      "feeds": [
         "world"
       ],
       "collectedAtSgt": "2026-12-16T08:32:52+08:00"
