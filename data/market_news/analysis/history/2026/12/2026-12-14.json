@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 12,
+  "analyses": [
+    {
+      "articleId": "c9217352e31aa6141730a967dc83e97c8908a1c62810a9f7780692a6729b69d0",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The British government has sanctioned Russia's FSB domestic intelligence service, stating it almost certainly carried out a cyberattack against the UK's energy sector in June and was responsible for an attack on Poland's energy grid in December.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United Kingdom",
+        "Russia",
+        "Poland"
+      ],
+      "sectors": [
+        "Energy",
+        "Technology"
+      ],
+      "investorImpact": "Heightened geopolitical tensions and state-sponsored cyberattacks targeting critical energy infrastructure in Europe may increase operational risk and compliance burdens for energy sector participants.",
+      "reasoning": "The article details state-level geopolitical friction and cyberattacks on European energy grids resulting in UK sanctions on Russia, which carries medium importance for monitoring European energy security and geopolitical risk.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+      "publishedAtSgt": "2026-12-14T23:00:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-15T11:51:02+08:00"
+    },
+    {
+      "articleId": "64735baf4ba8eeb18e3606d257d864cd2620565622321d151ec90a7ea57000a1",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "MIXED",
+      "importance": "HIGH",
+      "summary": "JPMorgan Chase global head of M&A Charlie Bouckaert warns that AI infrastructure spending and valuations could hit a ceiling next year, potentially triggering stock volatility, though second- and third-order effects may ultimately benefit broader economic growth.",
+      "assetClasses": [
+        "Equities",
+        "Debt"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Financials"
+      ],
+      "investorImpact": "Investors should note potential near-term valuation pressures and stock routs in AI-related equities if growth expectations moderate, alongside broader macroeconomic implications.",
+      "reasoning": "The article discusses critical market dynamics regarding AI infrastructure spending and valuations from a major financial institution executive, making it highly relevant for tech and market sentiment monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "publishedAtSgt": "2026-12-14T22:35:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "articleId": "b9a1eb9e17e00d6d66812307498c67f0ce8e0222bf9b4b44360574b9a7614b3b",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "ASML and advanced semiconductor manufacturing equipment crucial for producing Nvidia's AI chips are caught in an export controls dispute regarding the MATCH Act, which aims to restrict China's chip industry development.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Potential new export restrictions under the MATCH Act could disrupt semiconductor supply chains and weigh on the share prices of major chipmakers and equipment suppliers tied to Chinese markets.",
+      "reasoning": "The article highlights ongoing geopolitical tensions and regulatory actions targeting critical AI semiconductor supply chains, directly impacting market leaders like ASML and Nvidia.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "publishedAtSgt": "2026-12-14T22:32:45+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 82,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-15T11:51:00+08:00"
+    },
+    {
+      "articleId": "88af9587b1d3baab60bf9e687a49c73557f6323a0b909a057a44ca6529187850",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "St. Louis Fed President Alberto Musalem stated that he expects additional interest rate hikes will be necessary to bring inflation down to the central bank's goal, noting persistent challenges in reaching the 2% target.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Expectations of further interest rate hikes can pressure equity valuations, particularly in growth sectors, while impacting fixed income yields and borrowing costs across the broader economy.",
+      "reasoning": "The article discusses critical monetary policy shifts by a Federal Reserve official regarding interest rates and inflation, which directly impacts macroeconomic conditions and financial markets.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "publishedAtSgt": "2026-12-14T22:31:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "articleId": "64e1fa9d1828f016291472a70efef568de29b8fb2d24b50134204a5d74ce90a8",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "The White House announced a summit where President Trump will urge G20 leaders to adopt pro-growth principles, and marked an upcoming meeting between President Trump and Xi Jinping, despite the article headline mentioning Oracle and Anthropic.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "China",
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "High-level geopolitical meetings between world leaders can introduce macroeconomic shifts and trade policy implications that affect global equity markets and the technology sector.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on G20 summits and U.S.-China presidential meetings. Sentiment is NEUTRAL as no definitive policy outcomes are reported yet, and importance is MEDIUM given the broader macroeconomic implications.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oracle and Anthropic divide the tech trade",
+      "publishedAtSgt": "2026-12-14T19:49:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "articleId": "d4e1b2ee53ce07c8737f3e13e4f45f51faa981f3225a36fd9c5cbf38950f81d5",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "India's retail inflation rose to 6.17% in November from 6.09% in October, remaining above the central bank's comfort level and following a recent 50 basis point rate hike.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "India"
+      ],
+      "sectors": [
+        "Consumer Goods",
+        "Financials"
+      ],
+      "investorImpact": "Persistent high inflation and aggressive monetary tightening by the Reserve Bank of India increase borrowing costs and pressure domestic equity valuations and bond yields.",
+      "reasoning": "The article reports critical macroeconomic inflation data for India that directly impacts monetary policy, interest rates, and investor sentiment in the region, making it highly relevant for fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "publishedAtSgt": "2026-12-14T19:07:32+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-15T11:51:01+08:00"
+    },
+    {
+      "articleId": "e09b9bafdaf3a42f5f0a62ee2eeaf3cd157c2b07bc16a33ca72c72479927ac9e",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Altana Wealth founder and CIO Lee Robinson warns that life insurers' private credit bets mirror systemic risks seen during the dot-com bust and 2008 financial crisis, highlighting falling loan values, slower annuity sales, and tighter capital rules as major threats.",
+      "assetClasses": [
+        "Private Credit",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials",
+        "Insurance",
+        "Private Equity"
+      ],
+      "investorImpact": "Investors with exposure to private credit, life insurers, and alternative asset managers should carefully monitor systemic risk, potential regulatory changes, and declining asset valuations that could pressure portfolios.",
+      "reasoning": "The article highlights major systemic risks in private credit and life insurance markets, making it highly relevant for market intelligence, risk assessment, and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+      "publishedAtSgt": "2026-12-14T18:45:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-15T11:50:59+08:00"
+    },
+    {
+      "articleId": "08d159d6c1eeac3fc03760dd274c43ad69bc3bc4615997e5dfa359157742ff2e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Nvidia could potentially help the broader semiconductor sector find a market bottom by cutting its revenue forecast, according to Aadil Ebrahim of Klay Group. Ebrahim noted that the Philadelphia Semiconductor Index is down significantly from its peak, but projected decelerating revenue growth rates for 2027 and 2028 that could eventually present investment opportunities.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor stocks should monitor Nvidia's guidance closely, as a potential guidance cut may signal a market bottom and create long-term entry points despite near-term weakness.",
+      "reasoning": "The article discusses major market trends within the semiconductor sector, focusing on Nvidia's future revenue growth and market sentiment, which is highly relevant for technology equity portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+      "publishedAtSgt": "2026-12-14T14:28:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "articleId": "3b3f051d82f1ec89baaf0fdfda48e215a7c68af99466afdcd7707234ac0e0657",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Canada and India finalized a trade deal eliminating or reducing tariffs on over 95% of trade, with expectations to double bilateral trade to 70 billion Canadian dollars by 2030, while U.S. President Trump stated that a U.S.-India trade deal is very close.",
+      "assetClasses": [
+        "Equities",
+        "Forex"
+      ],
+      "geographies": [
+        "India",
+        "Canada",
+        "United States"
+      ],
+      "sectors": [
+        "International Trade"
+      ],
+      "investorImpact": "The trade agreement between Canada and India, along with prospects of a U.S.-India trade deal, could reduce trade barriers, boost bilateral commerce, and create favorable conditions for multinational corporations operating in these regions.",
+      "reasoning": "The article details major geopolitical trade developments involving India, Canada, and the United States, making it significant for macroeconomic monitoring and cross-border trade analysis.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "publishedAtSgt": "2026-12-14T14:27:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "articleId": "ef28d94dd0a969c177b5879e4ce3355e9ae7280f9e32bfd8e88fefcba756292f",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Boeing has unveiled an order for up to 20 jets on the eve of a U.S.-Vietnam trade agreement. President Donald Trump and Vietnamese President To Lam are expected to sign the trade pact at the Group of 20 summit in Doral, Florida, potentially averting higher proposed tariffs on Vietnamese imports.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Vietnam"
+      ],
+      "sectors": [
+        "Aerospace",
+        "Industrials"
+      ],
+      "investorImpact": "The U.S.-Vietnam trade agreement and Boeing's jet order provide positive sentiment for the aerospace sector and bilateral trade relations, potentially reducing tariff risks for companies operating in Vietnam.",
+      "reasoning": "Classified as GEOPOLITICAL due to the high-level trade agreement between the U.S. and Vietnam, with direct economic impacts on the aerospace sector and international trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "publishedAtSgt": "2026-12-14T11:13:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "articleId": "c9ebe8732d59100dbf7e885a7c1b07c40c9c66b8de77881ade03f78266bcd3bf",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "South Korea's president appealed to investors, stating that current valuations may represent the cheapest time to buy South Korean stocks as the country works to overcome its valuation discount. The appeal is supported by South Korea's strong role in the AI boom via memory chip makers Samsung Electronics and SK Hynix, alongside outsized economic growth powered by semiconductor and equipment exports in 2026.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "South Korea"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors looking at Asian markets and technology sectors may find attractive entry points in South Korean equities, supported by strong export growth and the AI hardware boom.",
+      "reasoning": "The article is classified as MARKET because it directly covers equity valuations and executive commentary aimed at investors. Sentiment is POSITIVE due to strong economic growth and appeal of cheap stock valuations. Importance is MEDIUM as it addresses a specific national market and sector trend.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "publishedAtSgt": "2026-12-14T07:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-14T14:33:39+08:00"
+    },
+    {
+      "articleId": "850d8720409ff212e34ce641adddb61556c103aa8a5c0e1b8bc32658ec9b14ae",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Federal Reserve Chair Kevin Warsh signaled the end of the Fed put following a quarter-percentage point interest rate hike, emphasizing that the central bank will not necessarily step in to save the market during severe downturns and that economic pain will be shared broadly.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "The potential elimination of the Fed put increases downside risk for equities, requiring investors to reevaluate market risk premiums and adopt a more cautious approach to stock allocations during downturns.",
+      "reasoning": "Classified as MARKET and HIGH importance because a shift in Federal Reserve policy regarding market intervention directly impacts equity valuation models, monetary policy expectations, and investor risk appetite.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "publishedAtSgt": "2026-12-14T01:35:20+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-14T14:33:40+08:00"
+    }
+  ]
+}
