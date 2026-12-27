@@ -1,10 +1,73 @@
 {
-  "generatedAtSgt": "2026-12-27T19:32:02.142189+08:00",
+  "generatedAtSgt": "2026-12-28T02:46:29.819897+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 148,
+  "articleCount": 142,
   "analyses": [
+    {
+      "articleId": "e684ebc4277b896544e69cebfe145ba19823f499c0e8271aefda1ede18b1b7ca",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Stocks rose during the holiday-shortened trading week supported by easing U.S.-China trade tensions, offsetting concerns over tighter semiconductor export restrictions, stubborn inflation, and AI infrastructure sustainability, while boosting hopes for a Santa Claus rally.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors must weigh potential holiday-season market gains against ongoing geopolitical risks in chip export controls and broadening sector participation beyond AI infrastructure.",
+      "reasoning": "The article discusses broader market movements, sector rotation into the Dow, and macro factors like U.S.-China trade tensions and chip export restrictions, making it relevant for market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "publishedAtSgt": "2026-12-27T22:17:41+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-28T02:30:48+08:00"
+    },
+    {
+      "articleId": "b715fbac7c41759f6d47a75ae9624e41a6d955c09566843148ab254e17c65ec4",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "The head of Iran's Atomic Energy Organization stated that the country's nuclear activities remain strong and have not slowed down despite U.S.-led attacks, indicating sustained acceleration in the nation's nuclear industry.",
+      "assetClasses": [
+        "Commodities",
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "Iran",
+        "Middle East",
+        "USA"
+      ],
+      "sectors": [
+        "Energy",
+        "Defense"
+      ],
+      "investorImpact": "Heightened geopolitical tensions in the Middle East can increase volatility in global energy markets, particularly oil prices, and create risk-off sentiment affecting equities and currencies.",
+      "reasoning": "The article highlights ongoing geopolitical friction and nuclear program advancement in Iran despite international pressure and attacks. This poses potential risks to regional stability and global energy supply chains, making it relevant for geopolitical and macro risk monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "publishedAtSgt": "2026-12-27T21:42:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-28T02:30:48+08:00"
+    },
     {
       "articleId": "f7a378b06ac0dd7bf945dbec2b27cf971799be441933798639b804701c7ca428",
       "relevant": true,
@@ -4213,251 +4276,6 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-14T14:33:40+08:00"
-    },
-    {
-      "articleId": "43c4de7fa47cb40856cad45d1168f3bb65ada804adc02891895e5fec2524b255",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Wall Street's shaken confidence in the AI trade faces upcoming tests, which will help determine whether Micron shares are genuinely undervalued or if low valuations reflect anticipated earnings hits following the 2027 AI spending boom.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors holding or considering positions in the AI and semiconductor sectors, particularly in companies like Micron, should closely monitor upcoming market catalysts that will test valuations and earnings expectations following the projected 2027 spending boom.",
-      "reasoning": "The article is classified as MARKET and MIXED sentiment because it discusses ongoing market uncertainty and testing confidence regarding the AI trade and semiconductor valuations. It is relevant for fund monitoring as it addresses key sector trends and valuation risks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "4 big things we're watching in the stock market this week",
-      "publishedAtSgt": "2026-12-13T23:40:54+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-14T14:33:44+08:00"
-    },
-    {
-      "articleId": "30df53ce35c266a421e7dd373fecf6359c78a6a7ffb38eb863cef4de661b8d6b",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Three oil tankers struck naval mines and caught fire in the Strait of Hormuz according to Iran's Islamic Revolutionary Guard Corps Navy, contradicting previous expectations of a market surplus and posing a severe threat to global energy supplies.",
-      "assetClasses": [
-        "Commodities",
-        "Energy"
-      ],
-      "geographies": [
-        "Iran",
-        "Middle East",
-        "Strait of Hormuz"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas",
-        "Transportation"
-      ],
-      "investorImpact": "Investors in energy, oil and gas, and shipping sectors should expect immediate volatility and potential upward spikes in oil prices due to supply disruption risks in a critical global chokepoint.",
-      "reasoning": "Classified as GEOPOLITICAL due to military-related incidents in the Strait of Hormuz directly impacting oil shipping lanes and global energy market fundamentals.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "publishedAtSgt": "2026-12-13T21:40:54+08:00",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 72,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
-    },
-    {
-      "articleId": "f9c650d4fad43f8b583149aa39c1a39282f868e288191e6f6dfbf7d8ae0d2f9f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Multi-strategy hedge funds provided early signals regarding the rapid repricing of risk and the unwinding of crowded positions, particularly in technology and AI-related stocks in the 2026 stock market.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Investors should note that multi-strategy hedge fund repositioning and the unwinding of crowded trades indicate heightened volatility and risk repricing in technology and AI sectors, requiring careful portfolio risk management.",
-      "reasoning": "The article details significant market shifts involving hedge funds unwinding crowded positions in tech and AI, providing valuable insights into risk repricing that directly impacts institutional portfolio management.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-      "publishedAtSgt": "2026-12-13T21:37:55+08:00",
-      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
-    },
-    {
-      "articleId": "cd4302168a7d22dc691410b666c48dc7c0a25885d2e4bd21027a6ebd3436b1c8",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "BP is preparing for a major strategy day and investor event led by CEO Meg O'Neill, where the company is expected to outline its capital allocation plans and long-term vision following an industry windfall tied to the Iran war and a recent shift back toward its core oil and gas business.",
-      "assetClasses": [
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "Global",
-        "United Kingdom",
-        "Middle East"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil and Gas"
-      ],
-      "investorImpact": "Investors in BP and the broader energy sector will gain insight into capital allocation strategies, potential buybacks, and how the company plans to utilize windfall profits resulting from the Iran war.",
-      "reasoning": "The article discusses major strategic shifts and capital allocation updates for a primary global energy company, making it highly relevant for market and fund monitoring within the energy sector.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-      "publishedAtSgt": "2026-12-13T14:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-13T22:32:45+08:00"
-    },
-    {
-      "articleId": "4c70cdfb1d126ceb2428f97b6bb557531bcd2f00e5f7d8ee938269ef2d3960e6",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "President Trump signed a funding bill providing full-year fiscal 2027 funding for the legislative branch, military construction, and Veterans Affairs, along with temporary funding for other federal agencies through March 19, thus avoiding a government shutdown.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Government",
-        "Defense"
-      ],
-      "investorImpact": "Averting a government shutdown removes immediate near-term fiscal uncertainty, supporting market stability, though temporary funding implies another budget deadline in March 2027.",
-      "reasoning": "The avoidance of a government shutdown is a significant macro and geopolitical news event affecting federal operations and market sentiment. It is classified as GEOPOLITICAL and MEDIUM importance as it averts a shutdown while deferring deeper fiscal battles to March.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "publishedAtSgt": "2026-12-13T06:01:53+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
-    },
-    {
-      "articleId": "9c7a323b962ef4a22c766f80adf26b4500fc1e149c7999bb7528f70b7a7185c1",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEUTRAL",
-      "importance": "HIGH",
-      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam and meet with Chinese President Xi Jinping during the upcoming G20 Leaders' Summit in Florida, amid ongoing trade tensions, export controls, and congressional scrutiny regarding advanced AI chips.",
-      "assetClasses": [
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States",
-        "Vietnam",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors",
-        "International Trade"
-      ],
-      "investorImpact": "The meeting between US and Chinese leadership alongside trade developments with Vietnam could impact sentiment and supply chains in global technology, semiconductor, and international trade sectors.",
-      "reasoning": "Classified as GEOPOLITICAL due to high-level diplomatic meetings and trade discussions between major world economies at the G20 summit, which carries potential implications for global market stability and tech sector regulations.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "publishedAtSgt": "2026-12-13T04:28:14+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-13T07:13:34+08:00"
-    },
-    {
-      "articleId": "49ed60bd2df18d3964351a297527e0c5ebc8e83f961d703f5e27482337aa0188",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Janus Henderson Investors warns of late-cycle bull market behavior and growth scare concerns, drawing parallels to prior tightening cycles amid upgraded inflation and growth forecasts by the Fed.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Financials"
-      ],
-      "investorImpact": "Investors should note late-cycle warning signs and potential tightening pressures, prompting risk management adjustments in equity portfolios.",
-      "reasoning": "The article is classified as MARKET and HIGH importance because it provides significant warning commentary from institutional investors regarding late-cycle market behavior and tightening cycles.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "publishedAtSgt": "2026-12-13T02:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
-    },
-    {
-      "articleId": "74e96addc41a5e7aa8ee8734f2ae963b9e1056cef4b096fed2e5a4281c4ecdbd",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "Pimco's head of short-term portfolio management highlights high-yield and actively managed fixed income exchange-traded funds, such as the Pimco Enhanced Short Maturity Active Exchange-Traded Fund (MINT), as strategic tools for investors to navigate market volatility beyond equities.",
-      "assetClasses": [
-        "Fixed Income",
-        "ETFs"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Financials",
-        "Asset Management"
-      ],
-      "investorImpact": "Investors can consider actively managed fixed income ETFs as an alternative tool to mitigate portfolio volatility and discover yield opportunities outside of traditional equity markets.",
-      "reasoning": "Classified as MARKET because it discusses fixed income ETF strategies for managing market volatility. The sentiment is POSITIVE regarding bond ETFs as a tool, and importance is MEDIUM as it offers tactical asset allocation advice from a major firm.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "publishedAtSgt": "2026-12-13T00:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 58,
-      "collectorRelevanceReason": "supporting_market_description",
-      "collectedAtSgt": "2026-12-13T07:13:35+08:00"
     }
   ]
 }
