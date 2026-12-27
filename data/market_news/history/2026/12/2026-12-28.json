@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
+      "source": "CNBC",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-28T06:30:10+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Are they willing to let some of the recent tightening work its way through the economy and see how things go with oil before ushering in anymore hikes? 1 Stock market closed for New Year's Day (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-28T06:58:38+08:00"
+    }
+  ],
+  "articleCount": 1,
+  "updatedAtSgt": "2026-12-28T06:58:38+08:00"
+}

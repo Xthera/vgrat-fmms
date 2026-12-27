@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-28T02:30:51+08:00",
+  "generatedAtSgt": "2026-12-28T06:58:40+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,21 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
+      "source": "CNBC",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "publishedAtSgt": "2026-12-28T06:30:10+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Are they willing to let some of the recent tightening work its way through the economy and see how things go with oil before ushering in anymore hikes? 1 Stock market closed for New Year's Day (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-28T06:58:38+08:00"
+    },
     {
       "id": "e684ebc4277b896544e69cebfe145ba19823f499c0e8271aefda1ede18b1b7ca",
       "source": "CNBC",
@@ -1585,21 +1600,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-16T20:33:27+08:00"
-    },
-    {
-      "id": "3d684c0e689b3373fb3ffd8efdeb9be61e45d5cc84b1b29ce4240f57a821b2d9",
-      "source": "CNBC",
-      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-      "publishedAtSgt": "2026-12-16T15:34:44+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Treasury yields held steady early Wednesday after yields fell for two straight sessions, as investors continued to seek safety in government bonds amid this week's equities sell-off. The yield on the 2-year Treasury note, which typically moves in line with short-term Federal Reserve interest rate decisions, also held firm at 4.6894%. Bond yields ended lower for the second consecutive trading session Tuesday after investors turned to fixed income for safety amid the ongoing sell-off in U.S.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-16T20:33:28+08:00"
     }
   ]
 }
