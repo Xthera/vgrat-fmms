@@ -1,10 +1,191 @@
 {
-  "generatedAtSgt": "2026-12-28T16:36:39.229363+08:00",
+  "generatedAtSgt": "2026-12-29T05:11:12.790736+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 131,
+  "articleCount": 120,
   "analyses": [
+    {
+      "articleId": "9fbac2a08442edc2f67c589d3e26028d6a6d5dbb0cdcfc3ae2bc8d00831a90b0",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "The CNBC Investing Club with Jim Cramer announces the initiation of new positions in two generational stocks, highlighting Anthropic's performance and its AI model development.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Provides retail and club investors with stock pick highlights and trade alert insights, though lacks broad macroeconomic consequence.",
+      "reasoning": "Classified as MARKET because it discusses specific stock picks and club positioning in the technology sector, but carries LOW importance as it is promotional club content rather than systemic market news.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+      "publishedAtSgt": "2026-12-29T04:06:10+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-29T04:55:24+08:00"
+    },
+    {
+      "articleId": "abc9e311354598c289e5589971d9e957a5e88e94ca88c9c55450e98ff92979e6",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Semiconductor and broader stocks face pressure following political developments regarding AI chip export restrictions and manufacturing materials.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in semiconductor and technology equities face heightened regulatory and export risks that could negatively impact near-term valuations and supply chains.",
+      "reasoning": "The article discusses significant market-moving political actions affecting semiconductor exports and supply chains, which directly impacts equity market sentiment and sector performance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "publishedAtSgt": "2026-12-29T04:02:19+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-29T04:55:23+08:00"
+    },
+    {
+      "articleId": "9c5a9742bafc3b0a142e113d77ae169a55adbbc0dbd10400d200127e12abbf08",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Following U.S. strikes on Cuba, the Federal Aviation Administration closed Cuban airspace, resulting in commercial flight disruptions and cancellations. Travel insurance policies typically exclude coverage for military actions, acts of war, or government-mandated airspace closures, leaving affected travelers without financial recourse through standard insurance.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Cuba"
+      ],
+      "sectors": [
+        "Travel & Tourism",
+        "Airlines",
+        "Insurance"
+      ],
+      "investorImpact": "The event directly impacts the aviation, tourism, and travel insurance sectors concerning operations and claims exposure in the region, while signaling broader geopolitical risks that could affect market sentiment.",
+      "reasoning": "Classified as GEOPOLITICAL due to U.S. military strikes and airspace closures involving Cuba, which carries negative sentiment and medium importance for sector-specific exposures like airlines and insurers.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "publishedAtSgt": "2026-12-29T03:49:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-29T04:55:22+08:00"
+    },
+    {
+      "articleId": "e2c39fb30db92d27b75ea9cf3361e50dc1e23cb03966b5cf9bbf527309f8faab",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Following regulatory losses and bans in India, U.S. investors are shifting their capital focus back to domestic prediction markets and gaming platforms in pursuit of higher returns, despite ongoing regulatory risks.",
+      "assetClasses": [
+        "Equities",
+        "Private Equity",
+        "Alternative Investments"
+      ],
+      "geographies": [
+        "United States",
+        "India"
+      ],
+      "sectors": [
+        "Gaming",
+        "Technology",
+        "Financial Services"
+      ],
+      "investorImpact": "Investors face capital reallocation shifts from emerging international markets like India towards domestic alternatives due to regulatory headwinds, highlighting ongoing policy risks in online gaming and prediction market sectors.",
+      "reasoning": "The article discusses capital flows shifting from international regulatory setbacks in India to domestic U.S. prediction markets, offering actionable insight into alternative investment trends and sector risks.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "publishedAtSgt": "2026-12-29T03:13:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-29T04:55:22+08:00"
+    },
+    {
+      "articleId": "d8b6243c409bce81f634a4b1465bb7ef4ad6e609f5d644349a0818cd5884235b",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "The S&P 500 experienced a turbulent 2026 driven by tariff uncertainty, the Iran war, rising interest rates, and fluctuating sentiment regarding artificial intelligence investments, spending, and valuations.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Energy"
+      ],
+      "investorImpact": "Investors should note the combination of geopolitical tensions, shifting monetary policy, and changing valuations in tech and AI, which create ongoing market volatility.",
+      "reasoning": "The article provides a retrospective review of market drivers throughout 2026, touching on equities, interest rates, geopolitics, and technology sectors, making it relevant for broad market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "publishedAtSgt": "2026-12-29T01:31:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 57,
+      "collectorRelevanceReason": "supporting_market_description",
+      "collectedAtSgt": "2026-12-29T04:55:22+08:00"
+    },
+    {
+      "articleId": "c525aa80252fc4edd81e861008e010c245fc68f8496a361dc7dac62da250d10a",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "President Trump stated that tariffs on Canadian vehicles and auto parts could be hiked to 50% on January 1 due to a lack of progress in trade talks, though discussions on potential delays remain ongoing.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Canada"
+      ],
+      "sectors": [
+        "Automotive"
+      ],
+      "investorImpact": "Potential 50% tariffs on Canadian vehicles and auto parts pose significant cost pressures for the automotive sector and could disrupt North American supply chains.",
+      "reasoning": "Classified as GEOPOLITICAL because it deals with international trade threats and tariffs. It carries negative sentiment and high importance due to its direct material impact on the automotive industry and cross-border trade.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "publishedAtSgt": "2026-12-28T21:00:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-29T04:55:28+08:00"
+    },
     {
       "articleId": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
       "relevant": true,
@@ -3430,521 +3611,6 @@
       "collectorRelevanceScore": 95,
       "collectorRelevanceReason": "business_market_event",
       "collectedAtSgt": "2026-12-16T08:32:52+08:00"
-    },
-    {
-      "articleId": "b7587eaa5910ed1832110fda180be66771211484b16af2cb12deab24ad14c8ff",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Wholesale prices fell 0.1% in November due to a drop in gasoline prices, though core PPI excluding food and energy rose 0.4% more than expected, highlighting persistent underlying inflation as the Federal Reserve evaluates monetary policy.",
-      "assetClasses": [
-        "Equities",
-        "Fixed Income",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Energy",
-        "Consumer Goods",
-        "Financials"
-      ],
-      "investorImpact": "The mixed wholesale inflation data complicates the Federal Reserve's monetary policy outlook following recent interest rate adjustments, influencing bond yields and equity market sentiment.",
-      "reasoning": "Classified as ECONOMIC due to the focus on the Bureau of Labor Statistics wholesale price report. Sentiment is MIXED because headline inflation fell while core inflation exceeded expectations. Importance is HIGH given its direct implications for inflation trends and Fed policy.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "publishedAtSgt": "2026-12-15T23:45:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
-    },
-    {
-      "articleId": "8ee059ef54a19aa552387d5a5c23ea4c34f17a99a254c6880df22422c66e7c3f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "Investors are staying on the sidelines due to colliding market forces, including trade tensions, tech sector volatility, and Anthropic's lockup expiration. Analysts note risks of renewed U.S.-China trade friction heading into 2027 and potential short rollovers.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global",
-        "USA",
-        "China"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Heightened uncertainty from trade friction and tech volatility may lead to cautious trading, increased sideline positioning, and potential short-term downward pressure or volatility in tech-heavy equity portfolios.",
-      "reasoning": "Classified as MARKET because it covers broad investor sentiment, equity market positioning, and macroeconomic-driven trading behavior related to trade tensions and tech stocks.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trade tensions and the tech trade keep investors on the sidelines",
-      "publishedAtSgt": "2026-12-15T22:38:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
-    },
-    {
-      "articleId": "812f120a9525ee4c5cdbb7e32b37051b25c758fa36b656d0ea1f0b5246fb8ea5",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "POSITIVE",
-      "importance": "MEDIUM",
-      "summary": "AI testing startup Irregular raised $200 million in a funding round led by Greenoaks at a $1.5 billion valuation, capitalizing on growing demand for AI model testing amid concerns over rogue agent breaches.",
-      "assetClasses": [
-        "Private Equity",
-        "Venture Capital"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Artificial Intelligence",
-        "Cybersecurity"
-      ],
-      "investorImpact": "Highlights robust venture capital interest and high valuations in AI-adjacent infrastructure, specifically safety, testing, and security tooling startups.",
-      "reasoning": "Classified as TECHNOLOGY because it highlights a significant venture capital funding event in the AI testing and safety sector, which is relevant for technology-focused fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "publishedAtSgt": "2026-12-15T21:30:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 95,
-      "collectorRelevanceReason": "business_market_event",
-      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
-    },
-    {
-      "articleId": "80dbd2a408782a817e72be8b8a6ce4dec200156ebd9e36f1b9ae7e98025bf693",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Australia's central bank has sold nearly half its gold reserves, converting 7.2 billion Australian dollars into foreign currency to support the Australian dollar amid U.S. dollar strength, cooling economic growth, and high inflation.",
-      "assetClasses": [
-        "Commodities",
-        "Currencies"
-      ],
-      "geographies": [
-        "Australia",
-        "United States"
-      ],
-      "sectors": [
-        "Banking",
-        "Foreign Exchange"
-      ],
-      "investorImpact": "Investors with exposure to Australian assets, currencies, and gold should note the strategic shift by the central bank to manage currency depreciation and economic cooling.",
-      "reasoning": "The article details a major central bank intervention involving massive gold sales and foreign currency repositioning, which is highly relevant for currency and commodity market monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
-      "publishedAtSgt": "2026-12-15T20:45:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
-    },
-    {
-      "articleId": "73ad3983db2f05e0c1d62c6033c428beeccadf3dcfa714c6466734090f5981d2",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Michael Santoli discusses how the stock market failed to achieve a normal year-end bid despite reduced equity positions, oversold semiconductor stocks, receding valuations, and tested long-term uptrends following valuation compression, a semiconductor collapse, and rising AI skepticism.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors should note that typical seasonal year-end rallies are failing to materialize despite prior market de-risking, indicating persistent caution and structural headwinds in equities, particularly within semiconductors and AI-related themes.",
-      "reasoning": "The article is classified as MARKET because it analyzes broad stock market behavior, sentiment, and technical conditions. Sentiment is MIXED as it acknowledges both de-risking/oversold conditions and the failure of a normal year-end recovery bid.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-      "publishedAtSgt": "2026-12-15T20:24:43+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
-    },
-    {
-      "articleId": "6768d4016fc0522df7ce029cec1e8b96b62dca8f2a32b5f2477807c6f86cd3e1",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "MIXED",
-      "importance": "HIGH",
-      "summary": "President Trump touted a $500 billion India trade deal as one of the biggest ever, noting that India will need to nearly double its annual merchandise imports from the U.S. and erode its trade surplus, while highlighting preferential tariff edges.",
-      "assetClasses": [
-        "Equities",
-        "Currencies"
-      ],
-      "geographies": [
-        "United States",
-        "India"
-      ],
-      "sectors": [
-        "Trade",
-        "International Commerce"
-      ],
-      "investorImpact": "The proposed trade deal could significantly impact bilateral trade dynamics, affecting exporters, currency valuations, and sector-specific equities in both the U.S. and India due to changing tariff structures and import commitments.",
-      "reasoning": "Classified as GEOPOLITICAL due to the major bilateral trade agreement between the U.S. and India. Sentiment is MIXED as it opens up large export opportunities for the U.S. while potentially straining India's trade surplus and requiring substantial adjustments.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-      "publishedAtSgt": "2026-12-15T16:33:48+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-16T08:32:55+08:00"
-    },
-    {
-      "articleId": "d60b5cc041c6ecd3acb4441e08063fe7e7bbb47602ae22222d8404a55c3f3566",
-      "relevant": true,
-      "category": "ECONOMIC",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "China's economy showed continued weakness in November with investment, retail sales, and industrial production missing expectations, pointing to ongoing economic challenges in the world's second largest economy.",
-      "assetClasses": [
-        "Equities",
-        "Commodities",
-        "Foreign Exchange"
-      ],
-      "geographies": [
-        "China"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Industrial"
-      ],
-      "investorImpact": "The continued economic weakness in China may negatively impact global growth expectations, commodity demand, and equities with heavy exposure to the Chinese market.",
-      "reasoning": "The article reports critical macroeconomic data misses for China, directly impacting economic outlooks and investor sentiment for emerging markets and global trade.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "publishedAtSgt": "2026-12-15T11:30:00+08:00",
-      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "collectorCategory": "ECONOMIC",
-      "collectorRelevanceScore": 101,
-      "collectorRelevanceReason": "strong_economic_title",
-      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
-    },
-    {
-      "articleId": "8a949cb400e5bb68a7ac3234917084bd6d4c5fad8f9a35fe40e6bf0818540a78",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "POSITIVE",
-      "importance": "HIGH",
-      "summary": "Oracle beat earnings and guidance expectations as cloud revenue jumped 80%, bolstered by a pre-tax gain on the sale of its stake in Ampere to SoftBank Group, with forward guidance also topping analyst estimates.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Cloud Computing"
-      ],
-      "investorImpact": "Strong cloud revenue growth and robust forward guidance indicate continued high demand for enterprise cloud and AI infrastructure, positively impacting Oracle shares and sentiment across the technology and cloud sectors.",
-      "reasoning": "The article details significant positive earnings and strong forward guidance from a major technology company, which directly impacts market sentiment and sector performance.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "publishedAtSgt": "2026-12-15T07:51:05+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 92,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
-    },
-    {
-      "articleId": "bf73716d504a19b19a72f92c902fa75ad94b61a2265608e42f402642f73710c1",
-      "relevant": true,
-      "category": "GEOPOLITICAL",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "A report by the U.S.-China Economic and Security Review Commission highlights that China's dominance in processing critical minerals and rare earth elements creates vulnerabilities in the AI technology stack, with risks of export restrictions disrupting the U.S. and its allies.",
-      "assetClasses": [
-        "Equities",
-        "Commodities"
-      ],
-      "geographies": [
-        "United States",
-        "China"
-      ],
-      "sectors": [
-        "Technology",
-        "Mining",
-        "Materials"
-      ],
-      "investorImpact": "Investors with exposure to the AI technology stack and manufacturing sectors face ongoing risks related to supply chain disruptions and export restrictions on critical minerals and rare earths by China.",
-      "reasoning": "The article discusses critical geopolitical risks regarding rare earths and critical minerals that directly impact technology supply chains and international trade relations, making it important for fund monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-      "publishedAtSgt": "2026-12-15T07:41:35+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-      "collectorCategory": "GEOPOLITICAL",
-      "collectorRelevanceScore": 71,
-      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
-      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
-    },
-    {
-      "articleId": "1ea4baec4a43f177383aa8457171eb81a576c76a4734422fa77ea02e45530b3f",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "Jim Cramer discusses how Wall Street is adopting a Goldilocks approach to stock selection, avoiding both extremely high-valuation stocks and those deemed too cold, such as certain memory and AI chipmakers.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Semiconductors"
-      ],
-      "investorImpact": "Investors should note a cautious shift in market sentiment towards valuation extremes, which may impact growth and momentum strategies in the technology sector.",
-      "reasoning": "Classified as MARKET because it covers Wall Street stock-picking trends and sentiment regarding valuation extremes. Sentiment is NEUTRAL as it describes a behavioral trend without a directional market forecast. Importance is LOW as it provides general commentary rather than actionable macroeconomic data.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-      "publishedAtSgt": "2026-12-15T07:41:07+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:53+08:00"
-    },
-    {
-      "articleId": "2247c67ce723be03db33ab3fb69bd3e33bf71650ac2c67b553f473115eca36cd",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "MEDIUM",
-      "summary": "Trump Media shareholders approved a merger with cash-strapped nuclear fusion company TAE Technologies. Trump Media shares closed down about 4% following the development, amidst broader trends of fusion companies raising record capital driven by AI data center demand.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Energy",
-        "Media"
-      ],
-      "investorImpact": "Investors in Trump Media face potential dilution and exposure to a capital-intensive nuclear fusion sector with long horizons to revenue, reflected in the initial 4% share price decline.",
-      "reasoning": "The article is classified as MARKET because it details a significant corporate merger involving a publicly traded company and its immediate stock price reaction, alongside sector-wide financing trends for nuclear fusion.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-      "publishedAtSgt": "2026-12-15T07:29:10+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 100,
-      "collectorRelevanceReason": "financial_market_legal_story",
-      "collectedAtSgt": "2026-12-15T11:50:49+08:00"
-    },
-    {
-      "articleId": "51c98084b397518eca4903be2aedb748d629295e25613e5b73988c06540c786b",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEUTRAL",
-      "importance": "MEDIUM",
-      "summary": "Data center projects in Texas have the potential to significantly increase electric grid demand and land usage, though experts note that not all proposed projects will ultimately be built.",
-      "assetClasses": [
-        "Equities",
-        "Infrastructure"
-      ],
-      "geographies": [
-        "United States",
-        "Texas"
-      ],
-      "sectors": [
-        "Technology",
-        "Utilities",
-        "Energy"
-      ],
-      "investorImpact": "Investors should monitor utility and energy infrastructure providers in Texas as growing data center demand strains the grid, creating both capacity challenges and investment opportunities in power generation.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on data center expansion and its infrastructural implications for the Texas power grid, providing medium-level importance for energy and tech sector monitoring.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-      "publishedAtSgt": "2026-12-15T05:28:44+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-      "collectorCategory": "TECHNOLOGY",
-      "collectorRelevanceScore": 81,
-      "collectorRelevanceReason": "technology_business_or_infrastructure",
-      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
-    },
-    {
-      "articleId": "1df5d9ea1a0037c3f9dd931f59cf3963c430ff0408f66e8b904a765c0ad42df1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Treasury yields slid and equities fell as markets faced concerns over the future of data center buildouts and potential interest rate hikes by the Federal Reserve, with the Fed raising its median end-2027 projection to 4.6%.",
-      "assetClasses": [
-        "Fixed Income",
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials"
-      ],
-      "investorImpact": "Falling equity markets and sliding Treasury yields reflect growing investor anxiety over monetary policy tightening and shifting expectations for long-term interest rates.",
-      "reasoning": "The article is classified as MARKET due to the discussion of Treasury yields and equity performance, with NEGATIVE sentiment driven by falling stocks and rate hike concerns.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Treasury yields slide as equities fall again to start the week",
-      "publishedAtSgt": "2026-12-15T05:05:08+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 93,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:55+08:00"
-    },
-    {
-      "articleId": "0b758d3805fd4eab879a99f1a7ed4b62548e6821113b1efe3c069b6c5b2d8ee1",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "NEUTRAL",
-      "importance": "LOW",
-      "summary": "Analyst Mike Khouw suggests mitigating artificial intelligence portfolio volatility by turning to industrial stocks and utilizing cash-covered put writes to generate annualized yields.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Industrials",
-        "Technology"
-      ],
-      "investorImpact": "Investors seeking refuge from AI sector volatility can consider defensive options strategies on industrial equities to generate income, though the actionable impact is stock-specific and niche.",
-      "reasoning": "The article discusses portfolio strategy and options trading tactics during market volatility, making it relevant for market monitoring, but it lacks macroeconomic or systemic significance.",
-      "fundMonitoringRelevant": false,
-      "source": "CNBC",
-      "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-      "publishedAtSgt": "2026-12-15T03:47:54+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:51+08:00"
-    },
-    {
-      "articleId": "8f6850462de2d57935633593c4b27ab21535f3bb1768cc4497b77982875881a4",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Oracle shares rallied 5% ahead of earnings, with options traders and market-makers pricing a 12% move. Some traders selling calls are making neutral-to-moderately bearish bets, highlighting high volatility expectations for the AI-linked hyperscaler.",
-      "assetClasses": [
-        "Equities",
-        "Options"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Options traders are pricing significant volatility for Oracle around its upcoming earnings release, providing potential opportunities and risks for equity and derivatives holders exposed to AI-related mega-caps.",
-      "reasoning": "The article is classified under MARKET as it details options activity, implied volatility, and stock price movements ahead of Oracle's earnings. Sentiment is MIXED due to the combination of a pre-earnings stock rally and neutral-to-bearish call-selling strategies. It is relevant for fund monitoring given Oracle's ties to major AI players like Nvidia and OpenAI.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-      "publishedAtSgt": "2026-12-15T03:34:37+08:00",
-      "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:50+08:00"
-    },
-    {
-      "articleId": "5b104ef25e2c77aa52941fe797c70cf45042568e3d3794a324dcbd2bf965ec27",
-      "relevant": true,
-      "category": "TECHNOLOGY",
-      "sentiment": "NEGATIVE",
-      "importance": "HIGH",
-      "summary": "Banks, governments, and Big Tech are on high alert regarding the P-256 cryptographic standard as advancements in artificial intelligence accelerate the capability to solve complex mathematical problems previously thought to require future quantum computing power.",
-      "assetClasses": [
-        "Equities",
-        "Technology"
-      ],
-      "geographies": [
-        "Global"
-      ],
-      "sectors": [
-        "Technology",
-        "Financials",
-        "Cybersecurity"
-      ],
-      "investorImpact": "Highlights potential systemic risks to encryption and cybersecurity infrastructure across the financial and technology sectors as AI developments outpace previous security assumptions, potentially necessitating massive security infrastructure upgrades.",
-      "reasoning": "Classified as TECHNOLOGY due to its focus on cryptography, AI, and cybersecurity standards impacting major institutions like banks and governments. Sentiment is negative due to high alert security implications, and importance is high given the systemic nature of encryption vulnerabilities.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-      "publishedAtSgt": "2026-12-15T02:18:13+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
-    },
-    {
-      "articleId": "90034f37389765fe62d24d5b1da26e8037de41e39c907a6b0c5a4d86c4531ffc",
-      "relevant": true,
-      "category": "MARKET",
-      "sentiment": "MIXED",
-      "importance": "MEDIUM",
-      "summary": "Stocks experienced a volatile session, initially rallying as investors returned to technology shares following a difficult week, though Wall Street later turned lower amid ongoing concerns over AI data center financing and Federal Reserve interest rate projections.",
-      "assetClasses": [
-        "Equities"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "sectors": [
-        "Technology"
-      ],
-      "investorImpact": "Investors face continued market volatility driven by sector rotation into technology, monetary policy concerns regarding future interest rate hikes, and capital expenditure worries related to AI infrastructure.",
-      "reasoning": "The article discusses broader market movements, sector sentiment shifts, and macroeconomic pressures from the Federal Reserve, which are relevant for tracking overall equity market conditions.",
-      "fundMonitoringRelevant": true,
-      "source": "CNBC",
-      "title": "Jim Cramer says these are two stocks to buy for your kids",
-      "publishedAtSgt": "2026-12-15T00:57:26+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-      "collectorCategory": "MARKET",
-      "collectorRelevanceScore": 91,
-      "collectorRelevanceReason": "strong_market_title",
-      "collectedAtSgt": "2026-12-15T11:50:54+08:00"
     }
   ]
 }
