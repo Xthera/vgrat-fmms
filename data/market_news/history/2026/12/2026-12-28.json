@@ -5,6 +5,22 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "c525aa80252fc4edd81e861008e010c245fc68f8496a361dc7dac62da250d10a",
+      "source": "CNBC",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "publishedAtSgt": "2026-12-28T21:00:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries. Ambassador to Canada Pete Hoekstra earlier this month said the tariff increase could be delayed depending on how the talks progress. He did not address the potential tariff increase in the video.",
+      "feeds": [
+        "latest",
+        "business"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:28+08:00"
+    },
+    {
       "id": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
       "source": "CNBC",
       "title": "2 big things we're watching in the stock market in the week ahead",
@@ -20,6 +36,6 @@
       "collectedAtSgt": "2026-12-28T06:58:38+08:00"
     }
   ],
-  "articleCount": 1,
-  "updatedAtSgt": "2026-12-28T06:58:38+08:00"
+  "articleCount": 2,
+  "updatedAtSgt": "2026-12-29T04:55:28+08:00"
 }

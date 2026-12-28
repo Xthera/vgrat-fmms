@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-28T16:21:08+08:00",
+  "generatedAtSgt": "2026-12-29T04:55:28+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,100 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "9fbac2a08442edc2f67c589d3e26028d6a6d5dbb0cdcfc3ae2bc8d00831a90b0",
+      "source": "CNBC",
+      "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+      "publishedAtSgt": "2026-12-29T04:06:10+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "ANT mountain 2026-11-18 Anthropic performance since November IPO Anthropic develops artificial intelligence models, including Claude, and generates revenue through paid subscriptions and usage-based fees charged to businesses and developers accessing its technology. See here for a full list of the stocks.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:24+08:00"
+    },
+    {
+      "id": "abc9e311354598c289e5589971d9e957a5e88e94ca88c9c55450e98ff92979e6",
+      "source": "CNBC",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "publishedAtSgt": "2026-12-29T04:02:19+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Semiconductor stocks are under pressure after Trump said he won't sign the bill that restricts AI chip exports, which will allow the bipartisan measure to become law. These materials, which are in abundance in China, are used in the manufacturing of modern-day technology, from electric vehicles to electronics to defense systems.",
+      "feeds": [
+        "latest",
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:23+08:00"
+    },
+    {
+      "id": "9c5a9742bafc3b0a142e113d77ae169a55adbbc0dbd10400d200127e12abbf08",
+      "source": "CNBC",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "publishedAtSgt": "2026-12-29T03:49:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The Federal Aviation Administration closed Cuban airspace to commercial flights on Monday following U.S. strikes on the island nation, leading to flight cancellations and delays. People who bought travel insurance as a financial hedge against such disruptions may be out of luck: Travel insurance policies generally exclude coverage for military actions, acts of war or government-mandated airspace closures, according to experts.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:22+08:00"
+    },
+    {
+      "id": "e2c39fb30db92d27b75ea9cf3361e50dc1e23cb03966b5cf9bbf527309f8faab",
+      "source": "CNBC",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "publishedAtSgt": "2026-12-29T03:13:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "It seemed like a promising idea when investors piled into Indian online gaming companies and a budding prediction market platform. investors are now backing domestic prediction markets, despite the regulatory risk, because of promising returns according to Franco Granda, senior research analyst at PitchBook. Tiger was one of the investors that was burned in India after co-leading a $225 million investment in Dream Sports in September 2020.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:22+08:00"
+    },
+    {
+      "id": "d8b6243c409bce81f634a4b1465bb7ef4ad6e609f5d644349a0818cd5884235b",
+      "source": "CNBC",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "publishedAtSgt": "2026-12-29T01:31:11+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "S&P 500: A record rally met reality The S&P 500 endured a turbulent 2026 as investors navigated tariff uncertainty, the Iran war, rising interest rates and shifting enthusiasm for all things artificial intelligence. Wall Street fell in and out of love with AI In 2026, investors weighed the tech sector's growth potential against concerns over soaring spending and valuations.",
+      "feeds": [
+        "latest",
+        "finance"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:22+08:00"
+    },
+    {
+      "id": "c525aa80252fc4edd81e861008e010c245fc68f8496a361dc7dac62da250d10a",
+      "source": "CNBC",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "publishedAtSgt": "2026-12-28T21:00:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries. Ambassador to Canada Pete Hoekstra earlier this month said the tariff increase could be delayed depending on how the talks progress. He did not address the potential tariff increase in the video.",
+      "feeds": [
+        "latest",
+        "business"
+      ],
+      "collectedAtSgt": "2026-12-29T04:55:28+08:00"
+    },
     {
       "id": "42163878484cd9b4244176de421eefdbda2975a95c2e0447f33c26c9baa95b4f",
       "source": "CNBC",
@@ -1503,103 +1597,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-17T05:51:02+08:00"
-    },
-    {
-      "id": "aaafd18d378cd902ee06de16b5e356df54f2c64d320aba7997f128a1e561c879",
-      "source": "CNBC",
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "publishedAtSgt": "2026-12-17T03:37:50+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"Hard to see that thematic reversing until people get comfortable underwriting the structural risk.\" Growth scare, disruption risk A flattening yield curve — wherein the gap between the 2-year and 10-year yields narrows — hurts funding costs for banks and their net interest income.",
-      "feeds": [
-        "latest",
-        "finance",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T05:51:02+08:00"
-    },
-    {
-      "id": "d460a71979c7083c755d450c0fe8913519f0585f3edac17e2c56a7e1b48303e9",
-      "source": "CNBC",
-      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-      "publishedAtSgt": "2026-12-16T23:57:09+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Samsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday. Samsung is one of only three companies in the world capable of making the most advanced chips, and its Texas fabs could offer a much-needed alternative to Taiwan Semiconductor Manufacturing Company, where AI giants like Nvidia and Advanced Micro Devices are locked in a fierce battle for capacity.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T05:51:07+08:00"
-    },
-    {
-      "id": "1e8dbf4e7a4bbb63415808e512d518da0ef2b4adf420e3c507076023dab2ed0e",
-      "source": "CNBC",
-      "title": "Four state attorneys general sue leading AI companies over safety concerns",
-      "publishedAtSgt": "2026-12-16T20:25:32+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 80,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "A coalition of four state attorneys general filed a lawsuit against leading American and Chinese artificial intelligence companies on Wednesday, alleging that they are racing to build increasingly advanced models without properly addressing existing safety issues. AI companies, including Anthropic, OpenAI, Meta and SpaceX, as well as Google and its parent company Alphabet, as defendants.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
-    },
-    {
-      "id": "29e69d4a54eab2115a01384b4c17ea063edabaeb663f341d4621c11a7a5a0aea",
-      "source": "CNBC",
-      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "publishedAtSgt": "2026-12-16T20:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Sam Liccardo of California are introducing a House bill on Wednesday that would freeze new government funding and launch licenses for Elon Musk's SpaceX until a federal investigation is completed concerning Starlink and Starshield restrictions in Ukraine. If enacted, the legislation would pause new federal funding for SpaceX, as well as all new licenses from the Federal Aviation Administration and Federal Communications Commission, until the investigation is done.",
-      "feeds": [
-        "latest",
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
-    },
-    {
-      "id": "2f2d263cb1b91a6767598bbd76f8b261f614480bbe23225346299222eeed5a6e",
-      "source": "CNBC",
-      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "publishedAtSgt": "2026-12-16T18:21:11+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 52,
-      "relevanceReason": "supporting_geopolitical_economic_description",
-      "summary": "The Trump administration wrapped up the G20 summit with a statement that prioritizes economic growth, energy security and innovation — but fails to mention climate change or the Russia-Ukraine war. President Donald Trump's golf resort in Miami, Florida, was largely overshadowed by tensions between Washington and Ukraine's allies, with Trump saying at one point that he doesn't respect some G20 world leaders \"in the slightest.\" In the Doral Declaration, most G20 leaders committed to advancing...",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
-    },
-    {
-      "id": "a2302586d9c159d83cc98a9bbee58e21c2068d6a1b79b6808a98bae6a45f99ce",
-      "source": "CNBC",
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "publishedAtSgt": "2026-12-16T18:12:03+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "Investor fears around inflation, hawkish monetary policy and artificial intelligence have driven volatility in financial markets, with turbulence in American indexes becoming more pronounced at the tail end of 2026. \"Japan equities' trajectory will likely be shaped by higher-for-longer interest rates and the market's AI growth outlook,\" Nicholas Gwee, a portfolio strategist at the Royal Bank of Canada, said in a note.",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-16T20:33:27+08:00"
     }
   ]
 }
