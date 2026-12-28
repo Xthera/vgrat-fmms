@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-27T20:41:14+00:00",
+  "generatedAtUtc": "2026-12-28T13:08:08+00:00",
   "source": "Funds Links.xlsm",
   "fundCount": 67,
   "research": {
@@ -977,7 +977,7 @@
       }
     ],
     "websiteFallbackFunds": 67,
-    "websiteFallbackUtc": "2026-12-27T20:41:09+00:00"
+    "websiteFallbackUtc": "2026-12-28T13:08:01+00:00"
   },
   "funds": [
     {
@@ -993,14 +993,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.1230",
-        "offerPrice": "$1.1821",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.1272",
+        "offerPrice": "$1.1865",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Nov-2021",
         "cumulativeYtd": "5.56%",
-        "cumulative1m": "1.41%",
-        "cumulative3m": "0.34%",
-        "cumulative6m": "-2.61%",
+        "cumulative1m": "1.69%",
+        "cumulative3m": "0.41%",
+        "cumulative6m": "-2.88%",
         "cumulative1y": "5.93%",
         "cumulative3y": "29.36%",
         "cumulative5y": "18.95%",
@@ -1071,16 +1071,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1096,14 +1096,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Lower Risk",
-        "bidPrice": "$0.9748",
-        "offerPrice": "$1.0261",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9765",
+        "offerPrice": "$1.0279",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Nov-2021",
         "cumulativeYtd": "-0.75%",
-        "cumulative1m": "0.70%",
-        "cumulative3m": "2.11%",
-        "cumulative6m": "-1.30%",
+        "cumulative1m": "0.48%",
+        "cumulative3m": "2.41%",
+        "cumulative6m": "-1.42%",
         "cumulative1y": "-0.77%",
         "cumulative3y": "8.38%",
         "cumulative5y": "2.56%",
@@ -1162,16 +1162,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1187,14 +1187,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.1334",
-        "offerPrice": "$1.1931",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.1376",
+        "offerPrice": "$1.1975",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Nov-2021",
         "cumulativeYtd": "7.39%",
-        "cumulative1m": "1.53%",
-        "cumulative3m": "-2.30%",
-        "cumulative6m": "-5.12%",
+        "cumulative1m": "2.21%",
+        "cumulative3m": "-2.32%",
+        "cumulative6m": "-5.42%",
         "cumulative1y": "8.01%",
         "cumulative3y": "37.52%",
         "cumulative5y": "21.06%",
@@ -1265,16 +1265,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1290,14 +1290,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Low to Medium Risk",
-        "bidPrice": "$1.0961",
-        "offerPrice": "$1.1538",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.1001",
+        "offerPrice": "$1.1580",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Nov-2021",
         "cumulativeYtd": "3.98%",
-        "cumulative1m": "1.25%",
-        "cumulative3m": "2.86%",
-        "cumulative6m": "-0.22%",
+        "cumulative1m": "1.16%",
+        "cumulative3m": "3.02%",
+        "cumulative6m": "-0.46%",
         "cumulative1y": "4.03%",
         "cumulative3y": "20.50%",
         "cumulative5y": "15.29%",
@@ -1362,16 +1362,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1387,14 +1387,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Target Date",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$2.1924",
-        "offerPrice": "$2.3078",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$2.1910",
+        "offerPrice": "$2.3063",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "31-May-2005",
         "cumulativeYtd": "2.07%",
-        "cumulative1m": "1.00%",
-        "cumulative3m": "-5.54%",
-        "cumulative6m": "-5.95%",
+        "cumulative1m": "1.74%",
+        "cumulative3m": "-5.57%",
+        "cumulative6m": "-6.50%",
         "cumulative1y": "2.76%",
         "cumulative3y": "26.88%",
         "cumulative5y": "16.16%",
@@ -1502,16 +1502,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1527,14 +1527,14 @@
         "assetClass": "Equity",
         "assetSubClass": "US",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$3.0374",
-        "offerPrice": "$3.1973",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$3.0579",
+        "offerPrice": "$3.2188",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "31-May-2005",
         "cumulativeYtd": "4.43%",
-        "cumulative1m": "2.22%",
-        "cumulative3m": "2.30%",
-        "cumulative6m": "0.23%",
+        "cumulative1m": "2.64%",
+        "cumulative3m": "2.37%",
+        "cumulative6m": "0.02%",
         "cumulative1y": "4.13%",
         "cumulative3y": "20.52%",
         "cumulative5y": "25.86%",
@@ -1642,16 +1642,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1667,14 +1667,14 @@
         "assetClass": "Equity",
         "assetSubClass": "US",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.2337",
+        "bidPrice": "$1.2455",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Oct-2023",
         "cumulativeYtd": "3.03%",
-        "cumulative1m": "1.22%",
-        "cumulative3m": "0.62%",
-        "cumulative6m": "-0.05%",
+        "cumulative1m": "1.77%",
+        "cumulative3m": "0.41%",
+        "cumulative6m": "-0.42%",
         "cumulative1y": "2.59%",
         "cumulative3y": "23.37%",
         "cumulative5y": "-",
@@ -1780,16 +1780,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1805,14 +1805,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$2.5972",
-        "offerPrice": "$2.7339",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$2.5902",
+        "offerPrice": "$2.7265",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "24-Feb-2003",
         "cumulativeYtd": "4.45%",
-        "cumulative1m": "0.46%",
-        "cumulative3m": "-6.22%",
-        "cumulative6m": "-9.57%",
+        "cumulative1m": "1.80%",
+        "cumulative3m": "-5.88%",
+        "cumulative6m": "-9.09%",
         "cumulative1y": "5.85%",
         "cumulative3y": "30.13%",
         "cumulative5y": "10.94%",
@@ -1913,16 +1913,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -1938,14 +1938,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Asia ex-Japan",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$3.2257",
-        "offerPrice": "$3.3955",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$3.2450",
+        "offerPrice": "$3.4158",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Nov-1995",
         "cumulativeYtd": "9.13%",
-        "cumulative1m": "-0.01%",
-        "cumulative3m": "-15.26%",
-        "cumulative6m": "-16.75%",
+        "cumulative1m": "3.25%",
+        "cumulative3m": "-15.13%",
+        "cumulative6m": "-18.04%",
         "cumulative1y": "10.84%",
         "cumulative3y": "61.48%",
         "cumulative5y": "35.50%",
@@ -2052,16 +2052,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -2078,13 +2078,13 @@
         "assetSubClass": "Asia",
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.8328",
-        "offerPrice": "$0.8767",
-        "valuationDate": "23/12/2026",
+        "offerPrice": "$0.8766",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "-6.57%",
-        "cumulative1m": "-0.56%",
-        "cumulative3m": "0.33%",
-        "cumulative6m": "0.74%",
+        "cumulative1m": "-0.62%",
+        "cumulative3m": "0.11%",
+        "cumulative6m": "0.30%",
         "cumulative1y": "-5.96%",
         "cumulative3y": "-0.74%",
         "cumulative5y": "-5.77%",
@@ -2191,16 +2191,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -2218,12 +2218,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.6517",
         "offerPrice": "$0.6860",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "-6.57%",
-        "cumulative1m": "-0.56%",
-        "cumulative3m": "0.33%",
-        "cumulative6m": "0.74%",
+        "cumulative1m": "-0.62%",
+        "cumulative3m": "0.11%",
+        "cumulative6m": "0.30%",
         "cumulative1y": "-5.96%",
         "cumulative3y": "-0.74%",
         "cumulative5y": "-5.77%",
@@ -2423,16 +2423,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -2448,14 +2448,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.6793",
-        "offerPrice": "$1.7677",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.6848",
+        "offerPrice": "$1.7735",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "05-Sep-2013",
         "cumulativeYtd": "1.93%",
-        "cumulative1m": "-0.18%",
-        "cumulative3m": "-8.00%",
-        "cumulative6m": "-10.12%",
+        "cumulative1m": "1.36%",
+        "cumulative3m": "-7.98%",
+        "cumulative6m": "-10.76%",
         "cumulative1y": "2.30%",
         "cumulative3y": "24.51%",
         "cumulative5y": "5.88%",
@@ -2564,16 +2564,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -2589,14 +2589,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.0934",
-        "offerPrice": "$1.1510",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.0970",
+        "offerPrice": "$1.1548",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "05-Sep-2013",
         "cumulativeYtd": "1.93%",
-        "cumulative1m": "-0.18%",
-        "cumulative3m": "-8.00%",
-        "cumulative6m": "-10.12%",
+        "cumulative1m": "1.36%",
+        "cumulative3m": "-7.98%",
+        "cumulative6m": "-10.76%",
         "cumulative1y": "2.30%",
         "cumulative3y": "24.51%",
         "cumulative5y": "5.88%",
@@ -2808,16 +2808,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -2833,14 +2833,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.2602",
+        "bidPrice": "$1.2669",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Oct-2023",
         "cumulativeYtd": "2.50%",
-        "cumulative1m": "-0.65%",
-        "cumulative3m": "-8.60%",
-        "cumulative6m": "-9.75%",
+        "cumulative1m": "0.92%",
+        "cumulative3m": "-8.66%",
+        "cumulative6m": "-10.48%",
         "cumulative1y": "2.72%",
         "cumulative3y": "26.02%",
         "cumulative5y": "-",
@@ -2946,16 +2946,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -2971,14 +2971,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Asia ex-Japan",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.1138",
-        "offerPrice": "$1.1724",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.1122",
+        "offerPrice": "$1.1708",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "15-May-2009",
         "cumulativeYtd": "6.07%",
-        "cumulative1m": "-0.03%",
-        "cumulative3m": "-15.61%",
-        "cumulative6m": "-18.11%",
+        "cumulative1m": "3.34%",
+        "cumulative3m": "-15.84%",
+        "cumulative6m": "-17.35%",
         "cumulative1y": "8.35%",
         "cumulative3y": "55.18%",
         "cumulative5y": "29.52%",
@@ -3230,16 +3230,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -3255,14 +3255,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Asia ex-Japan",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$0.9190",
+        "bidPrice": "$0.9189",
         "offerPrice": "$0.9673",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "25-Feb-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "0.42%",
-        "cumulative3m": "-9.01%",
-        "cumulative6m": "-8.20%",
+        "cumulative1m": "2.53%",
+        "cumulative3m": "-9.32%",
+        "cumulative6m": "-7.51%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -3363,16 +3363,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -3388,14 +3388,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.0016",
-        "offerPrice": "$1.0543",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.0024",
+        "offerPrice": "$1.0552",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "2.19%",
-        "cumulative1m": "0.24%",
-        "cumulative3m": "-8.82%",
-        "cumulative6m": "-10.98%",
+        "cumulative1m": "1.15%",
+        "cumulative3m": "-8.91%",
+        "cumulative6m": "-11.44%",
         "cumulative1y": "2.68%",
         "cumulative3y": "29.39%",
         "cumulative5y": "8.25%",
@@ -3502,16 +3502,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -3527,14 +3527,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$0.6918",
-        "offerPrice": "$0.7282",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.6925",
+        "offerPrice": "$0.7289",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "2.19%",
-        "cumulative1m": "0.24%",
-        "cumulative3m": "-8.82%",
-        "cumulative6m": "-10.98%",
+        "cumulative1m": "1.15%",
+        "cumulative3m": "-8.91%",
+        "cumulative6m": "-11.44%",
         "cumulative1y": "2.68%",
         "cumulative3y": "29.39%",
         "cumulative5y": "8.25%",
@@ -3734,16 +3734,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -3759,14 +3759,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$0.7476",
-        "offerPrice": "$0.7869",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.7482",
+        "offerPrice": "$0.7875",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "2.19%",
-        "cumulative1m": "0.24%",
-        "cumulative3m": "-8.82%",
-        "cumulative6m": "-10.98%",
+        "cumulative1m": "1.15%",
+        "cumulative3m": "-8.91%",
+        "cumulative6m": "-11.44%",
         "cumulative1y": "2.68%",
         "cumulative3y": "29.39%",
         "cumulative5y": "8.25%",
@@ -3966,16 +3966,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -3991,14 +3991,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Asia",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$4.1654",
-        "offerPrice": "$4.3846",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$4.1389",
+        "offerPrice": "$4.3568",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "02-Aug-2004",
         "cumulativeYtd": "-8.62%",
-        "cumulative1m": "1.91%",
-        "cumulative3m": "1.94%",
-        "cumulative6m": "0.86%",
+        "cumulative1m": "1.02%",
+        "cumulative3m": "2.27%",
+        "cumulative6m": "1.34%",
         "cumulative1y": "-8.76%",
         "cumulative3y": "21.82%",
         "cumulative5y": "0.66%",
@@ -4105,16 +4105,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4130,14 +4130,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Emerging Markets",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$2.4315",
-        "offerPrice": "$2.5595",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$2.4317",
+        "offerPrice": "$2.5596",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "31-May-2005",
         "cumulativeYtd": "7.86%",
-        "cumulative1m": "2.01%",
+        "cumulative1m": "4.76%",
         "cumulative3m": "-15.15%",
-        "cumulative6m": "-18.47%",
+        "cumulative6m": "-18.38%",
         "cumulative1y": "9.70%",
         "cumulative3y": "47.67%",
         "cumulative5y": "10.26%",
@@ -4245,16 +4245,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4272,12 +4272,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.9529",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "28-Dec-2022",
         "cumulativeYtd": "-7.87%",
-        "cumulative1m": "-0.35%",
-        "cumulative3m": "-4.07%",
-        "cumulative6m": "-7.81%",
+        "cumulative1m": "0.27%",
+        "cumulative3m": "-3.85%",
+        "cumulative6m": "-8.45%",
         "cumulative1y": "-7.59%",
         "cumulative3y": "-6.18%",
         "cumulative5y": "-",
@@ -4384,16 +4384,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4409,14 +4409,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.9089",
-        "offerPrice": "$0.9567",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9120",
+        "offerPrice": "$0.9600",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Jun-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "1.20%",
-        "cumulative3m": "-3.46%",
-        "cumulative6m": "-3.26%",
+        "cumulative1m": "1.19%",
+        "cumulative3m": "-3.94%",
+        "cumulative6m": "-3.31%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -4483,16 +4483,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4508,14 +4508,14 @@
         "assetClass": "Fixed Income",
         "assetSubClass": "Global",
         "riskClassification": "Low to Medium Risk",
-        "bidPrice": "$1.4661",
-        "offerPrice": "$1.5433",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.4645",
+        "offerPrice": "$1.5415",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-1999",
         "cumulativeYtd": "-3.12%",
-        "cumulative1m": "-0.27%",
-        "cumulative3m": "0.21%",
-        "cumulative6m": "-3.43%",
+        "cumulative1m": "-0.37%",
+        "cumulative3m": "0.34%",
+        "cumulative6m": "-3.45%",
         "cumulative1y": "-2.99%",
         "cumulative3y": "0.08%",
         "cumulative5y": "-14.37%",
@@ -4624,16 +4624,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4649,14 +4649,14 @@
         "assetClass": "Fixed Income",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.8919",
-        "offerPrice": "$0.9388",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.8929",
+        "offerPrice": "$0.9399",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Jun-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "0.00%",
-        "cumulative3m": "-0.40%",
-        "cumulative6m": "-5.79%",
+        "cumulative1m": "-0.25%",
+        "cumulative3m": "-0.67%",
+        "cumulative6m": "-5.90%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -4723,16 +4723,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4748,14 +4748,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$0.6674",
-        "offerPrice": "$0.7025",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.6704",
+        "offerPrice": "$0.7057",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "21-Sep-2021",
         "cumulativeYtd": "-9.99%",
-        "cumulative1m": "3.59%",
-        "cumulative3m": "-11.47%",
-        "cumulative6m": "-20.50%",
+        "cumulative1m": "3.23%",
+        "cumulative3m": "-11.99%",
+        "cumulative6m": "-20.54%",
         "cumulative1y": "-11.72%",
         "cumulative3y": "-11.74%",
         "cumulative5y": "-30.03%",
@@ -4862,16 +4862,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -4889,12 +4889,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.9197",
         "offerPrice": "$0.9681",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "27-Nov-2024",
         "cumulativeYtd": "3.02%",
         "cumulative1m": "1.40%",
-        "cumulative3m": "0.35%",
-        "cumulative6m": "0.94%",
+        "cumulative3m": "0.44%",
+        "cumulative6m": "0.67%",
         "cumulative1y": "3.46%",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -5010,16 +5010,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -5037,12 +5037,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.8171",
         "offerPrice": "$0.8601",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "20-Jul-2022",
         "cumulativeYtd": "-5.79%",
-        "cumulative1m": "0.21%",
-        "cumulative3m": "-6.23%",
-        "cumulative6m": "-8.66%",
+        "cumulative1m": "1.71%",
+        "cumulative3m": "-6.32%",
+        "cumulative6m": "-8.54%",
         "cumulative1y": "-5.85%",
         "cumulative3y": "2.89%",
         "cumulative5y": "-",
@@ -5353,16 +5353,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -5378,14 +5378,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global Macro",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.9810",
-        "offerPrice": "$1.0326",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9815",
+        "offerPrice": "$1.0332",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "14-Feb-2024",
         "cumulativeYtd": "-2.86%",
-        "cumulative1m": "0.51%",
-        "cumulative3m": "2.62%",
-        "cumulative6m": "-2.35%",
+        "cumulative1m": "0.17%",
+        "cumulative3m": "3.19%",
+        "cumulative6m": "-2.81%",
         "cumulative1y": "-2.43%",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -5431,16 +5431,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -5456,14 +5456,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$2.7128",
-        "offerPrice": "$2.8556",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$2.7372",
+        "offerPrice": "$2.8812",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-1999",
         "cumulativeYtd": "12.97%",
-        "cumulative1m": "2.37%",
-        "cumulative3m": "7.93%",
-        "cumulative6m": "5.28%",
+        "cumulative1m": "2.07%",
+        "cumulative3m": "7.83%",
+        "cumulative6m": "4.65%",
         "cumulative1y": "13.28%",
         "cumulative3y": "49.91%",
         "cumulative5y": "49.54%",
@@ -5571,16 +5571,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -5596,14 +5596,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.6047",
-        "offerPrice": "$1.6892",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.6192",
+        "offerPrice": "$1.7044",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "02-Jul-2018",
         "cumulativeYtd": "12.97%",
-        "cumulative1m": "2.37%",
-        "cumulative3m": "7.92%",
-        "cumulative6m": "5.28%",
+        "cumulative1m": "2.07%",
+        "cumulative3m": "7.83%",
+        "cumulative6m": "4.65%",
         "cumulative1y": "13.28%",
         "cumulative3y": "49.91%",
         "cumulative5y": "49.53%",
@@ -5840,16 +5840,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -5865,14 +5865,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.5143",
+        "bidPrice": "$1.5316",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Oct-2023",
         "cumulativeYtd": "11.48%",
-        "cumulative1m": "1.36%",
-        "cumulative3m": "6.06%",
-        "cumulative6m": "4.88%",
+        "cumulative1m": "1.20%",
+        "cumulative3m": "5.63%",
+        "cumulative6m": "4.06%",
         "cumulative1y": "11.55%",
         "cumulative3y": "51.43%",
         "cumulative5y": "-",
@@ -5978,16 +5978,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6005,12 +6005,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$1.1437",
         "offerPrice": "$1.2039",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "20-May-2024",
         "cumulativeYtd": "-8.29%",
-        "cumulative1m": "3.64%",
-        "cumulative3m": "-10.61%",
-        "cumulative6m": "-14.36%",
+        "cumulative1m": "6.40%",
+        "cumulative3m": "-11.42%",
+        "cumulative6m": "-13.55%",
         "cumulative1y": "-8.27%",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -6111,16 +6111,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6136,14 +6136,14 @@
         "assetClass": "Fixed Income",
         "assetSubClass": "Global",
         "riskClassification": "Low to Medium Risk",
-        "bidPrice": "$0.8915",
-        "offerPrice": "$0.9384",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.8919",
+        "offerPrice": "$0.9389",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "-3.25%",
-        "cumulative1m": "0.44%",
-        "cumulative3m": "1.75%",
-        "cumulative6m": "-2.54%",
+        "cumulative1m": "0.22%",
+        "cumulative3m": "1.53%",
+        "cumulative6m": "-2.59%",
         "cumulative1y": "-3.31%",
         "cumulative3y": "2.12%",
         "cumulative5y": "-5.07%",
@@ -6250,16 +6250,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6275,14 +6275,14 @@
         "assetClass": "Fixed Income",
         "assetSubClass": "Global",
         "riskClassification": "Low to Medium Risk",
-        "bidPrice": "$1.1654",
+        "bidPrice": "$1.1660",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Oct-2023",
         "cumulativeYtd": "-0.87%",
-        "cumulative1m": "0.61%",
-        "cumulative3m": "2.36%",
-        "cumulative6m": "-1.20%",
+        "cumulative1m": "0.37%",
+        "cumulative3m": "2.12%",
+        "cumulative6m": "-1.27%",
         "cumulative1y": "-0.88%",
         "cumulative3y": "16.54%",
         "cumulative5y": "-",
@@ -6388,16 +6388,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6413,14 +6413,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.2711",
-        "offerPrice": "$1.3379",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.2777",
+        "offerPrice": "$1.3449",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "14-Jun-2023",
         "cumulativeYtd": "-0.31%",
-        "cumulative1m": "2.09%",
-        "cumulative3m": "-6.27%",
-        "cumulative6m": "-6.14%",
+        "cumulative1m": "3.00%",
+        "cumulative3m": "-6.82%",
+        "cumulative6m": "-6.52%",
         "cumulative1y": "-0.89%",
         "cumulative3y": "29.30%",
         "cumulative5y": "-",
@@ -6527,16 +6527,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6552,14 +6552,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$0.9538",
-        "offerPrice": "$1.0040",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9537",
+        "offerPrice": "$1.0039",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "21-Sep-2021",
         "cumulativeYtd": "8.35%",
-        "cumulative1m": "3.06%",
-        "cumulative3m": "-2.26%",
-        "cumulative6m": "-2.57%",
+        "cumulative1m": "2.69%",
+        "cumulative3m": "-2.47%",
+        "cumulative6m": "-3.72%",
         "cumulative1y": "7.58%",
         "cumulative3y": "21.86%",
         "cumulative5y": "0.81%",
@@ -6666,16 +6666,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6691,14 +6691,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.1499",
-        "offerPrice": "$1.2104",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.1535",
+        "offerPrice": "$1.2142",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "14-Jun-2023",
         "cumulativeYtd": "-1.68%",
-        "cumulative1m": "1.10%",
-        "cumulative3m": "-3.85%",
-        "cumulative6m": "-4.71%",
+        "cumulative1m": "1.55%",
+        "cumulative3m": "-4.17%",
+        "cumulative6m": "-4.98%",
         "cumulative1y": "-2.02%",
         "cumulative3y": "17.23%",
         "cumulative5y": "-",
@@ -6805,16 +6805,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6832,12 +6832,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$0.9287",
         "offerPrice": "$0.9776",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "21-Sep-2021",
         "cumulativeYtd": "-1.07%",
-        "cumulative1m": "5.80%",
-        "cumulative3m": "-8.40%",
-        "cumulative6m": "-4.55%",
+        "cumulative1m": "6.82%",
+        "cumulative3m": "-9.02%",
+        "cumulative6m": "-4.67%",
         "cumulative1y": "-1.90%",
         "cumulative3y": "26.56%",
         "cumulative5y": "0.40%",
@@ -6944,16 +6944,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -6971,12 +6971,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$2.6903",
         "offerPrice": "$2.8319",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-1999",
         "cumulativeYtd": "2.89%",
-        "cumulative1m": "1.58%",
-        "cumulative3m": "-3.24%",
-        "cumulative6m": "-2.66%",
+        "cumulative1m": "2.03%",
+        "cumulative3m": "-3.35%",
+        "cumulative6m": "-2.77%",
         "cumulative1y": "3.14%",
         "cumulative3y": "28.85%",
         "cumulative5y": "20.11%",
@@ -7085,16 +7085,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -7112,12 +7112,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$1.1375",
         "offerPrice": "$1.1974",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "02-Jul-2018",
         "cumulativeYtd": "2.90%",
-        "cumulative1m": "1.58%",
-        "cumulative3m": "-3.24%",
-        "cumulative6m": "-2.65%",
+        "cumulative1m": "2.03%",
+        "cumulative3m": "-3.36%",
+        "cumulative6m": "-2.76%",
         "cumulative1y": "3.14%",
         "cumulative3y": "28.85%",
         "cumulative5y": "20.15%",
@@ -7349,16 +7349,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -7376,12 +7376,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$1.1288",
         "offerPrice": "$1.1882",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "-1.44%",
-        "cumulative1m": "0.90%",
-        "cumulative3m": "-4.42%",
-        "cumulative6m": "-3.75%",
+        "cumulative1m": "1.60%",
+        "cumulative3m": "-4.48%",
+        "cumulative6m": "-3.87%",
         "cumulative1y": "-1.16%",
         "cumulative3y": "17.93%",
         "cumulative5y": "14.84%",
@@ -7488,16 +7488,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -7515,12 +7515,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.7861",
         "offerPrice": "$0.8275",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "-1.44%",
-        "cumulative1m": "0.90%",
-        "cumulative3m": "-4.42%",
-        "cumulative6m": "-3.75%",
+        "cumulative1m": "1.60%",
+        "cumulative3m": "-4.48%",
+        "cumulative6m": "-3.87%",
         "cumulative1y": "-1.16%",
         "cumulative3y": "17.93%",
         "cumulative5y": "14.84%",
@@ -7720,16 +7720,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -7747,12 +7747,12 @@
         "riskClassification": "Medium to High Risk",
         "bidPrice": "$0.8785",
         "offerPrice": "$0.9248",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "01-Feb-2021",
         "cumulativeYtd": "-1.44%",
-        "cumulative1m": "0.90%",
-        "cumulative3m": "-4.42%",
-        "cumulative6m": "-3.75%",
+        "cumulative1m": "1.60%",
+        "cumulative3m": "-4.48%",
+        "cumulative6m": "-3.87%",
         "cumulative1y": "-1.16%",
         "cumulative3y": "17.93%",
         "cumulative5y": "14.84%",
@@ -7952,16 +7952,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -7979,12 +7979,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$1.0474",
         "offerPrice": "$1.1025",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "07-May-2007",
         "cumulativeYtd": "13.82%",
-        "cumulative1m": "4.90%",
-        "cumulative3m": "8.75%",
-        "cumulative6m": "1.89%",
+        "cumulative1m": "3.32%",
+        "cumulative3m": "9.18%",
+        "cumulative6m": "1.56%",
         "cumulative1y": "14.86%",
         "cumulative3y": "24.29%",
         "cumulative5y": "9.20%",
@@ -8091,16 +8091,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -8116,14 +8116,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.0979",
-        "offerPrice": "$1.1557",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.1009",
+        "offerPrice": "$1.1589",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "27-Nov-2023",
         "cumulativeYtd": "-2.52%",
-        "cumulative1m": "-0.62%",
-        "cumulative3m": "-5.86%",
-        "cumulative6m": "-6.42%",
+        "cumulative1m": "0.29%",
+        "cumulative3m": "-5.18%",
+        "cumulative6m": "-5.46%",
         "cumulative1y": "-2.40%",
         "cumulative3y": "15.57%",
         "cumulative5y": "-",
@@ -8230,16 +8230,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -8255,14 +8255,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.2019",
-        "offerPrice": "$1.2652",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.2064",
+        "offerPrice": "$1.2699",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "27-Nov-2023",
         "cumulativeYtd": "-3.14%",
-        "cumulative1m": "-1.89%",
-        "cumulative3m": "-8.64%",
-        "cumulative6m": "-8.73%",
+        "cumulative1m": "-0.51%",
+        "cumulative3m": "-7.90%",
+        "cumulative6m": "-7.33%",
         "cumulative1y": "-2.98%",
         "cumulative3y": "22.92%",
         "cumulative5y": "-",
@@ -8369,16 +8369,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -8394,14 +8394,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.9067",
-        "offerPrice": "$0.9544",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9085",
+        "offerPrice": "$0.9563",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "27-Nov-2023",
         "cumulativeYtd": "-2.34%",
-        "cumulative1m": "0.01%",
-        "cumulative3m": "-3.28%",
-        "cumulative6m": "-4.15%",
+        "cumulative1m": "0.26%",
+        "cumulative3m": "-2.77%",
+        "cumulative6m": "-3.84%",
         "cumulative1y": "-2.14%",
         "cumulative3y": "7.73%",
         "cumulative5y": "-",
@@ -8644,16 +8644,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -8671,12 +8671,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$5.1108",
         "offerPrice": "$5.3798",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "04-May-2001",
         "cumulativeYtd": "12.13%",
-        "cumulative1m": "7.31%",
-        "cumulative3m": "-11.36%",
-        "cumulative6m": "-12.22%",
+        "cumulative1m": "12.75%",
+        "cumulative3m": "-12.94%",
+        "cumulative6m": "-11.53%",
         "cumulative1y": "12.79%",
         "cumulative3y": "79.41%",
         "cumulative5y": "70.89%",
@@ -8771,16 +8771,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -8798,12 +8798,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$2.1940",
         "offerPrice": "$2.3094",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Dec-2009",
         "cumulativeYtd": "-5.78%",
-        "cumulative1m": "1.13%",
-        "cumulative3m": "-17.40%",
-        "cumulative6m": "-14.23%",
+        "cumulative1m": "4.53%",
+        "cumulative3m": "-17.45%",
+        "cumulative6m": "-14.55%",
         "cumulative1y": "-5.23%",
         "cumulative3y": "34.25%",
         "cumulative5y": "-11.12%",
@@ -8911,16 +8911,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -8938,12 +8938,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$1.3218",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Oct-2023",
         "cumulativeYtd": "-7.07%",
-        "cumulative1m": "0.21%",
-        "cumulative3m": "-18.79%",
-        "cumulative6m": "-14.47%",
+        "cumulative1m": "3.77%",
+        "cumulative3m": "-18.97%",
+        "cumulative6m": "-14.95%",
         "cumulative1y": "-6.49%",
         "cumulative3y": "32.18%",
         "cumulative5y": "-",
@@ -9049,16 +9049,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9074,14 +9074,14 @@
         "assetClass": "Equity",
         "assetSubClass": "India",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$1.0513",
-        "offerPrice": "$1.1066",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.0403",
+        "offerPrice": "$1.0950",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "25-Feb-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "2.57%",
-        "cumulative3m": "15.36%",
-        "cumulative6m": "13.58%",
+        "cumulative1m": "1.01%",
+        "cumulative3m": "15.29%",
+        "cumulative6m": "13.26%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -9189,16 +9189,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9215,13 +9215,13 @@
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
         "bidPrice": "$1.5667",
-        "offerPrice": "$1.6492",
-        "valuationDate": "23/12/2026",
+        "offerPrice": "$1.6491",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "14-Jun-2023",
         "cumulativeYtd": "7.54%",
-        "cumulative1m": "3.15%",
-        "cumulative3m": "-6.91%",
-        "cumulative6m": "-1.61%",
+        "cumulative1m": "4.31%",
+        "cumulative3m": "-7.16%",
+        "cumulative6m": "-1.42%",
         "cumulative1y": "7.56%",
         "cumulative3y": "57.19%",
         "cumulative5y": "-",
@@ -9328,16 +9328,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T00:58:23+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9355,12 +9355,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$2.3648",
         "offerPrice": "$2.4892",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "04-May-2001",
         "cumulativeYtd": "4.44%",
-        "cumulative1m": "1.68%",
-        "cumulative3m": "1.06%",
-        "cumulative6m": "1.81%",
+        "cumulative1m": "2.92%",
+        "cumulative3m": "1.15%",
+        "cumulative6m": "1.29%",
         "cumulative1y": "4.49%",
         "cumulative3y": "27.81%",
         "cumulative5y": "29.86%",
@@ -9468,16 +9468,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9493,14 +9493,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$1.3424",
-        "offerPrice": "$1.4131",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.3449",
+        "offerPrice": "$1.4157",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "20-Mar-2012",
         "cumulativeYtd": "-3.59%",
-        "cumulative1m": "-1.12%",
-        "cumulative3m": "-8.26%",
-        "cumulative6m": "-6.21%",
+        "cumulative1m": "-0.42%",
+        "cumulative3m": "-8.36%",
+        "cumulative6m": "-6.26%",
         "cumulative1y": "-3.54%",
         "cumulative3y": "10.72%",
         "cumulative5y": "9.68%",
@@ -9609,16 +9609,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9634,14 +9634,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Asia",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$5.7083",
-        "offerPrice": "$6.0087",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$5.7331",
+        "offerPrice": "$6.0348",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Nov-1992",
         "cumulativeYtd": "3.71%",
-        "cumulative1m": "-0.51%",
-        "cumulative3m": "-12.24%",
-        "cumulative6m": "-10.49%",
+        "cumulative1m": "0.85%",
+        "cumulative3m": "-12.47%",
+        "cumulative6m": "-10.97%",
         "cumulative1y": "4.39%",
         "cumulative3y": "46.15%",
         "cumulative5y": "22.61%",
@@ -9748,16 +9748,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9773,13 +9773,13 @@
         "assetClass": "Money Market",
         "assetSubClass": "SGD",
         "riskClassification": "Lower Risk",
-        "bidPrice": "$1.6194",
-        "offerPrice": "$1.6194",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.6197",
+        "offerPrice": "$1.6197",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "03-Nov-1995",
         "cumulativeYtd": "1.17%",
         "cumulative1m": "0.13%",
-        "cumulative3m": "0.35%",
+        "cumulative3m": "0.34%",
         "cumulative6m": "0.62%",
         "cumulative1y": "1.22%",
         "cumulative3y": "6.88%",
@@ -9887,16 +9887,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -9912,14 +9912,14 @@
         "assetClass": "Fixed Income",
         "assetSubClass": "Asia",
         "riskClassification": "Low to Medium Risk",
-        "bidPrice": "$1.5578",
-        "offerPrice": "$1.6397",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$1.5568",
+        "offerPrice": "$1.6387",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "08-Apr-2011",
         "cumulativeYtd": "0.18%",
-        "cumulative1m": "0.43%",
-        "cumulative3m": "1.18%",
-        "cumulative6m": "-1.74%",
+        "cumulative1m": "0.06%",
+        "cumulative3m": "1.30%",
+        "cumulative6m": "-1.91%",
         "cumulative1y": "0.48%",
         "cumulative3y": "12.95%",
         "cumulative5y": "9.27%",
@@ -10028,16 +10028,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -10053,14 +10053,14 @@
         "assetClass": "Fixed Income",
         "assetSubClass": "Asia",
         "riskClassification": "Low to Medium Risk",
-        "bidPrice": "$0.8942",
-        "offerPrice": "$0.9413",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.8937",
+        "offerPrice": "$0.9407",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "02-Jul-2018",
         "cumulativeYtd": "0.18%",
-        "cumulative1m": "0.43%",
-        "cumulative3m": "1.17%",
-        "cumulative6m": "-1.74%",
+        "cumulative1m": "0.06%",
+        "cumulative3m": "1.30%",
+        "cumulative6m": "-1.92%",
         "cumulative1y": "0.49%",
         "cumulative3y": "12.95%",
         "cumulative5y": "9.27%",
@@ -10272,16 +10272,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -10297,14 +10297,14 @@
         "assetClass": "Equity",
         "assetSubClass": "Singapore",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$2.3528",
-        "offerPrice": "$2.4766",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$2.3628",
+        "offerPrice": "$2.4872",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "30-Jul-2010",
         "cumulativeYtd": "1.12%",
-        "cumulative1m": "-1.64%",
-        "cumulative3m": "-14.19%",
-        "cumulative6m": "-7.70%",
+        "cumulative1m": "-1.03%",
+        "cumulative3m": "-14.52%",
+        "cumulative6m": "-7.57%",
         "cumulative1y": "1.62%",
         "cumulative3y": "58.33%",
         "cumulative5y": "60.84%",
@@ -10412,16 +10412,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -10437,14 +10437,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.9032",
-        "offerPrice": "$0.9508",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9038",
+        "offerPrice": "$0.9514",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "18-Aug-2025",
         "cumulativeYtd": "0.74%",
-        "cumulative1m": "0.82%",
-        "cumulative3m": "-3.49%",
-        "cumulative6m": "-3.28%",
+        "cumulative1m": "1.32%",
+        "cumulative3m": "-3.84%",
+        "cumulative6m": "-3.20%",
         "cumulative1y": "0.64%",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -10569,16 +10569,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -10594,14 +10594,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.9865",
+        "bidPrice": "$0.9871",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "18-Aug-2025",
         "cumulativeYtd": "3.64%",
-        "cumulative1m": "1.00%",
-        "cumulative3m": "-2.91%",
-        "cumulative6m": "-1.96%",
+        "cumulative1m": "1.51%",
+        "cumulative3m": "-3.27%",
+        "cumulative6m": "-1.89%",
         "cumulative1y": "3.58%",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -10726,16 +10726,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -10753,12 +10753,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$0.9282",
         "offerPrice": "$0.9771",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "21-Sep-2022",
         "cumulativeYtd": "-2.17%",
-        "cumulative1m": "0.94%",
-        "cumulative3m": "-5.05%",
-        "cumulative6m": "-7.75%",
+        "cumulative1m": "2.19%",
+        "cumulative3m": "-5.33%",
+        "cumulative6m": "-7.31%",
         "cumulative1y": "-2.32%",
         "cumulative3y": "14.16%",
         "cumulative5y": "-",
@@ -11065,16 +11065,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -11092,12 +11092,12 @@
         "riskClassification": "Higher Risk",
         "bidPrice": "$1.0845",
         "offerPrice": "-",
-        "valuationDate": "23/12/2026",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Oct-2023",
         "cumulativeYtd": "1.59%",
-        "cumulative1m": "2.33%",
-        "cumulative3m": "-3.24%",
-        "cumulative6m": "-5.30%",
+        "cumulative1m": "3.60%",
+        "cumulative3m": "-3.54%",
+        "cumulative6m": "-4.88%",
         "cumulative1y": "1.49%",
         "cumulative3y": "22.33%",
         "cumulative5y": "-",
@@ -11352,16 +11352,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -11377,14 +11377,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Medium to High Risk",
-        "bidPrice": "$0.9126",
-        "offerPrice": "$0.9606",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9135",
+        "offerPrice": "$0.9615",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Jun-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "1.58%",
-        "cumulative3m": "-3.17%",
-        "cumulative6m": "-3.89%",
+        "cumulative1m": "2.06%",
+        "cumulative3m": "-3.33%",
+        "cumulative6m": "-3.85%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -11430,16 +11430,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -11455,14 +11455,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Lower Risk",
-        "bidPrice": "$0.9222",
-        "offerPrice": "$0.9707",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9225",
+        "offerPrice": "$0.9710",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Jun-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "0.44%",
-        "cumulative3m": "-1.35%",
-        "cumulative6m": "-2.71%",
+        "cumulative1m": "0.58%",
+        "cumulative3m": "-1.27%",
+        "cumulative6m": "-2.72%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -11508,16 +11508,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     },
     {
@@ -11533,14 +11533,14 @@
         "assetClass": "Multi-Asset",
         "assetSubClass": "Global",
         "riskClassification": "Higher Risk",
-        "bidPrice": "$0.9075",
-        "offerPrice": "$0.9553",
-        "valuationDate": "23/12/2026",
+        "bidPrice": "$0.9088",
+        "offerPrice": "$0.9566",
+        "valuationDate": "24/12/2026",
         "inceptionDate": "16-Jun-2026",
         "cumulativeYtd": "-",
-        "cumulative1m": "2.38%",
-        "cumulative3m": "-4.64%",
-        "cumulative6m": "-4.09%",
+        "cumulative1m": "3.10%",
+        "cumulative3m": "-4.95%",
+        "cumulative6m": "-4.02%",
         "cumulative1y": "-",
         "cumulative3y": "-",
         "cumulative5y": "-",
@@ -11586,16 +11586,16 @@
       },
       "updateStatus": {
         "lastSuccessfulUpdateUtc": "2026-11-17T13:44:41+00:00",
-        "failedUpdateUtc": "2026-12-27T20:41:14+00:00",
+        "failedUpdateUtc": "2026-12-28T13:08:08+00:00",
         "reasons": [
           "Prudential fund metadata missing.",
           "BID history missing."
         ],
         "status": "website",
         "priceSource": "prudential-website",
-        "websiteValuationDate": "23/12/2026",
-        "websitePriceDate": "2026-12-24",
-        "websiteFetchedUtc": "2026-12-27T20:41:09+00:00"
+        "websiteValuationDate": "24/12/2026",
+        "websitePriceDate": "2026-12-28",
+        "websiteFetchedUtc": "2026-12-28T13:08:01+00:00"
       }
     }
   ]
