@@ -5,6 +5,22 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "ca23c895a67db7b15c8826a3228e8cdd98c5b8a45df8aa1504ccfc41a9a4bd64",
+      "source": "CNBC",
+      "title": "Treasury yields rise as investors await Fed Minutes",
+      "publishedAtSgt": "2026-12-29T20:46:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "category": "MARKET",
+      "relevanceScore": 93,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields rose Tuesday as investors awaited a $44 billion auction of seven-year notes and the release of the Federal Reserve's December meeting minutes on Wednesday. The 30-year Treasury bond yield also advanced more than 4 basis points to 5.484%, while the 2-year Treasury note yield was more than 2 points higher at 4.889%. At its final meeting of the year, the central bank hiked rates to 4%–4.25% to try to bring inflation closer to its 2% target.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-29T20:49:27+08:00"
+    },
+    {
       "id": "497c8a3c7a95e4fda5b71232ab2b21a642d032b72f210fda904b7e383df6bffc",
       "source": "CNBC",
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -116,6 +132,6 @@
       "collectedAtSgt": "2026-12-29T04:55:22+08:00"
     }
   ],
-  "articleCount": 7,
-  "updatedAtSgt": "2026-12-29T12:15:58+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-29T20:49:27+08:00"
 }
