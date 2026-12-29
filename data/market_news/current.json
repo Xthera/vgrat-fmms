@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-29T20:49:27+08:00",
+  "generatedAtSgt": "2026-12-30T04:52:35+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,66 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "c38506d81afff72e4d43733636b4f31bbb186cc2a25d14733580318502ee81ce",
+      "source": "CNBC",
+      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+      "publishedAtSgt": "2026-12-30T01:56:37+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+      "category": "TECHNOLOGY",
+      "relevanceScore": 81,
+      "relevanceReason": "technology_business_or_infrastructure",
+      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. As concerns over a potential bubble in the data center buildout persist and questions arise over the future needs of hyperscalers as artificial intelligence evolves, Levine is unwavering on his strategy to go big.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-30T04:52:31+08:00"
+    },
+    {
+      "id": "1f610af83b6277646188ad47149ef4615d27dcfc8590f472d48c373e89ce9d22",
+      "source": "CNBC",
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "publishedAtSgt": "2026-12-30T00:56:12+08:00",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Unlike at a traditional sportsbook, where you bet against the house, the other side of your trade on a prediction market is another participant, which can be other retail traders or professional market makers. \"There is a fundamental difference between accepting risk and accepting a disadvantage,\" says Matt Hasan, a behavioral economist and CEO of AI consulting firm aiRESULTS. Part of the appeal of betting on sports is that it can heighten your emotional investment in a game.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-30T04:52:31+08:00"
+    },
+    {
+      "id": "4555018867fd68ceff41325714a5c0c391ac148126f7f3f96f554547ba76dc7f",
+      "source": "CNBC",
+      "title": "Amazon shares are doing something unusual",
+      "publishedAtSgt": "2026-12-30T00:55:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "27, the stock swung by at least 3.75% on four separate days. If volatility returned toward November's levels, when the 30-day reading peaked near 48%, the trade would lose money on average, and the stock has shown it can move that fast. A close between $290 and $300 can assign the short call and leave a short stock position, so investors looking to avoid either outcome should consider managing the position before expiration.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-30T04:52:31+08:00"
+    },
+    {
+      "id": "3278e969c87609378d9f27a0cc78739ebb9b1e42914b5fc50fadbe9916cf0d1e",
+      "source": "CNBC",
+      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "publishedAtSgt": "2026-12-30T00:16:00+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Stocks were modestly lower Tuesday, as bond yields moved higher. Minutes from that meeting, due Wednesday afternoon, could offer clues about the central bank's next move, with traders anticipating another rate increase in January and as many as two more in 2027. The incident underscores how the proliferation of AI is proving to be a tailwind for cybersecurity providers rather than the existential threat investors feared earlier this year.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2026-12-30T04:52:32+08:00"
+    },
     {
       "id": "ca23c895a67db7b15c8826a3228e8cdd98c5b8a45df8aa1504ccfc41a9a4bd64",
       "source": "CNBC",
@@ -1534,73 +1594,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-17T19:05:13+08:00"
-    },
-    {
-      "id": "1df72f9c6f2b98eb21c9eb7f78f4e41cd7e4be417fecc27f257fb0af39be5618",
-      "source": "CNBC",
-      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-      "publishedAtSgt": "2026-12-17T16:01:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Papua New Guinea aims to nearly double its liquefied natural gas output and become a \"major energy supplier\" in the region, Prime Minister James Marape told CNBC, as ExxonMobil commits $14.5 billion to the Papua LNG project. When asked how this project will benefit the country, he said the revenue could help Papua New Guinea become an upper-middle-income economy within 15 years.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
-    },
-    {
-      "id": "e9aec5a929d6fe73bd4c48637b1f500f4a5fec6fea86ba379fbdd8e7b155b242",
-      "source": "CNBC",
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "publishedAtSgt": "2026-12-17T11:52:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Singapore's non-oil domestic exports growth plunged sharply in November, missing estimates by a wide margin, government data released Thursday showed. Singapore's exports have also been powered by the AI boom, with export growth helping to support the city-state's GDP. \"The sustainability of the global AI investment cycle remains a key risk to Singapore's exports outlook, with investors increasingly scrutinizing returns on AI investment, against a backdrop of tighter financial conditions and...",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
-    },
-    {
-      "id": "8ce98981e3b8cf61bbcf2222864fe23a03a25d1a54dbbaa634bebc45084e524b",
-      "source": "CNBC",
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "publishedAtSgt": "2026-12-17T09:22:57+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 84,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Amazon and Microsoft have joined a voluntary White House AI safety pact that six other tech companies signed in September after President Donald Trump said that he had given both companies the go-ahead to do so. \"The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World's most important Technology Companies in September, has been a resounding success,\" Trump said in a Truth Social post.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T10:34:19+08:00"
-    },
-    {
-      "id": "4b1ac487ea1bfbb8e0994b7764f5f20f0ed2e994c797a40cb10617fe12284702",
-      "source": "CNBC",
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "publishedAtSgt": "2026-12-17T08:01:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated. Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T10:34:19+08:00"
     }
   ]
 }
