@@ -1,10 +1,40 @@
 {
-  "generatedAtSgt": "2026-12-29T12:31:41.358532+08:00",
+  "generatedAtSgt": "2026-12-29T21:05:16.268475+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 122,
+  "articleCount": 123,
   "analyses": [
+    {
+      "articleId": "ca23c895a67db7b15c8826a3228e8cdd98c5b8a45df8aa1504ccfc41a9a4bd64",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields rose on Tuesday as investors awaited a $44 billion auction of seven-year notes and the release of the Federal Reserve's December meeting minutes. The 30-year bond yield advanced over 4 basis points to 5.484%, and the 2-year note yield rose over 2 points to 4.889%, following the Fed's recent rate hike to 4%-4.25%.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Government"
+      ],
+      "investorImpact": "Rising Treasury yields impact borrowing costs, fixed income portfolio valuations, and broader equity market sentiment as investors monitor the Federal Reserve's monetary policy path.",
+      "reasoning": "The article discusses standard market movements in Treasury yields driven by upcoming debt auctions and central bank meeting minutes, making it directly relevant for fixed-income and macroeconomic monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields rise as investors await Fed Minutes",
+      "publishedAtSgt": "2026-12-29T20:46:43+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-29T20:49:27+08:00"
+    },
     {
       "articleId": "497c8a3c7a95e4fda5b71232ab2b21a642d032b72f210fda904b7e383df6bffc",
       "relevant": true,
