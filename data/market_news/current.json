@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-29T04:55:28+08:00",
+  "generatedAtSgt": "2026-12-29T12:15:58+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,39 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "497c8a3c7a95e4fda5b71232ab2b21a642d032b72f210fda904b7e383df6bffc",
+      "source": "CNBC",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "publishedAtSgt": "2026-12-29T11:59:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "had gained \"total control\" of the Strait of Hormuz, as maritime authorities continued to report attacks on ships in and around the key oil shipping route. We're taking out more oil now than we did before the war started,\" Trump said. United Kingdom Maritime Trade Operations issued four alerts on reported attacks involving tankers in the strait since Sunday.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-29T12:15:58+08:00"
+    },
+    {
+      "id": "38b95a70039b30d56206eb965a2885bf10573cd335a08f1630a21e4aa4f5d8be",
+      "source": "CNBC",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "publishedAtSgt": "2026-12-29T11:55:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "and China are set to rise as a bill expanding chip export curbs on China comes into effect in January — but the overall impact of the legislation on bilateral ties would hinge on how effectively it is enforced. Andrew Nien-dzu Yang, secretary-general at the Taipei-based Chinese Council of Advanced Policy Studies, said that the chip control restrictions will \"for sure\" damage U.S.-China relations.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-29T12:15:58+08:00"
+    },
     {
       "id": "9fbac2a08442edc2f67c589d3e26028d6a6d5dbb0cdcfc3ae2bc8d00831a90b0",
       "source": "CNBC",
@@ -1567,36 +1600,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-17T19:05:13+08:00"
-    },
-    {
-      "id": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
-      "source": "CNBC",
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "publishedAtSgt": "2026-12-17T05:29:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Mehmet Oz, the Trump administration's top Medicare and Medicaid official, missed his ethics deadline to sell JPMorgan Chase shares by more than 15 months and sold Ohio hospital bonds the same day he announced $92 million in federal healthcare funding for the state, according to a newly released financial disclosure obtained by CNBC. It is unclear whether the funding affected the value of Oz's investment or whether he participated in selecting the recipients.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-17T05:51:02+08:00"
-    },
-    {
-      "id": "f93f170645d77c02ce5d390ff0f0533e56b0bd83f4a6f521461f62c1725d70dc",
-      "source": "CNBC",
-      "title": "Options Action: A massive trade just happened in Anthropic",
-      "publishedAtSgt": "2026-12-17T04:56:25+08:00",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "If there is one stock that has recently emerged as a tell on the AI complex, it's Anthropic. Shares of the AI giant extended recent gains on Wednesday, and options traders are betting on more good times ahead. That means the trader needs the AI leader to get to $150, or 15% higher, for the trade to work.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-17T05:51:02+08:00"
     }
   ]
 }
