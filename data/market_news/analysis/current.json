@@ -1,10 +1,73 @@
 {
-  "generatedAtSgt": "2026-12-29T05:11:12.790736+08:00",
+  "generatedAtSgt": "2026-12-29T12:31:41.358532+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 120,
+  "articleCount": 122,
   "analyses": [
+    {
+      "articleId": "497c8a3c7a95e4fda5b71232ab2b21a642d032b72f210fda904b7e383df6bffc",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "President Trump stated the U.S. has total control of the Strait of Hormuz and increased oil output amid ongoing attacks on commercial tankers in the vital shipping route, while Iran questions Washington's commitment to talks.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Middle East",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Transportation"
+      ],
+      "investorImpact": "Heightened tensions and attacks in the Strait of Hormuz create ongoing supply chain risks and volatility for global energy markets, directly impacting oil prices and shipping logistics.",
+      "reasoning": "Classified as GEOPOLITICAL because it covers U.S.-Iran tensions and military control over a critical global oil chokepoint, with high significance for energy markets and geopolitical risk monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "publishedAtSgt": "2026-12-29T11:59:33+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-29T12:15:58+08:00"
+    },
+    {
+      "articleId": "38b95a70039b30d56206eb965a2885bf10573cd335a08f1630a21e4aa4f5d8be",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Tensions between the U.S. and China are expected to increase as an expanded bill on chip export controls takes effect in January, testing their trade truce and potentially damaging bilateral relations depending on enforcement.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Taiwan"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Investors in technology and semiconductor sectors face regulatory headwinds and supply chain risks due to expanding U.S. export curbs on China.",
+      "reasoning": "Classified as GEOPOLITICAL due to the focus on U.S.-China trade relations and chip export legislation. Important for monitoring cross-border policy risks affecting technology sectors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "publishedAtSgt": "2026-12-29T11:55:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-29T12:15:58+08:00"
+    },
     {
       "articleId": "9fbac2a08442edc2f67c589d3e26028d6a6d5dbb0cdcfc3ae2bc8d00831a90b0",
       "relevant": true,
