@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "articleCount": 17,
+  "analyses": [
+    {
+      "articleId": "4c58bb213f80519e46b9741639e2ed7edfbe0bd2c720e81304e62c4b535fe1e1",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5%, marking its third and final hike of 2026 to counter persistent inflationary pressures, following a surprise rate hold by the Bank of England and similar actions by the Federal Reserve.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income",
+        "Currencies"
+      ],
+      "geographies": [
+        "Europe",
+        "United Kingdom",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Banking"
+      ],
+      "investorImpact": "Interest rate hikes by major central banks directly influence borrowing costs, currency valuations, and fixed income yields, requiring investors to reassess risk premiums and sector allocations in European and global markets.",
+      "reasoning": "Classified as ECONOMIC because it details monetary policy actions and central bank rate decisions. It is highly important and fund-monitoring relevant due to its broad implications for global asset pricing, foreign exchange markets, and macroeconomic growth.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "publishedAtSgt": "2026-12-17T23:09:51+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "articleId": "f8fae701f257962fd4a9af113425803d036aacd97bac1fee002b0741db2ff9cd",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Trump Account holders are expected to start receiving SpaceX shares next week, according to CEO Elon Musk, marking the first widespread stock distribution into the new investment accounts for children.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Aerospace",
+        "Defense",
+        "Technology"
+      ],
+      "investorImpact": "The distribution of SpaceX shares to Trump Accounts marks a novel precedent for government-facilitated equity distribution into youth investment vehicles, potentially drawing heightened retail and institutional attention to private aerospace valuation and public-private financial integration.",
+      "reasoning": "The article is classified under MARKET as it concerns the distribution and valuation impact of SpaceX shares entering a new retail-focused investment vehicle. Sentiment is POSITIVE due to the expansion of asset access, and importance is MEDIUM given its unique structural nature and high-profile company involvement.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+      "publishedAtSgt": "2026-12-17T22:25:44+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "articleId": "28ebcc5edfc7661f14400f5c05b9954dd7d5558da3da867403be9f5670ef2873",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Venture capital investment in property technology dropped sharply in 2026, though construction and energy infrastructure tech, driven by data centers, emerged as clear winners attracting significant capital.",
+      "assetClasses": [
+        "Venture Capital",
+        "Private Equity",
+        "Real Estate"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Technology",
+        "Construction",
+        "Energy Infrastructure"
+      ],
+      "investorImpact": "Investors should note the broader contraction in proptech funding contrasted with pockets of strong growth in construction tech and energy infrastructure related to data centers.",
+      "reasoning": "The article highlights shifting investment trends in the proptech sector for 2026, presenting a mixed picture of falling overall venture funding alongside specific bright spots in construction and energy infrastructure.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Proptech funding falls in 2026, but construction is a clear winner",
+      "publishedAtSgt": "2026-12-17T22:04:29+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "articleId": "29847e901e228a325edd85795ad79aa3d75189bf3c6b867fc721edad32a40895",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Up-and-coming cybersecurity companies are expected to gain an advantage in countering artificial intelligence-driven cyberattacks, potentially creating new industry leaders akin to established firms like CrowdStrike and Palo Alto Networks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Cybersecurity"
+      ],
+      "investorImpact": "Investors may find emerging growth opportunities in niche cybersecurity startups and firms developing advanced AI defense mechanisms, though established industry leaders may face increased competition.",
+      "reasoning": "The article is classified under TECHNOLOGY as it discusses sectoral shifts and emerging competitive advantages in cybersecurity driven by artificial intelligence. It is relevant for fund monitoring as it highlights potential investment themes and growth segments in technology equities.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "publishedAtSgt": "2026-12-17T21:51:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 81,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
+    },
+    {
+      "articleId": "3dc192166d343cf972b0abb0b2757958ffc73c70e5c42e6f2f536ca21cea331b",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Micron Technology led chip stocks higher, rising nearly 8% after Apple announced an $8.5 billion deal with the chipmaker to boost U.S. memory chip development. Global semiconductor stocks also rallied, while bank stocks ended a 12-day losing streak.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Europe"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "Financials"
+      ],
+      "investorImpact": "The significant Apple-Micron deal and broader semiconductor rally provide positive momentum for tech equities and signal strong demand in domestic chip manufacturing, while bank stocks showing stability after a lengthy losing streak offers a reassuring signal for financials.",
+      "reasoning": "Classified as MARKET due to direct coverage of stock price movements and corporate deals involving major publicly traded companies like Apple and Micron, driving high relevance and importance for equity market participants.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "publishedAtSgt": "2026-12-17T20:43:19+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
+    },
+    {
+      "articleId": "0c83293970ed9b426fe2c384ef36455912de7298fb284910cc972d706ef5c786",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Stellantis shares dropped to a fresh low, falling behind rival Renault in market value as intense competition from China and skepticism regarding its turnaround plan weigh heavily on the automaker.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Europe",
+        "China",
+        "Global"
+      ],
+      "sectors": [
+        "Automotive"
+      ],
+      "investorImpact": "Investors holding Stellantis face severe underperformance and heightened execution risk as the company struggles with restructuring and competitive pressures in the EV and broader automotive markets.",
+      "reasoning": "The article highlights significant market underperformance and valuation shifts within the European automotive sector, making it relevant for sector allocation and equity market monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+      "publishedAtSgt": "2026-12-17T19:40:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
+    },
+    {
+      "articleId": "ecc16744d9038cb8915f1b28ad643c138dde672b8bb38038cacfbf4aee9b7c6d",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Senate Banking chair Tim Scott questions Lutnick over whether the U.S. acted too slowly to prevent advanced Nvidia chips from reaching China, highlighting concerns regarding suspected chip diversion via Singapore-based firm Megaspeed and calling for stricter export license oversight.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "China",
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors"
+      ],
+      "investorImpact": "Heightened scrutiny on advanced semiconductor exports and potential tightening of Commerce Department licensing could negatively impact sales and supply chains for chipmakers exposed to Asian markets.",
+      "reasoning": "Classified as Geopolitical due to congressional inquiries into export controls and trade enforcement involving the U.S., China, and intermediary entities, with high importance given potential regulatory headwinds for the semiconductor sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "publishedAtSgt": "2026-12-17T18:57:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "articleId": "65f87d3edef95d51c8f2358d891b62136eb8bc621b6e2ea45a11d85a6c33b74d",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields rose on Thursday morning alongside rebounding stocks and climbing oil prices, with the 10-year note yield up 5 basis points to 4.943%, as investors await the upcoming core PCE price index.",
+      "assetClasses": [
+        "Fixed Income",
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Energy"
+      ],
+      "investorImpact": "Rising Treasury yields and changing borrowing costs impact fixed income portfolios, mortgage rates, and equity valuations as markets anticipate upcoming inflation data.",
+      "reasoning": "The article reports on broad market movements including Treasury yields, equities, and oil prices, which are essential for portfolio monitoring and macroeconomic tracking.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields rise as stocks recover and oil climbs",
+      "publishedAtSgt": "2026-12-17T17:59:56+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T19:05:14+08:00"
+    },
+    {
+      "articleId": "2439056f5e140d365bc40535dc391d7eab0b38e318475f6bf9128f66cca4af9e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "HIGH",
+      "summary": "Indian Prime Minister Narendra Modi finalized trade deals with the U.S., the European Union, and Canada, positioning India to significantly boost its exports, strengthen its currency, and leverage its status as the world's fastest-growing major economy.",
+      "assetClasses": [
+        "Equities",
+        "Currencies"
+      ],
+      "geographies": [
+        "India",
+        "United States",
+        "European Union",
+        "Canada"
+      ],
+      "sectors": [
+        "Trade",
+        "Exports",
+        "Manufacturing"
+      ],
+      "investorImpact": "The trade agreements significantly improve market access and tariff reductions for Indian exports, creating positive catalysts for Indian equities, manufacturing sectors, and currency strength while bolstering bilateral economic ties with Western nations.",
+      "reasoning": "The article details major multilateral trade agreements finalized by India with the US, EU, and Canada. This is classified as GEOPOLITICAL and POSITIVE due to its substantial macroeconomic implications for global trade and emerging market investments, warranting HIGH importance and fund monitoring relevance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "publishedAtSgt": "2026-12-17T16:56:23+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "articleId": "1df72f9c6f2b98eb21c9eb7f78f4e41cd7e4be417fecc27f257fb0af39be5618",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Papua New Guinea aims to nearly double its liquefied natural gas output to become a major energy supplier in the region, with ExxonMobil committing $14.5 billion to the Papua LNG project.",
+      "assetClasses": [
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "Papua New Guinea",
+        "Asia"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "The massive $14.5 billion investment highlights continued capital expenditure and growth in the regional liquefied natural gas sector, providing positive signals for energy equities and supply expansion into Asian markets.",
+      "reasoning": "Classified as GEOPOLITICAL due to national energy strategy and international supply development, with strong economic ties to energy sector investments.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "publishedAtSgt": "2026-12-17T16:01:06+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "articleId": "e9aec5a929d6fe73bd4c48637b1f500f4a5fec6fea86ba379fbdd8e7b155b242",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Singapore's non-oil domestic exports growth plunged sharply in November, missing expectations by a wide margin, raising concerns over global trade and the sustainability of the AI investment cycle supporting the city-state's GDP.",
+      "assetClasses": [
+        "Equities",
+        "Foreign Exchange"
+      ],
+      "geographies": [
+        "Singapore"
+      ],
+      "sectors": [
+        "Technology",
+        "Exports",
+        "Trade"
+      ],
+      "investorImpact": "The unexpected plunge in Singapore's non-oil exports highlights potential vulnerability in regional trade and signals growing risks regarding the sustainability of the global AI investment cycle, which could weigh on local equities and the Singapore dollar.",
+      "reasoning": "Classified as ECONOMIC because it reports critical macroeconomic export data for Singapore that missed expectations. It is relevant for fund monitoring as it provides insights into regional trade health and broader AI investment sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "publishedAtSgt": "2026-12-17T11:52:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "collectorCategory": "ECONOMIC",
+      "collectorRelevanceScore": 101,
+      "collectorRelevanceReason": "strong_economic_title",
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "articleId": "8ce98981e3b8cf61bbcf2222864fe23a03a25d1a54dbbaa634bebc45084e524b",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Amazon and Microsoft have joined a voluntary White House AI safety pact following approval from President Donald Trump, expanding the reach of the accord previously signed by other major technology companies.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "The participation of major players like Amazon and Microsoft in the voluntary AI safety pact signals alignment with potential regulatory frameworks, which may mitigate compliance risks and shape industry standards for AI development.",
+      "reasoning": "The article is classified under TECHNOLOGY as it involves major tech companies joining a regulatory safety pact. Sentiment is positive regarding the accord's expansion, and importance is medium due to its implications for tech policy and governance.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "publishedAtSgt": "2026-12-17T09:22:57+08:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "collectorCategory": "TECHNOLOGY",
+      "collectorRelevanceScore": 84,
+      "collectorRelevanceReason": "technology_business_or_infrastructure",
+      "collectedAtSgt": "2026-12-17T10:34:19+08:00"
+    },
+    {
+      "articleId": "4b1ac487ea1bfbb8e0994b7764f5f20f0ed2e994c797a40cb10617fe12284702",
+      "relevant": true,
+      "category": "ECONOMIC",
+      "sentiment": "NEUTRAL",
+      "importance": "HIGH",
+      "summary": "Europe's major central banks, including the Bank of England and the European Central Bank, are expected to follow the Federal Reserve with interest rate hikes due to elevated energy costs driving inflation.",
+      "assetClasses": [
+        "Fixed Income",
+        "Currencies",
+        "Equities"
+      ],
+      "geographies": [
+        "Europe",
+        "United Kingdom",
+        "Eurozone",
+        "United States"
+      ],
+      "sectors": [
+        "Financials",
+        "Energy"
+      ],
+      "investorImpact": "Interest rate hikes by major central banks impact borrowing costs, bond yields, currency valuations, and equity market valuations across Europe.",
+      "reasoning": "Classified as ECONOMIC because it focuses on central bank monetary policy decisions and inflation driven by energy costs. It is highly significant for fund monitoring due to its broad implications for global asset prices.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "publishedAtSgt": "2026-12-17T08:01:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 93,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T10:34:19+08:00"
+    },
+    {
+      "articleId": "916e985eec692b4a2bf56c561450f4a2af80f4c672da83e67b7072b4302f2a87",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "LOW",
+      "summary": "Jim Cramer views Starbucks as a buy amidst sliding shares, highlighting building business momentum while noting broader consumer discretionary trends related to Federal Reserve interest rate policy.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "Provides individual stock commentary for consumer discretionary equities, though broad macroeconomic factors like Federal Reserve interest rates remain the primary driver for sector performance.",
+      "reasoning": "The article discusses individual stock evaluation within the consumer discretionary sector tied to broader macroeconomic interest rate conditions, making it relevant for market monitoring but of low overall significance.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+      "publishedAtSgt": "2026-12-17T06:08:35+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
+    },
+    {
+      "articleId": "66a157e66477c579f985fb3870c36d58b17dadf1dab9c533ec562715cd8b7545",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Mehmet Oz, a top Medicare and Medicaid official in the Trump administration, missed an ethics deadline to sell JPMorgan Chase shares by over 15 months and sold Ohio hospital bonds on the exact day he announced $92 million in federal healthcare funding for Ohio.",
+      "assetClasses": [
+        "Equities",
+        "Fixed Income"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Financials"
+      ],
+      "investorImpact": "The disclosure of delayed ethics compliance and potentially conflicted trades by a high-ranking federal healthcare official increases scrutiny on regulatory actions and healthcare sector transparency, posing reputational and compliance risks for related entities.",
+      "reasoning": "The article highlights ethical and compliance concerns involving a high-profile healthcare administration official trading hospital bonds and missing disclosure deadlines, which carries regulatory and governance implications for investors monitoring the healthcare sector.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "publishedAtSgt": "2026-12-17T05:29:28+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T05:51:02+08:00"
+    },
+    {
+      "articleId": "f93f170645d77c02ce5d390ff0f0533e56b0bd83f4a6f521461f62c1725d70dc",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "Anthropic shares extended recent gains and options traders are making bullish bets expecting the AI leader's price to rise further.",
+      "assetClasses": [
+        "Equities",
+        "Options"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors can gauge broader sentiment and momentum in the artificial intelligence sector by tracking large trades and options activity in major AI firms like Anthropic.",
+      "reasoning": "Classified under TECHNOLOGY due to its focus on an AI leader and market sentiment. The sentiment is POSITIVE based on continued stock gains and bullish options activity, making it relevant for tech sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Options Action: A massive trade just happened in Anthropic",
+      "publishedAtSgt": "2026-12-17T04:56:25+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2026-12-17T05:51:02+08:00"
+    },
+    {
+      "articleId": "aaafd18d378cd902ee06de16b5e356df54f2c64d320aba7997f128a1e561c879",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Bank stocks have entered a bear market following a record losing streak driven by a flattening yield curve which hurts net interest income, alongside mounting cyber and structural disruption risks.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors with exposure to financial sector equities face significant downward pressure and structural headwinds from yield curve dynamics and rising cyber risks, prompting caution in bank underwriting.",
+      "reasoning": "The article details a major sector entering a bear market with clear fundamental drivers like yield curve flattening and structural risks, making it highly relevant for market and fund monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "publishedAtSgt": "2026-12-17T03:37:50+08:00",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-17T05:51:02+08:00"
+    }
+  ]
+}
