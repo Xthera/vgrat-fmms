@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-30T10:48:41+08:00",
+  "generatedAtSgt": "2026-12-30T20:00:22+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,38 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "fbc45e00c934ca0b55ce0350132097122c96bb92d0c8c9512099a127360d1095",
+      "source": "CNBC",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "publishedAtSgt": "2026-12-30T18:15:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields edged higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 2-year Treasury note yield, which is typically more sensitive to short-term Federal Reserve interest rate decisions, was unchanged at 4.8703%. Traders will be probing the minutes for insights into the central bank's rate trajectory, amid expectations for further hikes in 2027.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-30T20:00:22+08:00"
+    },
+    {
+      "id": "229b6156f037a4b1b361ea9399d62f203af68f9a307d3510618df598fc694634",
+      "source": "CNBC",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "publishedAtSgt": "2026-12-30T18:13:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The researchers say the private enjoyment and social signaling people get from owning these items — defined as their \"emotional yield\" — helps explain the gap. Art has had a difficult few years, Bailey said, but younger investors have supported the growth of collectible prints and \"entry-level\" — below $50,000 — paintings.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-30T20:00:22+08:00"
+    },
     {
       "id": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
       "source": "CNBC",
@@ -1562,39 +1594,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-12-18T02:30:53+08:00"
-    },
-    {
-      "id": "0c83293970ed9b426fe2c384ef36455912de7298fb284910cc972d706ef5c786",
-      "source": "CNBC",
-      "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-      "publishedAtSgt": "2026-12-17T19:40:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Auto giant Stellantis has fallen behind its French rival Renault in market value, as investors continue to question the Jeep maker's overhaul strategy to restore profitability. Shares in the company, which owns household names including Dodge, Fiat, Chrysler and Peugeot, are down more than 72% year-to-date, bringing its market value to about 7.5 billion euros ($8 billion), according to LSEG data. Renault, whose Paris-listed stock has fallen by nearly 25% in 2026, is worth around 8 billion euros.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
-    },
-    {
-      "id": "ecc16744d9038cb8915f1b28ad643c138dde672b8bb38038cacfbf4aee9b7c6d",
-      "source": "CNBC",
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "publishedAtSgt": "2026-12-17T18:57:12+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "10 hearing, a reversal Scott called \"troubling and potentially telling.\" Scott demanded that the Commerce Department preserve records related to Nvidia and Megaspeed, a Singapore-based company at the center of suspected chip diversion. They also called for independent, in-person checks of end users before Commerce issues new licenses for advanced AI chips and servers.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
     }
   ]
 }

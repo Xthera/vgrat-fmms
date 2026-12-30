@@ -5,6 +5,38 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "fbc45e00c934ca0b55ce0350132097122c96bb92d0c8c9512099a127360d1095",
+      "source": "CNBC",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "publishedAtSgt": "2026-12-30T18:15:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields edged higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 2-year Treasury note yield, which is typically more sensitive to short-term Federal Reserve interest rate decisions, was unchanged at 4.8703%. Traders will be probing the minutes for insights into the central bank's rate trajectory, amid expectations for further hikes in 2027.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-30T20:00:22+08:00"
+    },
+    {
+      "id": "229b6156f037a4b1b361ea9399d62f203af68f9a307d3510618df598fc694634",
+      "source": "CNBC",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "publishedAtSgt": "2026-12-30T18:13:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "category": "MARKET",
+      "relevanceScore": 92,
+      "relevanceReason": "strong_market_title",
+      "summary": "The researchers say the private enjoyment and social signaling people get from owning these items — defined as their \"emotional yield\" — helps explain the gap. Art has had a difficult few years, Bailey said, but younger investors have supported the growth of collectible prints and \"entry-level\" — below $50,000 — paintings.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-30T20:00:22+08:00"
+    },
+    {
       "id": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
       "source": "CNBC",
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
@@ -98,6 +130,6 @@
       "collectedAtSgt": "2026-12-30T04:52:32+08:00"
     }
   ],
-  "articleCount": 6,
-  "updatedAtSgt": "2026-12-30T10:48:41+08:00"
+  "articleCount": 8,
+  "updatedAtSgt": "2026-12-30T20:00:22+08:00"
 }
