@@ -1,10 +1,68 @@
 {
-  "generatedAtSgt": "2026-12-30T11:04:23.110034+08:00",
+  "generatedAtSgt": "2026-12-30T20:16:21.083507+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 110,
+  "articleCount": 112,
   "analyses": [
+    {
+      "articleId": "fbc45e00c934ca0b55ce0350132097122c96bb92d0c8c9512099a127360d1095",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "Treasury yields edged higher as investors awaited the Federal Reserve's December meeting minutes to gauge the likelihood of a January rate hike and future monetary policy trajectory.",
+      "assetClasses": [
+        "Fixed Income",
+        "Bonds"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "investorImpact": "Investors are closely monitoring Treasury yields and upcoming Fed minutes to position portfolios for potential short-term rate adjustments and broader fixed income trends.",
+      "reasoning": "The article directly addresses macroeconomic fixed income movements and central bank policy expectations, making it relevant for market monitoring without showing strong directional sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "publishedAtSgt": "2026-12-30T18:15:02+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T20:00:22+08:00"
+    },
+    {
+      "articleId": "229b6156f037a4b1b361ea9399d62f203af68f9a307d3510618df598fc694634",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "LOW",
+      "summary": "Luxury investments such as diamonds and wine are currently experiencing a downturn, yet intangible benefits like private enjoyment and social signaling, known as emotional yield, continue to sustain investor interest. Meanwhile, younger investors are supporting growth in collectible prints and entry-level art priced below $50,000.",
+      "assetClasses": [
+        "Alternatives",
+        "Collectibles",
+        "Art"
+      ],
+      "geographies": [],
+      "sectors": [
+        "Luxury Goods",
+        "Consumer Discretionary"
+      ],
+      "investorImpact": "While traditional luxury assets and art markets face a downturn, alternative investments like entry-level paintings and collectible prints show resilience driven by younger demographics and emotional utility, offering niche diversification opportunities.",
+      "reasoning": "The article is classified under MARKET sentiment as MIXED due to a downturn in traditional luxury assets offset by resilience in entry-level collectibles. Importance is LOW as this pertains to niche alternative investments with limited systemic impact on broader institutional fund portfolios. Fund monitoring relevance is set to false as it does not impact core liquid asset classes typically monitored by institutional funds.",
+      "fundMonitoringRelevant": false,
+      "source": "CNBC",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "publishedAtSgt": "2026-12-30T18:13:40+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 92,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T20:00:22+08:00"
+    },
     {
       "articleId": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
       "relevant": true,
