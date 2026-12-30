@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-30T04:52:35+08:00",
+  "generatedAtSgt": "2026-12-30T10:48:41+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,39 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
+      "source": "CNBC",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "publishedAtSgt": "2026-12-30T09:46:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Maybank's disclosure did not say whether AI played a role in its incident. Swiss private bank Syz Group outlined a 2027 scenario in which an AI-powered cyberattack takes a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity. At the bank's November earnings briefing, CEO Tan Su Shan said banks \"must fight AI with AI.\" Lior Div, CEO of AI security startup 7AI, separately told CNBC that AI has mainly increased the frequency of attacks.",
+      "feeds": [
+        "latest",
+        "technology",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-30T10:48:41+08:00"
+    },
+    {
+      "id": "17ce8a208aaab465251b6d762ca2e497c0d4a8aa0e4911f35a0434ba26d8b1a1",
+      "source": "CNBC",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "publishedAtSgt": "2026-12-30T07:59:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "While China's AI industry has strong long-term growth prospects, those advances have not necessarily translated into attractive investment opportunities at the individual company level. A two-speed economy China's stock market woes also reflect a deepening imbalance in the world's second-largest economy that's increasingly being propped up by exports.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-30T10:48:41+08:00"
+    },
     {
       "id": "c38506d81afff72e4d43733636b4f31bbb186cc2a25d14733580318502ee81ce",
       "source": "CNBC",
@@ -1559,38 +1592,6 @@
       "feeds": [
         "latest",
         "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T19:05:13+08:00"
-    },
-    {
-      "id": "65f87d3edef95d51c8f2358d891b62136eb8bc621b6e2ea45a11d85a6c33b74d",
-      "source": "CNBC",
-      "title": "Treasury yields rise as stocks recover and oil climbs",
-      "publishedAtSgt": "2026-12-17T17:59:56+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "Treasury yields continued to push higher on Thursday morning, as stocks rebounded and oil prices climbed. The yield on the 10-year note — the benchmark for mortgages, auto loans and credit card debt — was up 5 basis points, to 4.943%. Investors are looking ahead to next week's core Personal Consumption Expenditure price index, one of the Federal Reserve's preferred measures of underlying inflation, which is expected to show an increase of 0.3% for the month of November, according to Trading...",
-      "feeds": [
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-17T19:05:14+08:00"
-    },
-    {
-      "id": "2439056f5e140d365bc40535dc391d7eab0b38e318475f6bf9128f66cca4af9e",
-      "source": "CNBC",
-      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "publishedAtSgt": "2026-12-17T16:56:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada over the past few days, creating an opportunity for New Delhi to catapult exports and strengthen its currency. The world's fastest-growing major economy had finalized a deal with Canada eliminating or cutting tariff and non-tariff barriers on more than 95% of bilateral trade, and on Monday it concluded a long-pending interim trade agreement with Washington that offers Indian exports to the...",
-      "feeds": [
-        "latest",
-        "economy",
         "world"
       ],
       "collectedAtSgt": "2026-12-17T19:05:13+08:00"
