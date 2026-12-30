@@ -1,10 +1,69 @@
 {
-  "generatedAtSgt": "2026-12-30T05:08:35.204398+08:00",
+  "generatedAtSgt": "2026-12-30T11:04:23.110034+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 108,
+  "articleCount": 110,
   "analyses": [
+    {
+      "articleId": "b31b6a2c0e1347e4b61b0c36566ab5b49149af2087ecbcef9738de6831ea9db7",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEGATIVE",
+      "importance": "MEDIUM",
+      "summary": "Recent cyberattacks on Asian banks resulted in $20 million in unauthorized transfers, highlighting rising cybersecurity risks. Industry experts and bank executives warn that artificial intelligence is increasing attack frequencies and project potential severe scenarios by 2027, such as major payment system outages requiring emergency liquidity.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Asia",
+        "Switzerland"
+      ],
+      "sectors": [
+        "Financials",
+        "Technology"
+      ],
+      "investorImpact": "Investors in financial institutions must account for rising operational risks, potential compliance costs, and cybersecurity investments as banks increasingly deploy artificial intelligence to counter sophisticated threats.",
+      "reasoning": "Classified as TECHNOLOGY and NEGATIVE due to the focus on cyberattacks and unauthorized transfers driven by rising threats. It is relevant to fund monitoring because systemic cyber risks directly impact financial sector operational stability.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "publishedAtSgt": "2026-12-30T09:46:12+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T10:48:41+08:00"
+    },
+    {
+      "articleId": "17ce8a208aaab465251b6d762ca2e497c0d4a8aa0e4911f35a0434ba26d8b1a1",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "China's stock market is heading toward its worst year since 2022 amid a two-speed economy and structural imbalances reliant on exports, while strong long-term AI industry growth has yet to translate into attractive individual company investment opportunities.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "China"
+      ],
+      "sectors": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "investorImpact": "Investors with exposure to Chinese equities face ongoing volatility and poor market performance as structural imbalances persist, suggesting a need for caution despite long-term secular growth in AI.",
+      "reasoning": "Classified as MARKET due to its focus on China's stock market performance and economic imbalances. Sentiment is NEGATIVE given the market slump and worst-year trajectory since 2022. Importance is HIGH due to the size of the Chinese market and its impact on global portfolios.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "publishedAtSgt": "2026-12-30T07:59:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-30T10:48:41+08:00"
+    },
     {
       "articleId": "c38506d81afff72e4d43733636b4f31bbb186cc2a25d14733580318502ee81ce",
       "relevant": true,
