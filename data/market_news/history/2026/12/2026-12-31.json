@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
+      "source": "CNBC",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "publishedAtSgt": "2026-12-31T03:47:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "On platform Kalshi, speculators place just under one-in-three odds that the central bank will hike rates exactly two times in 2027. There's a 21% chance that the central bank hikes rates three times for a total of 75 basis points. Those contracts consider a rate increase of any magnitude at a given central bank meeting to be one hike alone.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:12+08:00"
+    },
+    {
+      "id": "f87f8d5fe590a6d63907c44c2d0d17d00dd0489029ce485778f28a450e66a26e",
+      "source": "CNBC",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "publishedAtSgt": "2026-12-31T03:43:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Federal Reserve officials at their last meeting voiced concern over the persistence of inflation and indicated additional interest rate hikes will be needed, with some suggesting more aggressive action could be necessary, according to minutes released Wednesday. Those policymakers said they had raised their estimate of neutral \"in response to strong investment demand and productivity growth and assessed that a higher policy rate would be needed to achieve a sufficiently restrictive policy...",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:11+08:00"
+    }
+  ],
+  "articleCount": 2,
+  "updatedAtSgt": "2026-12-31T04:19:12+08:00"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-30T20:00:22+08:00",
+  "generatedAtSgt": "2026-12-31T04:19:15+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,70 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
+      "source": "CNBC",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "publishedAtSgt": "2026-12-31T03:47:49+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "category": "MARKET",
+      "relevanceScore": 57,
+      "relevanceReason": "supporting_market_description",
+      "summary": "On platform Kalshi, speculators place just under one-in-three odds that the central bank will hike rates exactly two times in 2027. There's a 21% chance that the central bank hikes rates three times for a total of 75 basis points. Those contracts consider a rate increase of any magnitude at a given central bank meeting to be one hike alone.",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:12+08:00"
+    },
+    {
+      "id": "f87f8d5fe590a6d63907c44c2d0d17d00dd0489029ce485778f28a450e66a26e",
+      "source": "CNBC",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "publishedAtSgt": "2026-12-31T03:43:41+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Federal Reserve officials at their last meeting voiced concern over the persistence of inflation and indicated additional interest rate hikes will be needed, with some suggesting more aggressive action could be necessary, according to minutes released Wednesday. Those policymakers said they had raised their estimate of neutral \"in response to strong investment demand and productivity growth and assessed that a higher policy rate would be needed to achieve a sufficiently restrictive policy...",
+      "feeds": [
+        "latest",
+        "finance",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:11+08:00"
+    },
+    {
+      "id": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
+      "source": "CNBC",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "publishedAtSgt": "2026-12-30T21:48:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Vance champions the economic populism and professed foreign policy restraint of the Trump-era right, while Rubio's roots lie in the GOP's more traditional blend of free market economics and hawkish foreign policy. In March 2025, he became the first sitting vice president to chair the Republican National Committee's finance operation, a role he's used to expand his donor network beyond the Silicon Valley investors who helped launch his political career.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:15+08:00"
+    },
+    {
+      "id": "b0d0d0fbe810ea96ac2411e229200dccd31521163f447cc63ebb1f537ff0c95f",
+      "source": "CNBC",
+      "title": "Wall Street looks for clues on next rate hike",
+      "publishedAtSgt": "2026-12-30T19:43:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A report about the company that is providing funding for Oracle's chips provides an insight into the world of AI vendor financing. Happening now: Fed minutes Investors are eagerly anticipating the Federal Reserve's release of the minutes from its December policy meeting, where the central bank unanimously decided to raise its main policy rate by 25 basis points to 4%-4.25%.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:15+08:00"
+    },
     {
       "id": "fbc45e00c934ca0b55ce0350132097122c96bb92d0c8c9512099a127360d1095",
       "source": "CNBC",
@@ -1534,66 +1598,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-18T02:30:52+08:00"
-    },
-    {
-      "id": "f8fae701f257962fd4a9af113425803d036aacd97bac1fee002b0741db2ff9cd",
-      "source": "CNBC",
-      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-      "publishedAtSgt": "2026-12-17T22:25:44+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Trump Account holders are expected to start receiving SpaceX shares next week as part of a previous pledge, CEO Elon Musk said late Wednesday. \"Looks like @USTreasury will most likely distribute the shares on Tuesday,\" he wrote. This is the first widespread stock donation into the new investment accounts for kids.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
-    },
-    {
-      "id": "28ebcc5edfc7661f14400f5c05b9954dd7d5558da3da867403be9f5670ef2873",
-      "source": "CNBC",
-      "title": "Proptech funding falls in 2026, but construction is a clear winner",
-      "publishedAtSgt": "2026-12-17T22:04:29+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Property Play covers new and evolving opportunities for the real estate investor, from individuals to venture capitalists, private equity funds, family offices, institutional investors and large public companies. Venture capital investment in property technology fell sharply in 2026, but some strong themes emerged from the specific fundraising. With heavy focus on and investment in data centers this year, technology relating to energy infrastructure attracted significant capital.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
-    },
-    {
-      "id": "29847e901e228a325edd85795ad79aa3d75189bf3c6b867fc721edad32a40895",
-      "source": "CNBC",
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "publishedAtSgt": "2026-12-17T21:51:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks. \"We're going to see the new CrowdStrikes, the new Palo Altos come up down the line.\" Ramzan has more than 20 years of experience in the cybersecurity space — serving as chief technology officer at several firms including RSA Security. \"As technology proliferates, we'll see a world in which those niche areas become the more prominent critical security problems,\" Ramzan said.",
-      "feeds": [
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
-    },
-    {
-      "id": "3dc192166d343cf972b0abb0b2757958ffc73c70e5c42e6f2f536ca21cea331b",
-      "source": "CNBC",
-      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-      "publishedAtSgt": "2026-12-17T20:43:19+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Micron Technology led chip stocks higher on Wednesday, rising nearly 8% after Apple announced an $8.5 billion deal with the chipmaker to boost development of memory chips in the U.S. Global chip stocks also rallied with Be Semiconductor, ASM International, and STMicroelectronics all up over 4% in early European trade. Bank stocks ended Wednesday's trading session slightly higher after a 12-day losing streak.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:53+08:00"
     }
   ]
 }

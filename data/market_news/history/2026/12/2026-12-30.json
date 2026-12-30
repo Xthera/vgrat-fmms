@@ -5,6 +5,36 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
+      "source": "CNBC",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "publishedAtSgt": "2026-12-30T21:48:53+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Vance champions the economic populism and professed foreign policy restraint of the Trump-era right, while Rubio's roots lie in the GOP's more traditional blend of free market economics and hawkish foreign policy. In March 2025, he became the first sitting vice president to chair the Republican National Committee's finance operation, a role he's used to expand his donor network beyond the Silicon Valley investors who helped launch his political career.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:15+08:00"
+    },
+    {
+      "id": "b0d0d0fbe810ea96ac2411e229200dccd31521163f447cc63ebb1f537ff0c95f",
+      "source": "CNBC",
+      "title": "Wall Street looks for clues on next rate hike",
+      "publishedAtSgt": "2026-12-30T19:43:20+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "A report about the company that is providing funding for Oracle's chips provides an insight into the world of AI vendor financing. Happening now: Fed minutes Investors are eagerly anticipating the Federal Reserve's release of the minutes from its December policy meeting, where the central bank unanimously decided to raise its main policy rate by 25 basis points to 4%-4.25%.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T04:19:15+08:00"
+    },
+    {
       "id": "fbc45e00c934ca0b55ce0350132097122c96bb92d0c8c9512099a127360d1095",
       "source": "CNBC",
       "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
@@ -130,6 +160,6 @@
       "collectedAtSgt": "2026-12-30T04:52:32+08:00"
     }
   ],
-  "articleCount": 8,
-  "updatedAtSgt": "2026-12-30T20:00:22+08:00"
+  "articleCount": 10,
+  "updatedAtSgt": "2026-12-31T04:19:15+08:00"
 }
