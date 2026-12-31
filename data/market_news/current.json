@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-31T20:30:28+08:00",
+  "generatedAtSgt": "2027-01-01T04:36:41+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,52 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "530d9126f18bc1ba488188b463f479a047df056da503e9972f9dc3e96cb2fe7a",
+      "source": "CNBC",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "publishedAtSgt": "2027-01-01T03:29:07+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The biggest problems for stocks on Thursday are the oil and bond markets, following reports that President Donald Trump is considering a new round of attacks on Iran. With traders considering the prospect of higher oil and stickier inflation, bonds are selling off, putting upward pressure on yields. Not helping inflation worries is the Trump administration's imposition of a 15% tariff on refined copper, which is used to make common products like wire and pipe.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2027-01-01T04:36:39+08:00"
+    },
+    {
+      "id": "001b53a59e13e0859d99152249ba34b8d6379fbbce38b95713405eff3f6951f9",
+      "source": "CNBC",
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "publishedAtSgt": "2027-01-01T03:21:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs. buyers \"raced to snap up available stock before the new tariffs come into effect,\" said Dan Coatsworth, head of markets at AJ Bell.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2027-01-01T04:36:38+08:00"
+    },
+    {
+      "id": "24de6896e53ebad75c22d79786e9915461c3c4a84ce979225632d7985089fb30",
+      "source": "CNBC",
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "publishedAtSgt": "2027-01-01T01:02:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Here we go: What happens with Iran, the Strait of Hormuz and Houthi attacks on ships, oil and energy infrastructure will determine a large chunk of where oil prices go in 2027. While the human toll is always the most important, energy investors need to also watch the refined products market. If you're thinking of making a play in the space, here's a stock screener of some of the renewable and 'new energy' stocks with the most upside to the median price target of analysts.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2027-01-01T04:36:38+08:00"
+    },
     {
       "id": "a0945ebd9cec00a9b499afd16a19148805548269b44ca43b94b04ce3400820e0",
       "source": "CNBC",
@@ -1544,56 +1590,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-18T06:54:22+08:00"
-    },
-    {
-      "id": "d2cfac21e7f08f0f96ade367e868523ff50072efd300f8b7f37ec0d318e1f5e4",
-      "source": "CNBC",
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "publishedAtSgt": "2026-12-18T02:13:56+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "OpenAI is hiring for an investor relations role that will be dedicated to retail investors, a fresh look into how the artificial intelligence lab is thinking about its potential IPO and future life as a public company. The new hire will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy,\" according to the job posting.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
-    },
-    {
-      "id": "d128aeb009ce3b6f2484f3abab4120a419d87ed24ac2014194584d7e69eacf49",
-      "source": "CNBC",
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "publishedAtSgt": "2026-12-18T01:08:07+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "DETROIT — Stellantis on Thursday contested \"press reports and market speculation\" about a potential capital raise and deferrals of payments to suppliers amid a major decline in shares of the transatlantic automaker. The company said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\" The statement follows shares of the company trading at all-time lows this week as investor confidence wanes about the automaker's ability to execute CEO Antonio Filosa's...",
-      "feeds": [
-        "latest",
-        "business",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:46+08:00"
-    },
-    {
-      "id": "f7e5d8a1936517caddbcc274807d2f835b6db8e940152ad6b09f9b0967867a37",
-      "source": "CNBC",
-      "title": "Nike is set to report earnings after the bell. Here's what to expect",
-      "publishedAtSgt": "2026-12-18T01:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Nike is set to report its fiscal second-quarter earnings on Thursday as the sneaker retailer tries to prove to investors that it's rightsizing its business. As part of that strategy, dubbed Pace, Nike said it was opening a new global campus in India, betting big on the region as its next major growth opportunity.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
     }
   ]
 }

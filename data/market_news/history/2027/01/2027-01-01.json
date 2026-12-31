@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "530d9126f18bc1ba488188b463f479a047df056da503e9972f9dc3e96cb2fe7a",
+      "source": "CNBC",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "publishedAtSgt": "2027-01-01T03:29:07+08:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "The biggest problems for stocks on Thursday are the oil and bond markets, following reports that President Donald Trump is considering a new round of attacks on Iran. With traders considering the prospect of higher oil and stickier inflation, bonds are selling off, putting upward pressure on yields. Not helping inflation worries is the Trump administration's imposition of a 15% tariff on refined copper, which is used to make common products like wire and pipe.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2027-01-01T04:36:39+08:00"
+    },
+    {
+      "id": "001b53a59e13e0859d99152249ba34b8d6379fbbce38b95713405eff3f6951f9",
+      "source": "CNBC",
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "publishedAtSgt": "2027-01-01T03:21:31+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs. buyers \"raced to snap up available stock before the new tariffs come into effect,\" said Dan Coatsworth, head of markets at AJ Bell.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2027-01-01T04:36:38+08:00"
+    },
+    {
+      "id": "24de6896e53ebad75c22d79786e9915461c3c4a84ce979225632d7985089fb30",
+      "source": "CNBC",
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "publishedAtSgt": "2027-01-01T01:02:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "Here we go: What happens with Iran, the Strait of Hormuz and Houthi attacks on ships, oil and energy infrastructure will determine a large chunk of where oil prices go in 2027. While the human toll is always the most important, energy investors need to also watch the refined products market. If you're thinking of making a play in the space, here's a stock screener of some of the renewable and 'new energy' stocks with the most upside to the median price target of analysts.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2027-01-01T04:36:38+08:00"
+    }
+  ],
+  "articleCount": 3,
+  "updatedAtSgt": "2027-01-01T04:36:39+08:00"
+}
