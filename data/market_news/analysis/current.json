@@ -1,10 +1,103 @@
 {
-  "generatedAtSgt": "2026-12-31T11:06:30.737810+08:00",
+  "generatedAtSgt": "2026-12-31T20:46:15.935967+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 99,
+  "articleCount": 103,
   "analyses": [
+    {
+      "articleId": "a0945ebd9cec00a9b499afd16a19148805548269b44ca43b94b04ce3400820e0",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "Oil prices jumped 5.9% to $89.31 per barrel following a report that President Donald Trump is considering major new strikes on Iran, contributing to significant annual gains for crude.",
+      "assetClasses": [
+        "Commodities",
+        "Energy"
+      ],
+      "geographies": [
+        "Iran",
+        "United States"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and Gas"
+      ],
+      "investorImpact": "Sharp increases in oil prices driven by geopolitical tensions can elevate inflationary pressures and impact broader equity market sentiment, while directly benefiting energy sector equities.",
+      "reasoning": "The article details a major geopolitical event with immediate supply and price repercussions in the global crude market, making it highly relevant for macro and energy sector monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "publishedAtSgt": "2026-12-31T18:34:24+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T20:30:27+08:00"
+    },
+    {
+      "articleId": "c10d844a243710e9933911b1c8658599f5c70f687558eceea1db759e9a81b7ce",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "The 10-year Treasury yield jumped above 5.1% and short-term yields rose as oil prices rallied following a report that the White House is considering fresh strikes on Iran, compounding concerns over further interest rate hikes in 2027.",
+      "assetClasses": [
+        "Fixed Income",
+        "Commodities",
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "Iran"
+      ],
+      "sectors": [
+        "Energy",
+        "Financials"
+      ],
+      "investorImpact": "Rising Treasury yields and surging oil prices driven by geopolitical tensions increase borrowing costs and pressure equity valuations, signaling heightened volatility for multi-asset portfolios.",
+      "reasoning": "Classified as MARKET due to the direct impact on Treasury yields and oil prices. Sentiment is NEGATIVE due to rising yields and geopolitical risks. Importance is HIGH because a 10-year Treasury yield above 5.1% alongside geopolitical conflict significantly affects broader financial markets and investor sentiment.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "publishedAtSgt": "2026-12-31T16:59:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T20:30:28+08:00"
+    },
+    {
+      "articleId": "393519c655853921cd781cf3c2b0dec545dddf93477ea4779faa52c52b8efd75",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "MIXED",
+      "importance": "MEDIUM",
+      "summary": "Pharma stocks face a testing year in 2027 due to cheaper GLP-1s, cancer trials, and patent cliffs, leading analysts to expect more selective investor behavior after a crowded 2026.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "Global",
+        "Europe"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "investorImpact": "Investors in pharmaceutical stocks will need to be increasingly selective due to pricing pressures from cheaper GLP-1 drugs, patent expirations, and clinical trial outcomes.",
+      "reasoning": "The article discusses market trends, valuation pressures, and growth drivers for the pharmaceutical sector, making it relevant for sector-specific investment monitoring.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "publishedAtSgt": "2026-12-31T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T20:30:27+08:00"
+    },
     {
       "articleId": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
       "relevant": true,
@@ -64,6 +157,36 @@
       "collectorRelevanceScore": 91,
       "collectorRelevanceReason": "strong_market_title",
       "collectedAtSgt": "2026-12-31T04:19:11+08:00"
+    },
+    {
+      "articleId": "bea986e160214c893ec0ddad75a8dd5c99a7b1112ea08840d7dece680af1a3ef",
+      "relevant": true,
+      "category": "MARKET",
+      "sentiment": "POSITIVE",
+      "importance": "MEDIUM",
+      "summary": "An outlook on commercial real estate for 2027 highlights potential opportunities for REITs due to further repricing of tech and AI stocks, a narrowing of public-private valuation gaps, strong operating performance, and historical trends of rebounding after interest rate increases, alongside expected continued economic expansion driven partly by AI-related investment.",
+      "assetClasses": [
+        "Real Estate",
+        "Equities"
+      ],
+      "geographies": [
+        "Global"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Technology"
+      ],
+      "investorImpact": "Investors can use this outlook to evaluate opportunities in real estate investment trusts (REITs) and commercial real estate as public-private valuation gaps narrow and interest rate impacts normalize.",
+      "reasoning": "The article discusses commercial real estate market outlooks, valuation gaps, and REIT performance for 2027, making it relevant for market monitoring and investment strategy.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "publishedAtSgt": "2026-12-31T00:02:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2026-12-31T20:30:28+08:00"
     },
     {
       "articleId": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
