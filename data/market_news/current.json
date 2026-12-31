@@ -1,5 +1,5 @@
 {
-  "generatedAtSgt": "2026-12-31T10:50:56+08:00",
+  "generatedAtSgt": "2026-12-31T20:30:28+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
@@ -7,6 +7,53 @@
   "source": "CNBC",
   "articleCount": 100,
   "articles": [
+    {
+      "id": "a0945ebd9cec00a9b499afd16a19148805548269b44ca43b94b04ce3400820e0",
+      "source": "CNBC",
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "publishedAtSgt": "2026-12-31T18:34:24+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oil prices jumped on Thursday, after the New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran. Front-month Brent crude oil futures, the global benchmark, added 5.9% to trade at $89.31 per barrel by 5:30 a.m. \"may go offensive and just finish it all up.\" Oil prices have cooled drastically from their 2026 highs — which saw both Brent and WTI futures trade well above $100 — but have still notched huge gains over the course of the year as blockades...",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T20:30:27+08:00"
+    },
+    {
+      "id": "c10d844a243710e9933911b1c8658599f5c70f687558eceea1db759e9a81b7ce",
+      "source": "CNBC",
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "publishedAtSgt": "2026-12-31T16:59:05+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Treasury yields surged early Thursday, as oil prices rose sharply following a New York Times report that the White House is considering fresh strikes on Iran. Short-term Treasury yields, which eased on Wednesday after minutes from the Federal Reserve's December meeting confirmed investor expectations for more interest rate hikes in 2027, also rose on Thursday.",
+      "feeds": [
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T20:30:28+08:00"
+    },
+    {
+      "id": "393519c655853921cd781cf3c2b0dec545dddf93477ea4779faa52c52b8efd75",
+      "source": "CNBC",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "publishedAtSgt": "2026-12-31T14:00:01+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from. Where analysts are placing bets Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2026-12-31T20:30:27+08:00"
+    },
     {
       "id": "94cc7feaeca3310a3c2fc475b47aa5cab9659f516d7503a58111f2c9a1b026bf",
       "source": "CNBC",
@@ -40,6 +87,21 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-31T04:19:11+08:00"
+    },
+    {
+      "id": "bea986e160214c893ec0ddad75a8dd5c99a7b1112ea08840d7dece680af1a3ef",
+      "source": "CNBC",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "publishedAtSgt": "2026-12-31T00:02:34+08:00",
+      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "\"Further repricing of tech and AI stocks and a narrowing of the public-private real estate valuation gap could favor REITs next year, particularly given their strong operating performance and balance sheets,\" according to the forecast, which notes that REITs have historically rebounded following sharp increases in interest rates. \"We expect the economy to continue expanding in 2027, with AI-related investment providing an important source of growth.",
+      "feeds": [
+        "latest"
+      ],
+      "collectedAtSgt": "2026-12-31T20:30:28+08:00"
     },
     {
       "id": "76484c67b81a340e31233e3feb657dc1ee9d5157516dd49de8baa424904dd047",
@@ -1532,72 +1594,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-18T02:30:45+08:00"
-    },
-    {
-      "id": "630eb07c61ba053554341bfa2fe9a28b2cdc565ebab7a1525ac367009cb9e138",
-      "source": "CNBC",
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "publishedAtSgt": "2026-12-18T00:27:31+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Chicago Federal Reserve President Austan Goolsbee warned Thursday that inflationary pressures from artificial intelligence are becoming embedded in the U.S. In a CNBC interview, the policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane, the inflation picture is \"transitioning into something like overheating, demand-driven inflation coming from AI data center buildout.\" \"That's much more dangerous historically because once you get...",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
-    },
-    {
-      "id": "cc755d0b245e7c170d8f5e04929e3f1aa2351dcb0ef31cbf54b6a42a29c81b6d",
-      "source": "CNBC",
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "publishedAtSgt": "2026-12-18T00:17:21+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "category": "TECHNOLOGY",
-      "relevanceScore": 81,
-      "relevanceReason": "technology_business_or_infrastructure",
-      "summary": "Charles Schwab's Thinkorswim trading platform remained disrupted for a second consecutive day on Thursday, leaving investors with unanswered questions about what caused the failure. The incident comes as concerns about cybersecurity and operational resilience across the financial services industry are escalating, following a spate of outages over the past month that have disrupted bank transactions, air travel and access to 401(k) accounts.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:44+08:00"
-    },
-    {
-      "id": "8d2781fb31411ce0911e96a448c2260eaa818a2f6197bd51c08473e73b5bffe3",
-      "source": "CNBC",
-      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-      "publishedAtSgt": "2026-12-18T00:04:38+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Crude oil prices jumped Thursday as Iran escalated attacks on tankers in the Middle East over the past 24 hours. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to incident reports from the United Kingdom Maritime Trade Operations Centre. Security analysts have warned that Iran is likely to escalate its attacks on shipping in the region as the regime runs out of oil revenue due to the U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:45+08:00"
-    },
-    {
-      "id": "4c58bb213f80519e46b9741639e2ed7edfbe0bd2c720e81304e62c4b535fe1e1",
-      "source": "CNBC",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "publishedAtSgt": "2026-12-17T23:09:51+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "category": "MARKET",
-      "relevanceScore": 93,
-      "relevanceReason": "strong_market_title",
-      "summary": "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.\" The ECB's staff projections estimated economic growth at 1.1% in 2026, followed by a rate of 1.4% for each of the next three...",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T02:30:52+08:00"
     }
   ]
 }
