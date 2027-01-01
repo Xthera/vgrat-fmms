@@ -1,10 +1,42 @@
 {
-  "generatedAtSgt": "2027-01-01T04:52:44.305411+08:00",
+  "generatedAtSgt": "2027-01-01T11:09:33.141584+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 87,
+  "articleCount": 88,
   "analyses": [
+    {
+      "articleId": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
+      "relevant": true,
+      "category": "GEOPOLITICAL",
+      "sentiment": "NEGATIVE",
+      "importance": "HIGH",
+      "summary": "U.S. President Trump has increased tariffs on Canadian autos to 35%, prompting Canadian Prime Minister Mark Carney to condemn the action as entirely unjustified and a violation of trilateral trade agreements amidst ongoing trade tensions.",
+      "assetClasses": [
+        "Equities",
+        "Commodities"
+      ],
+      "geographies": [
+        "United States",
+        "Canada",
+        "Mexico"
+      ],
+      "sectors": [
+        "Automotive",
+        "Manufacturing"
+      ],
+      "investorImpact": "The tariff hike directly impacts the automotive sector, supply chains, and cross-border trade between the U.S., Canada, and Mexico, creating potential cost pressures and negative sentiment for auto manufacturers and related suppliers.",
+      "reasoning": "The article details a major geopolitical and trade policy action affecting North American trade relations and the automotive industry, which carries significant economic and sector-specific implications for investors.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "publishedAtSgt": "2027-01-01T07:22:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "collectorCategory": "GEOPOLITICAL",
+      "collectorRelevanceScore": 71,
+      "collectorRelevanceReason": "geopolitical_with_direct_economic_impact",
+      "collectedAtSgt": "2027-01-01T10:53:53+08:00"
+    },
     {
       "articleId": "530d9126f18bc1ba488188b463f479a047df056da503e9972f9dc3e96cb2fe7a",
       "relevant": true,
