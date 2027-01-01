@@ -1,10 +1,39 @@
 {
-  "generatedAtSgt": "2027-01-01T11:09:33.141584+08:00",
+  "generatedAtSgt": "2027-01-01T21:13:41.273610+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
-  "articleCount": 88,
+  "articleCount": 89,
   "analyses": [
+    {
+      "articleId": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
+      "relevant": true,
+      "category": "TECHNOLOGY",
+      "sentiment": "NEUTRAL",
+      "importance": "MEDIUM",
+      "summary": "New York State's RAISE Act goes into effect, establishing stringent AI safety incident reporting requirements that force major AI model developers to report critical safety incidents to DIGIT within 72 hours.",
+      "assetClasses": [
+        "Equities"
+      ],
+      "geographies": [
+        "United States",
+        "New York"
+      ],
+      "sectors": [
+        "Technology"
+      ],
+      "investorImpact": "Major AI developers face increased regulatory compliance burdens and shorter incident reporting timelines, which could impact operational strategies and risk management costs.",
+      "reasoning": "Classified under TECHNOLOGY as it covers a new AI regulation and safety reporting law impacting major AI companies. Important due to stricter compliance requirements compared to other jurisdictions.",
+      "fundMonitoringRelevant": true,
+      "source": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "publishedAtSgt": "2027-01-01T19:00:01+08:00",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "collectorCategory": "MARKET",
+      "collectorRelevanceScore": 91,
+      "collectorRelevanceReason": "strong_market_title",
+      "collectedAtSgt": "2027-01-01T20:58:03+08:00"
+    },
     {
       "articleId": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
       "relevant": true,
