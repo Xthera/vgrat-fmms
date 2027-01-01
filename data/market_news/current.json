@@ -1,11 +1,11 @@
 {
-  "generatedAtSgt": "2027-01-01T20:58:03+08:00",
+  "generatedAtSgt": "2027-01-02T04:55:43+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
   "maxArticles": 100,
   "source": "CNBC",
-  "articleCount": 92,
+  "articleCount": 84,
   "articles": [
     {
       "id": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
@@ -1339,129 +1339,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-19T09:25:23+08:00"
-    },
-    {
-      "id": "98691bb18d9804ed250e8b363861778506c3cbf9b671d642cf7c8ddcd4df739f",
-      "source": "CNBC",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "publishedAtSgt": "2026-12-19T03:54:20+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "New York Federal Reserve President John Williams said Friday that artificial intelligence is creating demand in the economy that is driving up prices and likely will require higher interest rates. National Economic Council Director Kevin Hassett, preceding Williams on CNBC, suggested that Federal Open Market Committee members \"might be overplaying their hand\" by thinking about interest rates \"in an old-fashioned Phillips curve kind of way.\" The Phillips curve generally asserts an inverse...",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
-    },
-    {
-      "id": "670a505c7862a8cba481c79c53953ad50ed98bd246ae73e5aa795d52d47d39c7",
-      "source": "CNBC",
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "publishedAtSgt": "2026-12-19T03:31:31+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Earlier, we picked up some more Bank of New York shares. The announcement is expected to come after the close, with shares of the AI lab added before Monday's open. (See here for a full list of the stocks in Jim Cramer's Charitable Trust.) As a subscriber to the CNBC Investing Club with Jim Cramer, you will receive a trade alert before Jim makes a trade.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
-    },
-    {
-      "id": "097d8d4a716acf48bb1e41bd0e2ce029ec7d8630927e5ff47920fa192a9afaed",
-      "source": "CNBC",
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "publishedAtSgt": "2026-12-19T03:01:45+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 52,
-      "relevanceReason": "supporting_geopolitical_economic_description",
-      "summary": "A federal lawsuit filed Friday seeks to reverse President Donald Trump's August executive order changing the name of Lake Ontario to \"Lake America\" amid a trade war with Canada. \"The President has no authority to unilaterally rename geographic features on a whim, out of pique, for personal convenience, or as a tool in a trade war,\" the plaintiffs said in the suit in U.S.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
-    },
-    {
-      "id": "1c14c822ae22981891d02389b904dd316522e2c437dc0bef3a807ed79f6d855a",
-      "source": "CNBC",
-      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "publishedAtSgt": "2026-12-19T02:15:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "As ever, investors have plenty to worry about. Hot inflation, rising rates, and heavy consumer, corporate, and government debt loads, in combination, are indeed worrisome. Think of it this way: if an economic contraction does arrive, much of the valuation compression and credit anxiety is already reflected in share prices, muting the incremental downside.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
-    },
-    {
-      "id": "dc83e3eb5473623a5e49a4948ee127e16ed31382b2bca98d19eb10fc0d73e9d4",
-      "source": "CNBC",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "publishedAtSgt": "2026-12-19T01:11:02+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "The central bank's \"dot plot,\" a grid of individual officials' expectations for the future path of rates, routinely draws microscopic examination on Wall Street and beyond. Since taking office in May, Warsh has declined to submit forecasts for the Summary of Economic Projections, the Fed's collection of predictions that includes the interest rate dots as well as outlooks for gross domestic product, inflation and the unemployment rate.",
-      "feeds": [
-        "latest",
-        "finance"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:13+08:00"
-    },
-    {
-      "id": "56ce3c0dd5fb92bbb788eb67cd8dfb13d6eaee4cd1308a03c5f46c960814c1b4",
-      "source": "CNBC",
-      "title": "Family offices butt heads as they try to boost headcount",
-      "publishedAtSgt": "2026-12-18T23:54:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-      "category": "MARKET",
-      "relevanceScore": 57,
-      "relevanceReason": "supporting_market_description",
-      "summary": "A version of this article appeared in CNBC's Inside Wealth newsletter, a weekly guide to the high-net-worth investor and consumer. As traditional finance firms turn to artificial intelligence and cut tens of thousands of human jobs, 45% of family offices intend to add staff in 2027 and beyond, according to a new report by Botoff Consulting, a compensation and advisory firm.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:19+08:00"
-    },
-    {
-      "id": "a344c614d57cfc3b8b54d51c66b64dec105ed502d669b55e4fd9a9530d56254d",
-      "source": "CNBC",
-      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-      "publishedAtSgt": "2026-12-18T22:32:46+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 71,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Copper, the metals market's version of the AI trade, faces strong headwinds into 2027, but many investors remain bullish on its long-term prospects. AI buildout stall, chip export controls The AI sentiment swing is another factor weighing on copper. Some investors trade copper futures, while others gain exposure through ETFs or related equities.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T04:38:19+08:00"
-    },
-    {
-      "id": "1dc2ed02a757c0559b97dcca124cfb9eb0e8729672599d635c27f27d73fd9ace",
-      "source": "CNBC",
-      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "publishedAtSgt": "2026-12-18T21:39:23+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Frontier algorithm company Anthropic is slated to get the nod to join the Nasdaq-100 after the bell on Friday, marking the latest fast-tracked index inclusion for the new wave of AI mega-cap stocks. The shares have likely gotten a boost lately as investors anticipate the entry into the widely popular Invesco QQQ Trust tracking the index, but that demand may continue when it sees an estimated $18.7 billion of inflows from ETF investors, according to JPMorgan.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
     }
   ]
 }
