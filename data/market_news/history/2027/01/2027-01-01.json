@@ -5,6 +5,21 @@
   "source": "CNBC",
   "articles": [
     {
+      "id": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
+      "source": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "publishedAtSgt": "2027-01-01T19:00:01+08:00",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday. One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers. The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2027-01-01T20:58:03+08:00"
+    },
+    {
       "id": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
       "source": "CNBC",
       "title": "Trump hikes Canada auto tariffs to 35%",
@@ -67,6 +82,6 @@
       "collectedAtSgt": "2027-01-01T04:36:38+08:00"
     }
   ],
-  "articleCount": 4,
-  "updatedAtSgt": "2027-01-01T10:53:53+08:00"
+  "articleCount": 5,
+  "updatedAtSgt": "2027-01-01T20:58:03+08:00"
 }

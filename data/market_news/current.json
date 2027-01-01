@@ -1,12 +1,27 @@
 {
-  "generatedAtSgt": "2027-01-01T10:53:53+08:00",
+  "generatedAtSgt": "2027-01-01T20:58:03+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
   "maxArticles": 100,
   "source": "CNBC",
-  "articleCount": 96,
+  "articleCount": 92,
   "articles": [
+    {
+      "id": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
+      "source": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "publishedAtSgt": "2027-01-01T19:00:01+08:00",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday. One of the most stringent AI safety laws in the country to date, it places new safety incident reporting requirements on major AI model developers. The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
+      "feeds": [
+        "technology"
+      ],
+      "collectedAtSgt": "2027-01-01T20:58:03+08:00"
+    },
     {
       "id": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
       "source": "CNBC",
@@ -1447,87 +1462,6 @@
         "latest"
       ],
       "collectedAtSgt": "2026-12-18T22:03:29+08:00"
-    },
-    {
-      "id": "5bfb59a660fac3c013de6409ccc9e6262673f63b559badc31d8581af2f3529cf",
-      "source": "CNBC",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "publishedAtSgt": "2026-12-18T20:56:43+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "category": "GEOPOLITICAL",
-      "relevanceScore": 72,
-      "relevanceReason": "geopolitical_with_direct_economic_impact",
-      "summary": "Oil prices were slightly lower on Friday but remained on course to notch weekly gains of more than 5%, after several attacks on tankers renewed concerns about supply disruptions in the Persian Gulf. Iran hit at least eight oil tankers in incidents across the Middle East over a 24-hour period, Reuters reported Thursday, citing maritime security sources, reflecting the largest number of strikes in a single day since the U.S.-Israeli war with Tehran began on Feb.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
-    },
-    {
-      "id": "fbaca095393c0ffe91c729b6d9a09b0a66229df0162d957d64d307ca26955f0c",
-      "source": "CNBC",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "publishedAtSgt": "2026-12-18T20:00:01+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "While coach has gotten smaller, airlines have grown business class and premium economy sections as more flyers are shelling out for seats that carriers used to give away through free upgrades for frequent flyers. Airlines have hiked fares nearly 30% year over year, according to the latest inflation data for November, which hasn't fully covered skyrocketing fuel prices from the Iran war and other costs. of $1,258, based on data from the Federal Reserve Bank of St.",
-      "feeds": [
-        "latest",
-        "business",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
-    },
-    {
-      "id": "1b5cdd59e723967b21fffd1fb589e2de668a955fb6c3184cb79052b7ba38421b",
-      "source": "CNBC",
-      "title": "Micron earnings test tech-fueled stock market rally",
-      "publishedAtSgt": "2026-12-18T19:14:04+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "Renewed optimism on AI-exposed stocks has led the Philly semiconductor index 15.16% over the last two sessions — its best two-day run since 2002, according to analysts at Deutsche Bank. - The AI trade in 2027: \"Despite concerns regarding the sustainability of AI infrastructure spending, management teams have seen no changes in customer demand and remain optimistic about sustained AI-driven investment across memory, leading-edge nodes, advanced packaging, and AI PCBs, alongside continued...",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-18T22:03:29+08:00"
-    },
-    {
-      "id": "325940ea9603ca6984b57a50f70181802fe37a14ec7bf64f19217dd8703c53ea",
-      "source": "CNBC",
-      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "publishedAtSgt": "2026-12-18T14:19:28+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "South Korea's central bank is staring at a historic strike, as its potential relocation outside Seoul draws a sharp backlash from its staff. The Bank of Korea has never seen a strike since it was set up in 1950, with the possibility of a move drawing resistance from employees including its governor over concerns about the central bank's independence and South Korea's international credibility.",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
-    },
-    {
-      "id": "5c62da6aa754165ba58d7b88a85f80b9ba64f98a38a94a5d7f227b85f4feb737",
-      "source": "CNBC",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "publishedAtSgt": "2026-12-18T11:58:03+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.",
-      "feeds": [
-        "latest",
-        "economy",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
     }
   ]
 }
