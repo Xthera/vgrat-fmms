@@ -1,12 +1,28 @@
 {
-  "generatedAtSgt": "2027-01-01T04:36:41+08:00",
+  "generatedAtSgt": "2027-01-01T10:53:53+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
   "maxArticles": 100,
   "source": "CNBC",
-  "articleCount": 100,
+  "articleCount": 96,
   "articles": [
+    {
+      "id": "7027b1adbf7dff1dfd5ab17c3a34865adf99ea46def48e22b7b008150631c25e",
+      "source": "CNBC",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "publishedAtSgt": "2027-01-01T07:22:08+08:00",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "category": "GEOPOLITICAL",
+      "relevanceScore": 71,
+      "relevanceReason": "geopolitical_with_direct_economic_impact",
+      "summary": "While the tariff hike may further strain trade tensions between the U.S. Prime Minister Mark Carney, in a statement later Thursday, called Trump's tariff actions \"entirely unjustified\" and said they violate the U.S.' trilateral trade deal with Canada and Mexico. Carney has sought to diversify Canada's economic partnerships amid an ongoing trade war with the U.S.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2027-01-01T10:53:53+08:00"
+    },
     {
       "id": "530d9126f18bc1ba488188b463f479a047df056da503e9972f9dc3e96cb2fe7a",
       "source": "CNBC",
@@ -1512,84 +1528,6 @@
         "world"
       ],
       "collectedAtSgt": "2026-12-18T14:46:38+08:00"
-    },
-    {
-      "id": "2878e4b726be54f551ce2447a82f83c410e868a97302fc58a9336335c1276561",
-      "source": "CNBC",
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-      "publishedAtSgt": "2026-12-18T09:48:52+08:00",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Part of what is keeping the market so tight is what's known as the \"trade ratio,\" or the number of wafers (think manufacturing capacity) required to produce a given number of bits of memory. This growing mix of HBM industry bits, combined with the shift to advanced HBM generations with the increasing trade ratios … means that HBM will continue to be a headwind to DRAM bit supply growth in calendar 2027 and 2028.\" Robotics Robotics is another area we are excited about because we believe it will...",
-      "feeds": [
-        "latest",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
-    },
-    {
-      "id": "7b9ffce2afd308085acc94de85d44e359d46b45745783f2b0b94352e30e1b562",
-      "source": "CNBC",
-      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-      "publishedAtSgt": "2026-12-18T07:38:41+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "He's worried that intensifying competition from robotaxis will make it so the stocks aren't as cheap as they currently appear. Shares of Uber and Lyft have been battered this year, falling roughly 28% and 25%, respectively. Beyond the threat of losing customers, Cramer is particularly concerned about the pricing pressure Tesla could exert on the rideshare industry given its manufacturing capabilities, extensive charging network and potential cost advantage.",
-      "feeds": [
-        "technology"
-      ],
-      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
-    },
-    {
-      "id": "4dbe64d5fe306be5c186ec4466c9cfae333e4cfa1e49de5eadeb796bcb46825c",
-      "source": "CNBC",
-      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-      "publishedAtSgt": "2026-12-18T07:15:50+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "Investors had grown so pessimistic that the mere absence of bad news was enough to send stocks soaring. \"When nothing happened to justify the stance, they got run over.\" One of the biggest sources of relief for the artificial intelligence trade, Cramer said, was the market's reaction to Thursday's Senate hearing involving Commerce Secretary Howard Lutnick.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-18T14:46:38+08:00"
-    },
-    {
-      "id": "a0eb767650e8a584f72f3b977c9cb454db7a8af582c1bf17a7b65e12c1a78e80",
-      "source": "CNBC",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "publishedAtSgt": "2026-12-18T06:01:34+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "category": "MARKET",
-      "relevanceScore": 92,
-      "relevanceReason": "strong_market_title",
-      "summary": "The stock, which is up about 200% this year, slid more than 5% in extended trading. Heading into the report, Micron shares were down about 20% in the fourth calendar quarter, though they've still tripled this year as the memory maker continues to benefit from the artificial intelligence boom. Micron has also poured concrete at the first of four new memory fabs in Clay, New York, where the total $100 billion investment is bringing 9,000 direct jobs to a region that was once a manufacturing hub.",
-      "feeds": [
-        "latest",
-        "technology",
-        "world"
-      ],
-      "collectedAtSgt": "2026-12-18T06:54:22+08:00"
-    },
-    {
-      "id": "59b04b920a1d8574815be2505339ac2af2f51611c95677886b3f46bfc7a5e15b",
-      "source": "CNBC",
-      "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-      "publishedAtSgt": "2026-12-18T05:14:42+08:00",
-      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-      "category": "ECONOMIC",
-      "relevanceScore": 101,
-      "relevanceReason": "strong_economic_title",
-      "summary": "Some workers are facing delays in filing for unemployment benefits or receiving payments after cyberattacks disrupted state unemployment insurance systems this month. Unemployment benefits are a temporary source of cash payments for eligible workers who lose their jobs through no fault of their own.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-18T06:54:22+08:00"
     }
   ]
 }
