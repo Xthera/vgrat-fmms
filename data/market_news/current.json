@@ -1,11 +1,11 @@
 {
-  "generatedAtSgt": "2027-01-02T04:55:43+08:00",
+  "generatedAtSgt": "2027-01-02T10:45:21+08:00",
   "timezone": "Asia/Singapore",
   "timezoneLabel": "SGT",
   "windowDays": 14,
   "maxArticles": 100,
   "source": "CNBC",
-  "articleCount": 84,
+  "articleCount": 83,
   "articles": [
     {
       "id": "b13e0da14bb2429a47de0669440a51aecd80644bca9263d85c32b0e7c7a6215e",
@@ -1324,21 +1324,6 @@
         "technology"
       ],
       "collectedAtSgt": "2026-12-20T06:19:52+08:00"
-    },
-    {
-      "id": "7657b6387202109698b7a0c3e950eeb110583ee5940474c35a2d4e816280ac40",
-      "source": "CNBC",
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "publishedAtSgt": "2026-12-19T07:14:06+08:00",
-      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "category": "MARKET",
-      "relevanceScore": 91,
-      "relevanceReason": "strong_market_title",
-      "summary": "\"The stock will then give up all its gains and more, a baffling development for investors who read a bunch of headlines about how great the quarter was.\" \"If you're ever tempted to jump the gun, take a deep breath and make sure you're getting the full story before you pull the trigger,\" he added.",
-      "feeds": [
-        "latest"
-      ],
-      "collectedAtSgt": "2026-12-19T09:25:23+08:00"
     }
   ]
 }
