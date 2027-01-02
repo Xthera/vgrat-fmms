@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Singapore",
+  "timezoneLabel": "SGT",
+  "source": "CNBC",
+  "articles": [
+    {
+      "id": "8ac755c666fb6afb13ba305326c33474dcb49cfcfd9f08ae023c114413fc2082",
+      "source": "CNBC",
+      "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "publishedAtSgt": "2027-01-02T18:28:23+08:00",
+      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "category": "MARKET",
+      "relevanceScore": 91,
+      "relevanceReason": "strong_market_title",
+      "summary": "Oil prices could top $100 again, analysts told CNBC after the U.S. \"Crude oil will trade $5 per barrel higher on this news, and if energy infrastructure is damaged, Brent crude oil will be at $100 per barrel very quickly,\" Andy Lipow, president of Lipow Oil Associates told CNBC.",
+      "feeds": [
+        "latest",
+        "world"
+      ],
+      "collectedAtSgt": "2027-01-02T19:37:33+08:00"
+    }
+  ],
+  "articleCount": 1,
+  "updatedAtSgt": "2027-01-02T19:37:33+08:00"
+}
